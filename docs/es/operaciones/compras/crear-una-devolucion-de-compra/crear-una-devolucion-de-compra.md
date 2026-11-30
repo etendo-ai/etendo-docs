@@ -30,38 +30,38 @@ flowchart LR
 ### Desde el albarán de compra
 
 <figure markdown="span">
-  ![Paso 1 de 2 del asistente Crear Devolución desde Albarán con los productos y las cantidades a devolver](assets/asistente-paso-1.png)
-  <figcaption>Paso 1 de 2 del asistente Crear Devolución desde Albarán: productos del albarán con la cantidad entregada, la cantidad a devolver y el campo Motivo de devolución.</figcaption>
+  ![Paso 1 de 2 para Crear Devolución desde Albarán con los productos y las cantidades a devolver](assets/asistente-paso-1.png)
+  <figcaption>Paso 1 de 2 para Crear Devolución desde Albarán: productos del albarán con la cantidad entregada, la cantidad a devolver y el campo Motivo de devolución.</figcaption>
 </figure>
 
-Es la forma más directa, porque la devolución hereda el proveedor y los productos del albarán de compra (recepción) del que devuelves la mercancía.
+Es la forma más directa, porque la devolución ya viene completada con el proveedor y los productos del albarán de compra (recepción) del que devuelves la mercancía.
 
-1. Abre el [albarán de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md) ya Completado y haz clic en **Crear Devolución**. Se abre el asistente **Crear Devolución desde Albarán**.
-2. En el **Paso 1 de 2**, marca las casillas de los productos que devuelves. Para cada uno ves la cantidad **ENTREGADO** y puedes ajustar la **CANT. DEVOLUCIÓN** si no devuelves todo lo recibido. Si quieres, completa el campo **Motivo de devolución** (opcional). Pulsa **Siguiente**.
-3. En el **Paso 2 de 2**, revisa el resumen del **Albarán de Devolución** que se va a crear, con los productos, las cantidades y el **Total**. Pulsa **Crear Devolución**, o **Atrás** si necesitas corregir algo.
-4. Aparece el popup **Devolución de compra creada**. Pulsa **Ver devolución** para abrirla: queda en estado **Borrador**, con el **Albarán origen** ya completado.
+1. Abre el [albarán de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md) ya Completado y haz clic en **Crear Devolución**. Se abre la ventana de **Crear Devolución desde Albarán**.
+2. En el **Paso 1 de 2**, marca las casillas de los productos que devuelves. Para cada uno ves la cantidad **ENTREGADO** y puedes ajustar la **CANT. DEVOLUCIÓN** si no devuelves todo lo recibido. Si quieres, completa el campo **Motivo de devolución** (opcional). Haz clic en **Siguiente**.
+3. En el **Paso 2 de 2**, revisa el resumen del **Albarán de Devolución** que se va a crear, con los productos, las cantidades y el **Total**. Haz clic en **Crear Devolución**, o en **Atrás** si necesitas corregir algo.
+4. Aparece la ventana **Devolución de compra creada**. Haz clic en **Ver devolución** para abrirla: queda en estado **Borrador**, con el **Albarán origen** ya completado.
 5. Revisa la devolución y confírmala (consulta [Confirmar la devolución](#confirmar-la-devolucion)).
 
 ### Desde Compras > Albarán de devolución
 
 1. Accede a **[Compras > Albarán de devolución](https://app.etendo.ai/return-to-vendor-shipment){target="_blank"}** y haz clic en **+ Nuevo albarán de devolución**.
 2. Completa la cabecera: **Contacto** (proveedor), **Fecha del movimiento**, **Almacén** y **Dirección**.
-3. Debajo de las líneas, haz clic en **Añadir desde Albarán** para incorporar las líneas que devuelves. El campo **Albarán origen** es de solo lectura.
+3. Debajo de las líneas, haz clic en **Añadir desde Albarán** para incorporar las líneas que devuelves. El campo **Albarán origen** no se puede cambiar.
 4. Ajusta las cantidades a devolver por línea si no se devuelve la totalidad de lo recibido.
 5. Guarda la devolución y confírmala (consulta [Confirmar la devolución](#confirmar-la-devolucion)).
 
 ### Confirmar la devolución
 
 <figure markdown="span">
-  ![Popup ¿Gestionar factura rectificativa? al confirmar un Albarán de devolución](assets/confirmacion-rectificativa.png)
-  <figcaption>Popup ¿Gestionar factura rectificativa?, con el interruptor Crear Factura Rectificativa activado por defecto y la factura a rectificar ya preseleccionada.</figcaption>
+  ![Ventana ¿Gestionar factura rectificativa? al confirmar un Albarán de devolución](assets/confirmacion-rectificativa.png)
+  <figcaption>Ventana ¿Gestionar factura rectificativa?, con el interruptor Crear Factura Rectificativa activado por defecto y la factura a rectificar ya preseleccionada.</figcaption>
 </figure>
 
-Al hacer clic en **Confirmar** aparece el popup **¿Gestionar factura rectificativa?**, con el número de la devolución y el proveedor. Desde ahí completas la devolución y, si quieres, generas la Factura Rectificativa en el mismo paso:
+Al hacer clic en **Confirmar** aparece la ventana **¿Gestionar factura rectificativa?**, con el número de la devolución y el proveedor. Desde ahí completas la devolución y, si quieres, generas la Factura Rectificativa en el mismo paso:
 
-- El interruptor **Crear Factura Rectificativa** viene activado por defecto. La Factura Rectificativa se crea y se confirma —queda en estado Completado—, prellenada con los productos devueltos y los precios de la factura de origen.
-- La sección **Factura a rectificar** muestra la factura de origen ya preseleccionada (número, fecha, proveedor e importe), con el contador de facturas seleccionadas. Usa **Cambiar selección** si necesitas rectificar otra factura.
-- Pulsa **Confirmar y crear factura rectificativa** para completar la devolución y generar la Factura Rectificativa en el mismo paso. Al terminar, el popup **Factura rectificativa de compra creada** te lo confirma.
+- El interruptor **Crear Factura Rectificativa** viene activado por defecto. La Factura Rectificativa se crea y se confirma, en estado Completado. Ya viene completada con los productos devueltos y los precios de la factura que rectifica.
+- La sección **Factura a rectificar** muestra ya seleccionada la factura que se va a rectificar (número, fecha, proveedor e importe), con el contador de facturas seleccionadas. Usa **Cambiar selección** si necesitas rectificar otra factura.
+- Haz clic en **Confirmar y crear factura rectificativa** para completar la devolución y generar la Factura Rectificativa en el mismo paso. Al terminar, la ventana **Factura rectificativa de compra creada** te lo confirma.
 
 Puedes desactivar el interruptor si no quieres generar la Factura Rectificativa en este paso. Más adelante podrás registrarla desde la factura, importando las líneas de esta devolución: consulta [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md).
 

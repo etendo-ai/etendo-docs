@@ -13,7 +13,7 @@ tags:
 
 # Gestionar tus albaranes de devolución
 
-Una vez que has registrado devoluciones de mercancía a tus proveedores, vas a necesitar consultarlas, revisar si ya tienen su Factura Rectificativa o enviarlas al proveedor. Este artículo repasa la ventana de **[Compras > Albarán de devolución](https://app.etendo.ai/return-to-vendor-shipment){target="_blank"}**: la vista lista, la vista detalle, el formulario y las acciones disponibles. Si todavía no has creado ninguna, empieza por [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md).
+Cuando ya tengas devoluciones de mercancía a tus proveedores registradas, necesitarás consultarlas, revisar si ya tienen su Factura Rectificativa o enviarlas al proveedor. Este artículo repasa la ventana de **[Compras > Albarán de devolución](https://app.etendo.ai/return-to-vendor-shipment){target="_blank"}**: la vista lista, la vista detalle, el formulario y las acciones disponibles. Si todavía no has creado ninguna, empieza por [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md).
 
 ## Vista Lista
 
@@ -55,7 +55,7 @@ El panel muestra además:
 
 - Bloque de estado con **Nº documento**, **Contacto**, **Almacén**, **Fecha movimiento**, **Estado** y **Facturado**, este último con el porcentaje de la devolución ya facturado en una Factura Rectificativa.
 - Sección **EMAILS** — historial de correos enviados, con el enlace **Enviar email**. Si todavía no has enviado ninguno, muestra "Aún no se han enviado emails".
-- Sección **DOCUMENTOS RELACIONADOS** — los documentos vinculados a la devolución, cada uno con su número, importe cuando corresponde y estado. Por ejemplo, el albarán de compra (recepción) de origen y la Factura Rectificativa generada.
+- Sección **DOCUMENTOS RELACIONADOS** — los documentos vinculados a la devolución, cada uno con su número, importe cuando corresponde y estado. Por ejemplo, el albarán de compra (recepción) del que se origina la devolución y la Factura Rectificativa generada.
 
 ## Vista Formulario
 
@@ -83,8 +83,8 @@ Al hacer clic en **Editar** se abre el formulario. La barra superior cambia seg�
 La pestaña **Líneas** muestra, por cada producto:
 
 - **Producto**.
-- **Cant. a devolver** — unidades que devuelves al proveedor.
-- **Cant. recibida orig.** — unidades que recibiste en el albarán origen, como referencia al ajustar la cantidad a devolver.
+- **Cant. a devolver** — cantidad que devuelves al proveedor.
+- **Cant. recibida orig.** — cantidad que recibiste en el albarán de compra del que se origina la devolución, como referencia al ajustar la cantidad a devolver.
 
 En Borrador, debajo de las líneas, el botón **Añadir desde Albarán** permite incorporar líneas de un albarán de compra e indicar en cada una cuántas unidades devuelves. La pestaña **Adjuntos** permite vincular archivos a la devolución. Debajo de las líneas, la sección **DOCUMENTOS** muestra los documentos relacionados y el campo **NOTAS** permite añadir observaciones internas.
 

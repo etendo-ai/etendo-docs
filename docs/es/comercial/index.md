@@ -132,4 +132,12 @@ Todo lo que necesitas para gestionar tus contactos y el ciclo de ventas en Etend
 
     [:octicons-arrow-right-24: Leer más](ventas/documentos-de-venta-preguntas-frecuentes/documentos-de-venta-preguntas-frecuentes.md)
 
+-   :material-book-open-variant-outline:{ .lg .middle } **Glosario de documentos comerciales**
+
+    ---
+
+    Consulta las definiciones de los términos que vas a encontrar en los presupuestos, pedidos, albaranes, facturas, cobros y devoluciones de Ventas y Compras.
+
+    [:octicons-arrow-right-24: Leer más](glosario-de-documentos-comerciales/glosario-de-documentos-comerciales.md)
+
 </div>

@@ -26,7 +26,7 @@ No directamente. Pedidos y facturas quedan bloqueados al confirmarse, pero en al
 - En un **pedido**, **Reactivar** solo aparece en el menú cuando el pedido no tiene ningún albarán ni factura relacionados, ni siquiera en estado Borrador; si tiene alguno, la opción no se ofrece.
 - En una **factura**, **Reactivar** aparece en el menú, pero falla si la factura tiene pagos registrados, si ya se ha enviado a Hacienda (SII o VERI*FACTU) o si incluye mercancía ya entregada. En ese caso, consulta [Crear una factura rectificativa](../crear-una-factura-rectificativa/crear-una-factura-rectificativa.md).
 
-Como alternativa, siempre puedes crear un documento nuevo — por ejemplo, clonando el original con la acción **Copia**.
+Como alternativa, siempre puedes crear un documento nuevo — por ejemplo, clonando el original con la acción **Clonar**.
 
 ## ¿Qué pasa si el pedido está parcialmente entregado o facturado?
 
