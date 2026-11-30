@@ -34,7 +34,7 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     ---
 
-    Consulta, edita y gestiona la recepción y facturación de tus pedidos de compra ya cargados.
+    Consulta, edita y gestiona la recepción y facturación de tus pedidos de compra ya registrados.
 
     [:octicons-arrow-right-24: Leer más](compras/gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md)
 
@@ -50,7 +50,7 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     ---
 
-    Registra la obligación de pago al proveedor, ya sea de forma directa o generada desde un pedido o un albarán de compra.
+    Registra lo que le debes al proveedor, de forma directa o desde un pedido o un albarán de compra.
 
     [:octicons-arrow-right-24: Leer más](compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md)
 
@@ -66,7 +66,7 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     ---
 
-    Consulta, edita y revisa el estado de pago de tus facturas de compra ya cargadas.
+    Consulta, edita y revisa el estado de pago de tus facturas de compra ya registradas.
 
     [:octicons-arrow-right-24: Leer más](compras/gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
 
@@ -77,6 +77,22 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
     Devuelve mercancía a un proveedor o corrige el importe de una factura ya emitida con una Factura Rectificativa.
 
     [:octicons-arrow-right-24: Leer más](compras/crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)
+
+-   :material-help-circle-outline:{ .lg .middle } **Documentos de compra: preguntas frecuentes**
+
+    ---
+
+    Respuestas a las dudas más comunes sobre pedidos, albaranes, facturas, pagos y devoluciones de compra.
+
+    [:octicons-arrow-right-24: Leer más](compras/documentos-de-compra-preguntas-frecuentes/documentos-de-compra-preguntas-frecuentes.md)
+
+-   :material-book-open-variant-outline:{ .lg .middle } **Glosario de documentos comerciales**
+
+    ---
+
+    Consulta las definiciones de los términos que vas a encontrar en presupuestos, pedidos, albaranes, facturas, pagos y devoluciones de Compras y Ventas.
+
+    [:octicons-arrow-right-24: Leer más](../comercial/glosario-de-documentos-comerciales/glosario-de-documentos-comerciales.md)
 
 </div>
 

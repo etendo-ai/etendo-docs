@@ -11,7 +11,7 @@ tags:
 
 Cuando un proveedor te envía una factura, regístrala aquí para saber cuánto le debes y cuándo tienes que pagarle.
 
-Puedes registrarla de tres formas: subiendo el PDF para que Copilot la rellene por ti, [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
+Puedes registrarla de tres formas: subiendo el PDF para que Copilot la complete por ti, [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
 
 No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, puedes crearlo mientras registras la factura, tanto a mano como con Copilot.
 
@@ -25,7 +25,7 @@ flowchart LR
 ```
 
 !!! tip "La forma más rápida: deja que Copilot lea el PDF"
-    Copilot es el agente de inteligencia artificial de Etendo: lee la factura por ti y rellena los datos. Si tienes la factura del proveedor en PDF, súbela en el panel **Subir Factura** de una factura nueva y pulsa **Extraer y completar**. Copilot detecta el proveedor, la fecha, el número y las líneas. Después, Copilot guarda la factura en Borrador para que la revises y la confirmes.
+    Copilot es el agente de inteligencia artificial de Etendo: lee la factura por ti y completa los datos. Si tienes la factura del proveedor en PDF, súbela en el panel **Subir Factura** de una factura nueva y haz clic en **Extraer y completar**. Copilot detecta el proveedor, la fecha, el número y las líneas. Después, Copilot guarda la factura en Borrador para que la revises y la confirmes.
 
     Si el proveedor o algún producto todavía no están dados de alta en Etendo, puedes crearlos sobre la marcha ([crear el proveedor](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md#crear-el-proveedor-durante-el-proceso), [crear los productos](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md#crear-los-productos-durante-el-proceso)). Tienes el paso a paso en [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md).
 
@@ -40,15 +40,15 @@ flowchart LR
 
 Si no tienes el PDF del proveedor a mano, o prefieres escribir los datos tú, puedes registrar la factura desde el formulario.
 
-1. Entra en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** y pulsa **+ Nueva factura**. La factura se abre en estado **Borrador**. Arriba tienes los botones **Cancelar**, **Clonar**, **Guardar** y **Confirmar**.
-2. Rellena los datos principales de la factura:
-    - **Contacto** *(obligatorio)* — el proveedor que te ha enviado la factura. Si aún no lo tienes dado de alta, puedes crearlo desde el mismo desplegable con **+ Crear contacto**. Al elegirlo, se rellenan solos la **Dirección**, el **Método de pago**, las **Condiciones de pago** y la **Tarifa** que tengas configurados para ese proveedor.
+1. Entra en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** y haz clic en **+ Nueva factura**. La factura se abre en estado **Borrador**. Arriba tienes los botones **Cancelar**, **Clonar**, **Guardar** y **Confirmar**.
+2. Completa los datos principales de la factura:
+    - **Contacto** *(obligatorio)* — el proveedor que te ha enviado la factura. Si aún no lo tienes dado de alta, puedes crearlo desde el mismo desplegable con **+ Crear contacto**. Al elegirlo, se completan solos la **Dirección**, el **Método de pago**, las **Condiciones de pago** y la **Tarifa** que tengas configurados para ese proveedor.
     - **Tipo de documento** *(obligatorio)* — elige *Factura* para una compra normal. *Factura rectificativa* sirve para corregir el importe de una factura de compra, por ejemplo un precio mal facturado: consulta [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md). Si devuelves mercancía, lo más sencillo es generarla desde el albarán de devolución: consulta [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md#registrar-una-devolucion-fisica). Una vez guardada la factura, este dato ya no se puede cambiar.
     - **Fecha de la factura** *(obligatorio)* — la fecha que aparece en la factura del proveedor. Viene con la fecha de hoy y puedes cambiarla.
     - **Fecha contable** *(obligatorio)* — la fecha que cuenta para tu contabilidad. Si no la cambias, toma la fecha de la factura. Tienes más detalle en la nota *Para tu asesor*, al final de esta sección.
     - **Dirección** *(obligatorio)*, **Método de pago** *(obligatorio)* y **Condiciones de pago** *(obligatorio)* — vienen de la ficha del proveedor. Puedes cambiarlos solo para esta factura. Con las condiciones de pago, Etendo calcula por sí mismo la fecha de vencimiento, es decir, cuándo tienes que pagar.
     - **Moneda** *(obligatorio)* — viene en euros (**EUR**). Si el proveedor te factura en otra moneda, cámbiala y Etendo aplica el tipo de cambio del día de la factura. Si tu proveedor o tu asesor te indican otro, puedes cambiarlo a mano en la pestaña **Tipos de cambio**.
-3. Pulsa **Mostrar más datos** para ver los campos que no aparecen a primera vista. Para volver a ocultarlos, pulsa **Mostrar menos datos**.
+3. Haz clic en **Mostrar más datos** para ver los campos que no aparecen a primera vista. Para volver a ocultarlos, haz clic en **Mostrar menos datos**.
     - **Tarifa** *(obligatorio)* — la lista de precios de compra que se aplica. Viene de la ficha del proveedor y puedes cambiarla.
     - **Nº interno** — el número con el que Etendo guardará la factura, por ejemplo `FC1000015`. Lo ves antes de guardar la factura y no se puede cambiar.
     - **Nº documento** — el número que el proveedor ha puesto en su factura. Lo escribes tú. Si todavía no lo tienes, puedes dejarlo en blanco.
@@ -78,17 +78,17 @@ Mientras la factura no tiene líneas, la pestaña **Líneas** muestra el mensaje
 
 Con el proveedor elegido, tienes tres formas de añadir productos:
 
-- **+ Añadir líneas** — añade una línea vacía para que la rellenes tú.
+- **+ Añadir líneas** — añade una línea vacía para que la completes tú.
 - **Importar desde recibo** — trae las líneas de un [albarán de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md) (recepción) que ya tengas de ese mismo proveedor.
 - **Importar desde pedido** — trae las líneas de un pedido de compra confirmado de ese mismo proveedor.
 
 Las dos opciones de importar abren un buscador con los albaranes o pedidos de ese proveedor que aún tienen algo pendiente de facturar. Puedes desplegar cada uno para elegir líneas concretas y, en cada línea, indicar cuántas unidades quieres facturar: no hace falta importar todas las unidades de la línea, por ejemplo si el proveedor te factura solo una parte. También puedes marcar varios (o usar **Seleccionar todo**) y traerlos a la vez con **Importar seleccionadas**. Así, una sola factura puede agrupar varios albaranes o pedidos del mismo proveedor, por ejemplo si te factura a fin de mes todas las entregas.
 
-Al elegir un producto, su descripción, su precio de tarifa y su impuesto se rellenan solos. Puedes cambiar los tres en cada línea.
+Al elegir un producto, su descripción, su precio de tarifa y su impuesto se completan solos. Puedes cambiar los tres en cada línea.
 
 La columna **Importe bruto de línea** se calcula sola: precio × cantidad facturada, menos el descuento de la línea, más el impuesto de la línea.
 
-Para guardar una línea, pulsa ++enter++ o pulsa fuera de la fila. Para salir sin guardar, pulsa ++esc++.
+Para guardar una línea, usa la tecla ++enter++ o haz clic fuera de la fila. Para salir sin guardar, usa la tecla ++esc++.
 
 ### Totales, notas y documentos
 
@@ -116,7 +116,7 @@ La sección **Documentos** muestra el pedido o el albarán del que sale la factu
 Si ya tienes un pedido de compra, no hace falta crear la factura desde cero. Cómo generarla depende de si el pedido ya está confirmado:
 
 - **Al confirmar el pedido** — marca la opción **Crear factura** en la ventana **Confirmar pedido**.
-- **Si el pedido ya está confirmado** — abre el pedido y pulsa **Gestionar recepción y factura**, arriba. Si ya has recibido toda la mercancía, el botón se llama **Gestionar factura**. En la ventana **Generar factura**, elige **Crear factura** y pulsa **Crear →**.
+- **Si el pedido ya está confirmado** — abre el pedido y haz clic en **Gestionar recepción y factura**, arriba. Si ya has recibido toda la mercancía, el botón se llama **Gestionar factura**. En la ventana **Generar factura**, elige **Crear factura** y haz clic en **Crear →**.
 
 En los dos casos, la factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor, la dirección, las condiciones de pago y las líneas pendientes del pedido. Consulta [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes).
 
@@ -124,8 +124,8 @@ En los dos casos, la factura se crea y se confirma sola, y queda en estado Compl
 
 Si ya has recibido la mercancía y el albarán de compra está confirmado, puedes generar la factura directamente desde él, sin pasar por un pedido:
 
-1. En el albarán, pulsa **Crear Factura**, arriba. Se abre la ventana **Generar factura**.
-2. Elige la **Tarifa** que quieres aplicar y pulsa **Crear →**.
+1. En el albarán, haz clic en **Crear Factura**, arriba. Se abre la ventana **Generar factura**.
+2. Elige la **Tarifa** que quieres aplicar y haz clic en **Crear →**.
 
 La factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor y las líneas del albarán. Consulta [Crear y gestionar albaranes de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md#3-genera-la-factura-o-la-devolucion).
 

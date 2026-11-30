@@ -17,7 +17,7 @@ Cuando un proveedor te corrige una factura, ya sea por un precio mal facturado, 
 Si el error es tuyo al registrar la factura (por ejemplo, has tecleado mal un importe), a veces no necesitas rectificativa. Puedes reactivarla con **Reactivar**, en el menú ⋮, si se cumplen estas condiciones:
 
 - **La factura no tiene pagos registrados.**
-- **Todavía no se ha enviado a Hacienda** por el SII, el sistema con el que Hacienda recibe tus facturas.
+- **Todavía no se ha enviado a la administración tributaria.**
 - **Si la factura incluye mercancía, todavía no la has recibido** del proveedor.
 
 Una factura solo de servicios, sin mercancía, se puede reactivar si cumple las dos primeras condiciones. La factura vuelve a Borrador, la corriges y la confirmas de nuevo con el mismo número.
@@ -35,10 +35,10 @@ Si el proveedor te ha enviado una factura rectificativa, regístrala siempre, au
 
 Sigue estos pasos para registrar la rectificativa desde la factura. Sirven para cualquier motivo: un precio mal facturado, un descuento, una bonificación del proveedor o una devolución de mercancía.
 
-1. Entra en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** y pulsa **+ Nueva factura**.
+1. Entra en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** y haz clic en **+ Nueva factura**.
 2. En **Tipo de documento**, elige *Factura rectificativa*. Una vez guardada, este dato ya no se puede cambiar.
-3. Elige el proveedor en **Contacto** y rellena el resto de datos igual que en una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md): **Dirección**, **Método de pago**, **Condiciones de pago**, **Moneda** y **Tarifa**.
-4. En la pestaña **Rectificaciones**, pulsa **+ Añadir rectificación** y elige la factura o facturas que corrige.
+3. Elige el proveedor en **Contacto** y completa el resto de datos igual que en una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md): **Dirección**, **Método de pago**, **Condiciones de pago**, **Moneda** y **Tarifa**.
+4. En la pestaña **Rectificaciones**, haz clic en **+ Añadir rectificación** y elige la factura o facturas que corrige.
 5. Añade las líneas de la corrección de una de estas formas:
     - A mano, con **+ Añadir líneas**.
     - Con **Importar desde devolución**, que trae las líneas de una devolución al proveedor ya confirmada, cuando la rectificativa corresponde a una devolución.
@@ -48,7 +48,7 @@ Sigue estos pasos para registrar la rectificativa desde la factura. Sirven para 
 
     No puedes importar líneas desde un pedido ni desde un albarán de compra.
 
-6. Revisa los importes y pulsa **Confirmar**.
+6. Revisa los importes y haz clic en **Confirmar**.
 
 !!! warning "Indica siempre qué factura corriges"
     Si no indicas en **Rectificaciones** qué factura corrige, la rectificativa no se puede confirmar.
@@ -58,7 +58,7 @@ Sigue estos pasos para registrar la rectificativa desde la factura. Sirven para 
 Si devuelves productos al proveedor, tienes dos formas de registrar la rectificativa:
 
 - **Al confirmar el albarán de devolución.** La rectificativa se crea y se confirma en el mismo paso, con la factura que corrige ya elegida. Consulta [Confirmar la devolución](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md#confirmar-la-devolucion).
-- **Desde la factura**, siguiendo los [pasos de arriba](#registrar-la-rectificativa) e importando las líneas de la devolución ya confirmada.
+- **Desde la factura**, siguiendo los [pasos de arriba](#registrar-manualmente-la-rectificativa) e importando las líneas de la devolución ya confirmada.
 
 ## Qué pasa después
 
