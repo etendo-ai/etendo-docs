@@ -126,6 +126,14 @@ Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y
 
     [:octicons-arrow-right-24: Leer más](como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md)
 
+-   :material-bank-remove:{ .lg .middle } **Cómo descartar los rechazos bancarios** <span class="md-beta-badge">Beta</span>
+
+    ---
+
+    Excluye de la conciliación las transferencias que tu banco rechazó y devolvió, sin conciliarlas ni generar asiento.
+
+    [:octicons-arrow-right-24: Leer más](como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md)
+
 </div>
 
 ## Condiciones de pago

@@ -145,6 +145,7 @@ plugins:
                     - ¿Qué es la conciliación bancaria en Etendo?: tesoreria/que-es-la-conciliacion-bancaria-en-etendo/que-es-la-conciliacion-bancaria-en-etendo.md
                     - Conciliar o desconciliar movimientos contra documentos: tesoreria/como-conciliar-o-desconciliar-movimientos-contra-documentos/como-conciliar-o-desconciliar-movimientos-contra-documentos.md
                     - Configurar reglas de matcheo: tesoreria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md
+                    - Cómo descartar los rechazos bancarios: tesoreria/como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md
                 - Condiciones de pago:
                     - Cómo configurar las condiciones de pago: tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md
             - Finanzas:
@@ -220,6 +221,8 @@ plugins:
         sistema/configuracion/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md: https://help.etendo.ai/tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago/
 
 extra:
+  status:
+    beta: Función en beta
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/etendosoftware
