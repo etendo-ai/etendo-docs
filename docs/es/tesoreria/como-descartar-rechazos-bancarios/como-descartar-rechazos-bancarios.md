@@ -9,6 +9,7 @@ tags:
     - Conciliación Bancaria
     - Beta
     - Etendo
+features: [bank-bounce-suggestions]
 ---
 
 # Cómo descartar los rechazos bancarios
