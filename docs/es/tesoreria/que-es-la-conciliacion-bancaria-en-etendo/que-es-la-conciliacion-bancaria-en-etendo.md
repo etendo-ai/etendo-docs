@@ -37,6 +37,7 @@ Si te equivocas, puedes **desconciliar** la línea más tarde: el vínculo se ro
 - **Conciliación por cuenta**: dentro de cada cuenta, la pestaña **Conciliación** muestra las líneas del extracto y te deja filtrarlas por estado (**Todos**, **Pendientes**, **Con sugerencia**, **Por regla**, **Con diferencia** y **Conciliadas**), con un contador en cada filtro.
 - **Automatch**: la ventana **Conciliación automática sugerida** agrupa cada línea pendiente con su operación y te deja conciliar varios grupos a la vez. Si hay sugerencias, se abre sola al entrar en la pestaña **Conciliación**.
 - **Reglas de matcheo**: reglas configurables para los movimientos que se repiten sin factura asociada (por ejemplo, comisiones bancarias). Se aplican a las líneas que Automatch no pudo conciliar.
+- **Rechazos bancarios** *(beta)*: en las cuentas conectadas con tu banco, Automatch detecta las transferencias que el banco rechazó y devolvió, y te propone descartar la salida y su devolución juntas. Consulta [Cómo descartar los rechazos bancarios](../como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md).
 - **Tolerancia de conciliación**: el margen de fecha (en días) y de importe (en %) que Automatch acepta para sugerir una coincidencia. Se configura en cada cuenta, desde **Editar cuenta**.
 
 Así se ve la pestaña **Conciliación** filtrada por **Con sugerencia**, con una línea de extracto seleccionada y, a la derecha, el documento que sugiere Automatch ya marcado:

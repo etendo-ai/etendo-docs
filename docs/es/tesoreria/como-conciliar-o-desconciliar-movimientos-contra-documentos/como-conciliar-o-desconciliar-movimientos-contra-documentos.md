@@ -19,7 +19,9 @@ En la pestaña **Conciliación** de una cuenta, puedes filtrar las líneas de ex
 - **Con sugerencia**: Automatch encontró un documento que coincide.
 - **Por regla**: la línea coincide con una [regla de matcheo](../como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md).
 - **Con diferencia**: líneas cuyo importe no cuadra con los documentos vinculados.
+- **Posibles rechazos** *(beta)*: salidas que el banco rechazó y devolvió. Consulta [Cómo descartar los rechazos bancarios](../como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md).
 - **Conciliadas**: líneas ya vinculadas a su documento.
+- **Descartadas** *(beta)*: rechazos bancarios que excluiste de la conciliación.
 
 ## Conciliar un movimiento contra un documento
 
@@ -70,6 +72,7 @@ Una vez desconciliado, ya puedes reactivar el cobro o el pago si necesitas modif
 - [¿Qué es la conciliación bancaria en Etendo?](../que-es-la-conciliacion-bancaria-en-etendo/que-es-la-conciliacion-bancaria-en-etendo.md)
 - [Importar o descargar el extracto bancario](../como-importar-o-descargar-el-extracto-bancario/como-importar-o-descargar-el-extracto-bancario.md)
 - [Configurar reglas de matcheo](../como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md)
+- [Cómo descartar los rechazos bancarios](../como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md)
 - [Registrar un cobro](../como-registrar-un-cobro/como-registrar-un-cobro.md)
 - [Registrar un pago](../como-registrar-un-pago/como-registrar-un-pago.md)
 - [Gestionar pagos y cobros](../como-gestionar-pagos-y-cobros/como-gestionar-pagos-y-cobros.md)
