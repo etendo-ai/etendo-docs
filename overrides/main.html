@@ -5,3 +5,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ 'assets/favicon.png' | url }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ 'assets/favicon-16.png' | url }}">
 {% endblock %}
+
+{% block content %}
+  {% set status = page.meta.status %}
+  {% if status in ["alpha", "beta"] %}
+    <div class="admonition release-status release-status--{{ status }}" role="note">
+      <p class="admonition-title">{{ config.extra.status[status] }}</p>
+    </div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

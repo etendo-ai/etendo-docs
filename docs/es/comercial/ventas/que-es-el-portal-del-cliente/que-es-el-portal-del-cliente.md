@@ -14,8 +14,6 @@ tags:
 
 # ¿Qué es el portal del cliente?
 
---8<-- "overrides/snippets/funcionalidad-beta.md"
-
 El **portal del cliente** es una web donde tus clientes consultan los documentos de venta que les envías. Así no tienen que pedirte copias de una factura ni escribirte para responder a un presupuesto.
 
 Tu cliente no necesita usuario ni contraseña. Entra con el enlace que le llega cada vez que le [envías un documento por email](../enviar-documentos-por-email/enviar-documentos-por-email.md). Desde el portal puede:
