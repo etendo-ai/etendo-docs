@@ -66,7 +66,7 @@ plugins:
                 - ¿Qué es Etendo?: primeros-pasos/que-es-etendo/que-es-etendo.md
                 - Cómo crear tu cuenta: primeros-pasos/como-crear-tu-cuenta/como-crear-tu-cuenta.md
                 - Navegar en Etendo: primeros-pasos/navegar-en-etendo/navegar-en-etendo.md
-                - Personalizar las columnas de una tabla: primeros-pasos/personalizar-columnas.md
+                - Personalizar las columnas de una tabla: primeros-pasos/personalizar-columnas/personalizar-columnas.md
             - Comercial:
                 - comercial/index.md
                 - Contactos:
@@ -186,7 +186,7 @@ plugins:
                 - sistema/index.md
                 - Configuración:
                     - Cómo gestionar tu organización: sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md
-                    - Configurar los imprimibles: sistema/configuracion/configurar-imprimibles.md
+                    - Configurar los imprimibles: sistema/configuracion/configurar-imprimibles/configurar-imprimibles.md
                     - Cómo configurar las categorías de contacto: sistema/configuracion/como-configurar-las-categorias-de-contacto/como-configurar-las-categorias-de-contacto.md
                     - Cómo revisar el proceso contable: sistema/configuracion/como-revisar-el-proceso-contable/como-revisar-el-proceso-contable.md
                     - ¿Qué es la sección Roles y usuarios?: sistema/configuracion/que-es-roles-y-usuarios/que-es-roles-y-usuarios.md
