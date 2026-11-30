@@ -349,6 +349,13 @@ H2: [Siguiente pregunta]
 - El fragmento no lleva frontmatter ni H1, y **no lleva enlaces relativos**: las rutas cambian según el artículo que lo incluye. Los enlaces van en el artículo, justo antes o después de la inclusión.
 - Antes de crear un fragmento, comprobar que el texto es de verdad idéntico en todos los artículos. Si cambia según la sección, mejor escribirlo en cada artículo.
 
+### Funcionalidades en beta
+
+- Un artículo entero sobre una funcionalidad en beta lleva `status: beta` en el front matter (muestra el icono de beta en la navegación, con el texto definido en `extra.status` de `mkdocs.yml`) y, justo debajo del H1, el fragmento común: `--8<-- "overrides/snippets/funcionalidad-beta.md"`.
+- Una página admite un solo `status`: para lo nuevo y en beta a la vez, se usa `beta`. `status: new` («Nuevo») queda para funcionalidades nuevas ya disponibles para todos.
+- Si solo una sección de un artículo es beta, su encabezado lleva `(beta)` y debajo un `!!! experimental "Funcionalidad en beta"` de una o dos líneas. Donde se la nombra en otro artículo o en una lista, se añade *(beta)*.
+- Cuando la funcionalidad llega a todas las cuentas, se quitan el `status`, el fragmento y las marcas *(beta)*.
+
 ## 6. Navegación y Enlazado
 
 - **Artículos en navegación**: todo artículo debe aparecer en la navegación — sin páginas huérfanas.
@@ -413,7 +420,10 @@ Más corto es mejor. Si un artículo supera estos rangos, evaluar dividirlo en d
 - Resolución mínima de las capturas de pantalla completa: 1280×720 px. Los recortes de una ventana o un campo pueden ser más pequeños.
 - Formato: PNG.
 - Relación de aspecto: mantener la proporción original — nunca estirar ni recortar de forma arbitraria.
-- Área de captura: mostrar solo la sección relevante de la interfaz, no la pantalla completa, salvo que el contexto lo requiera.
+- **Ventanas completas**: la captura de una ventana (vista lista o formulario) muestra la ventana entera, con la cabecera y el menú lateral completos, sin cortes arriba ni abajo (actualizado 2026-11-30).
+- **Menú del sistema**: plegado o desplegado según lo que aporte a la captura. Desplegarlo, con su entrada marcada (por ejemplo, **Inventario > Almacén**), cuando ayude a que el lector vea dónde está la ventana; plegarlo cuando lo importante es el contenido y hace falta sitio. No es una regla fija (actualizado 2026-11-30).
+- **Vista formulario**: con la primera pestaña abierta, salvo que el artículo trate de otra (actualizado 2026-11-30).
+- **Recortes**: solo para mostrar un detalle (un panel, un desplegable, una ventana emergente). Pueden ser más pequeños que 1280×720.
 
 ### Herramientas de anotación
 
@@ -424,11 +434,10 @@ Usar una herramienta consistente en todo el equipo. Las anotaciones permitidas s
 
 ### Qué no puede aparecer en una captura
 
-- **El menú lateral desplegado**: plegarlo antes de capturar, de modo que solo se vean los iconos.
-- **El usuario**: ni su nombre, ni su inicial o avatar, ni su email. Si al plegar el menú sigue viéndose la inicial abajo a la izquierda, recortar esa zona.
+- **El usuario**: ni su nombre, ni su inicial o avatar, ni su email. Están abajo a la izquierda, en el pie del menú: taparlos con un bloque del color del fondo del menú, sin recortar el resto de la ventana.
 - **El cursor del ratón, avisos y notificaciones** (por ejemplo, avisos de pago o de límite de crédito).
 - **Datos de clientes o documentos reales**, incluidos los de la empresa AGRO GM.
-- **Datos que delaten una prueba**: palabras como test, prueba, QA, demo o ejemplo; códigos inventados (QA5654, TEST-001); direcciones como "Calle Prueba"; archivos llamados `factura-prueba…`.
+- **Datos que delaten una prueba**: palabras como test, prueba, QA, demo o ejemplo; códigos inventados (QA5654, TEST-001); direcciones como "Calle Prueba"; archivos llamados `factura-prueba…`. Si una lista los tiene, filtrarlos con **Filtros** antes de capturar (por ejemplo, Nombre no contiene «QA»). Si no se puede filtrar, pedir al equipo de QA que los renombre.
 - **Nombres de personas famosas** (cantantes, actores, deportistas…) como contactos, ni marcas o equipos reales como productos.
 - **Textos en inglés o de una versión anterior de la interfaz.**
 
