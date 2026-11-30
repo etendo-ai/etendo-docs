@@ -1,6 +1,10 @@
+---
+status: beta
+---
+
 # Configurar los imprimibles
 
-Esta opción está disponible para administradores y administradores de cliente con acceso a una organización habilitada para la beta.
+Esta opción está disponible para administradores y administradores de cliente con acceso a la organización.
 
 1. En **Configuración**, abre **Configuración de imprimibles**.
 2. En la sección de documentos, elige **Actual**, **Compacta** o **Moderna**. Ajusta las opciones que necesites, como el color, la tipografía, el logotipo o el pie.

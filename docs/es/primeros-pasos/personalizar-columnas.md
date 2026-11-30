@@ -1,6 +1,10 @@
+---
+status: beta
+---
+
 # Personalizar las columnas de una tabla
 
-Si tu cuenta participa en la beta, puedes guardar una vista personal en los listados, las tablas de líneas y las tablas específicas que muestran el control **Columnas**. La disponibilidad depende de cada tabla.
+Puedes guardar una vista personal en los listados, las tablas de líneas y las tablas específicas que muestran el control **Columnas**. La disponibilidad depende de cada tabla.
 
 1. Abre **Columnas** y elige qué columnas de datos quieres ver.
 2. Usa los controles de los encabezados para mover columnas o cambiar su ancho.
