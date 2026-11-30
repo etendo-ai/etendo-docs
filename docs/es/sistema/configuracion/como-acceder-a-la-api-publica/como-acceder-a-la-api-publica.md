@@ -1,6 +1,6 @@
 ---
 title: Cómo acceder a la API pública de Etendo
-status: beta
+status: alpha
 description: >-
   Crea y gestiona tus claves de API para conectar otras aplicaciones con
   Etendo, y consulta la documentación de la API pública en app.etendo.ai/api.
