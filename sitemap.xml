@@ -457,6 +457,12 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/primeros-pasos/navegar-en-etendo/navegar-en-etendo/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/primeros-pasos/personalizar-columnas/personalizar-columnas/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/primeros-pasos/personalizar-columnas/personalizar-columnas/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/primeros-pasos/que-es-etendo/que-es-etendo/</loc>
         <lastmod>2026-11-30</lastmod>
         <changefreq>daily</changefreq>
@@ -497,6 +503,12 @@
         <lastmod>2026-11-30</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/configuracion/como-revisar-el-proceso-contable/como-revisar-el-proceso-contable/"/>
+    </url>
+    <url>
+        <loc>https://help.etendo.ai/sistema/configuracion/configurar-imprimibles/configurar-imprimibles/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/configuracion/configurar-imprimibles/configurar-imprimibles/"/>
     </url>
     <url>
         <loc>https://help.etendo.ai/sistema/configuracion/gestionar-tus-usuarios/gestionar-tus-usuarios/</loc>
