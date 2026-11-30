@@ -1,5 +1,6 @@
 ---
 status: beta
+features: [doc-template-selection]
 ---
 
 # Configurar los imprimibles

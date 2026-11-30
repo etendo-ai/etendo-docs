@@ -1,5 +1,6 @@
 ---
 status: beta
+features: [grid-column-views]
 ---
 
 # Personalizar las columnas de una tabla
