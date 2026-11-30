@@ -16,8 +16,6 @@ features: [bank-bounce-suggestions]
 
 Cuando tu banco rechaza una transferencia que enviaste, el extracto trae dos movimientos por el mismo importe: la salida y su devolución, con un concepto como *Retrocesión* o *Devolución*. Ninguno de los dos tiene un documento con el que conciliarlo, así que quedarían pendientes para siempre. Etendo detecta esas parejas y te propone **descartarlas**: las dos líneas salen de la conciliación sin generar asiento.
 
---8<-- "overrides/snippets/funcionalidad-beta.md"
-
 **Antes de empezar**, ten en cuenta que Etendo solo busca rechazos en las cuentas **conectadas con tu banco**, y que si no ves la sección **Posibles rechazos bancarios** al abrir el **Automatch**, tu cuenta todavía no tiene activa esta funcionalidad. En una cuenta sin conexión, cuyos extractos importas desde un archivo, los rechazos quedan pendientes y los resuelves a mano. Consulta [Conectar, desconectar, archivar, desarchivar o eliminar una cuenta](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md).
 
 ## Cuándo Etendo propone un rechazo

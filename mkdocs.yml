@@ -229,6 +229,7 @@ plugins:
 extra:
   status:
     new: Nuevo
+    alpha: En alfa · disponible para pruebas internas
     beta: En beta · aún no disponible en todas las cuentas
   social:
     - icon: fontawesome/brands/github
