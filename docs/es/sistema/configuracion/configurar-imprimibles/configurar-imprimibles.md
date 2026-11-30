@@ -15,6 +15,8 @@ Personaliza el aspecto de los documentos que compartes con tus clientes y provee
 2. En **Diseño**, elige **Actual**, **Compacta** o **Moderna**. También puedes ajustar el **Color base**, la **Tipografía** y el **Tamaño de texto**, añadir un logotipo o completar el **Texto del pie**.
 3. Revisa la **Vista previa** y haz clic en **Guardar**. El diseño y las opciones se aplican a las facturas de venta, los pedidos de venta, los pedidos de compra y los presupuestos de la organización.
 
+![Opciones de diseño y vista previa de una factura con datos de ejemplo](assets/vista-previa.png)
+
 ## Elegir el diseño de los listados
 
 1. Selecciona **Listados** y elige el diseño y las opciones de presentación.
