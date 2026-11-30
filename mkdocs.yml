@@ -221,8 +221,6 @@ plugins:
         sistema/configuracion/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md: https://help.etendo.ai/tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago/
 
 extra:
-  status:
-    beta: Función en beta
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/etendosoftware
