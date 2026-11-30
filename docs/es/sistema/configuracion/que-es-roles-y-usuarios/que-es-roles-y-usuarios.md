@@ -31,11 +31,17 @@ A medida que tu equipo crece, esto te permite delegar tareas sin exponer informa
   <figcaption>Ventana Roles (Configuración > Roles), con el detalle de acceso de cada rol.</figcaption>
 </figure>
 
+En la ventana **[Roles](https://app.etendo.ai/roles){target="_blank"}**, las tarjetas de arriba muestran cuántos usuarios tiene cada rol. Debajo, la tabla indica qué puede hacer cada rol en cada ventana:
+
+- **✓** — acceso completo: puede ver y editar.
+- **Solo lectura** — puede ver la ventana, pero no editarla.
+- **—** — no ve esa ventana.
+
 - **Rol** — agrupa un conjunto de permisos: qué secciones ve un usuario y con qué nivel de acceso cuenta en cada una.
 - **Roles predefinidos** — Etendo ofrece cinco: Administrador, Ventas, Compras, Finanzas e Inventario, cada uno con acceso a un conjunto distinto de ventanas. Consulta el detalle completo en el [Glosario de Roles y usuarios](../glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md#acceso-por-rol).
 - **Combinar roles** — Administrador es excluyente: un usuario con ese rol no puede tener ningún otro a la vez. Los otros cuatro sí se pueden combinar entre sí en un mismo usuario, por ejemplo Ventas y Finanzas juntos, para reflejar a alguien que cumple ambas funciones en tu equipo.
 - **Nivel de acceso** — dentro de cada ventana, un rol puede tener acceso completo, solo lectura, o ningún acceso. Ver [Nivel de acceso](../glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md#nivel-de-acceso) en el glosario.
-- **Administrador y Configuración** — solo Administrador ve ventanas como [Organización](https://app.etendo.ai/organization){target="_blank"}, [Usuarios](https://app.etendo.ai/user){target="_blank"} o [Secuencias de documentos](https://app.etendo.ai/document-sequence){target="_blank"}; otros catálogos que también viven dentro de Configuración, como [Tarifa](https://app.etendo.ai/price-list){target="_blank"} o [Condiciones de pago](https://app.etendo.ai/payment-term){target="_blank"}, sí son accesibles para algunos de los demás roles.
+- **Administrador y Configuración** — solo Administrador ve ventanas como [Organización](https://app.etendo.ai/organization){target="_blank"}, [Usuarios](https://app.etendo.ai/user){target="_blank"} o [Secuencias de documentos](https://app.etendo.ai/document-sequence){target="_blank"}; otras ventanas que también viven dentro de Configuración, como [Categoría de Contacto](https://app.etendo.ai/business-partner-category){target="_blank"}, sí son accesibles para algunos de los demás roles.
 
 Si ya completaste los datos de tu organización, el siguiente paso natural es invitar a tu equipo.
 

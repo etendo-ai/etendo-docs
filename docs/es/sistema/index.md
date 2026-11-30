@@ -30,13 +30,13 @@ Todo lo que necesitas para configurar y mantener al día los datos generales de 
 
     [:octicons-arrow-right-24: Leer más](configuracion/como-configurar-las-categorias-de-contacto/como-configurar-las-categorias-de-contacto.md)
 
--   :material-calendar-clock:{ .lg .middle } **Cómo configurar las condiciones de pago**
+-   :material-cog-sync-outline:{ .lg .middle } **Cómo revisar el proceso contable**
 
     ---
 
-    Consulta los plazos que trae Etendo y crea los tuyos para que cada factura calcule sola su vencimiento.
+    Consulta cuándo se contabilizaron tus documentos por última vez y lanza la contabilización al momento.
 
-    [:octicons-arrow-right-24: Leer más](configuracion/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md)
+    [:octicons-arrow-right-24: Leer más](configuracion/como-revisar-el-proceso-contable/como-revisar-el-proceso-contable.md)
 
 </div>
 
