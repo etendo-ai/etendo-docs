@@ -3,6 +3,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Ajusta el stock que Etendo tiene registrado al que cuentas realmente en un almacén, después de un conteo o al empezar.">
+      
       
       
         <link rel="canonical" href="https://help.etendo.ai/operaciones/inventario/inventario-fisico/inventario-fisico/">
@@ -59,6 +61,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="¿Qué es la sección Inventario físico? - Etendo Academy">
+<meta property="og:description" content="Ajusta el stock que Etendo tiene registrado al que cuentas realmente en un almacén, después de un conteo o al empezar.">
 <meta property="og:image" content="https://help.etendo.ai/assets/images/social/operaciones/inventario/inventario-fisico/inventario-fisico.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -66,6 +69,7 @@
 <meta property="og:url" content="https://help.etendo.ai/operaciones/inventario/inventario-fisico/inventario-fisico/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="¿Qué es la sección Inventario físico? - Etendo Academy">
+<meta property="twitter:description" content="Ajusta el stock que Etendo tiene registrado al que cuentas realmente en un almacén, después de un conteo o al empezar.">
 <meta property="twitter:image" content="https://help.etendo.ai/assets/images/social/operaciones/inventario/inventario-fisico/inventario-fisico.png">
 <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -2483,6 +2487,8 @@
       
         
       
+        
+      
     
     
     
@@ -2641,6 +2647,42 @@
     
   </span>
   
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../productos/consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Consultar los movimientos de un producto
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--beta" title="En beta · aún no disponible en todas las cuentas">
+    </span>
+  
+
   
 
       </a>
@@ -5584,8 +5626,8 @@
 
 
 <h1 id="que-es-la-seccion-inventario-fisico">¿Qué es la sección Inventario físico?<a class="headerlink" href="#que-es-la-seccion-inventario-fisico" title="Permanent link">¶</a></h1>
-<p>La sección <strong>Inventario físico</strong> es donde concilias el stock que el sistema tiene registrado con el stock que cuentas realmente en un almacén. Se usa para corregir diferencias — por ejemplo, después de un conteo periódico, o para cargar el stock inicial de un almacén recién creado.</p>
-<p>Un ajuste de inventario físico siempre se hace <strong>por almacén</strong>: eliges el almacén a contar, y el sistema compara la cantidad que tiene registrada de cada producto (conteo del sistema) contra la cantidad que ingresas (conteo del usuario). La diferencia entre ambas genera automáticamente el movimiento de stock necesario para igualarlas.</p>
+<p>La sección <strong>Inventario físico</strong> es donde concilias el stock que el sistema tiene registrado con el stock que cuentas realmente en un almacén. Se usa para corregir diferencias — por ejemplo, después de un conteo periódico, o para registrar el stock inicial de un almacén recién creado.</p>
+<p>Un ajuste de inventario físico siempre se hace <strong>por almacén</strong>: eliges el almacén a contar, y el sistema compara la cantidad que tiene registrada de cada producto (conteo del sistema) con la cantidad que cuentas (conteo del usuario). La diferencia entre ambas genera automáticamente el movimiento de stock necesario para igualarlas.</p>
 <h2 id="vista-lista">Vista lista<a class="headerlink" href="#vista-lista" title="Permanent link">¶</a></h2>
 <figure>
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/que-es-inventario-fisico-1.png" data-desc-position="bottom"><img alt="Vista lista de Inventario físico" src="../assets/que-es-inventario-fisico-1.png"></a>
@@ -5602,8 +5644,8 @@
 <p>Al crear un ajuste se completa primero el encabezado:</p>
 <ul>
 <li><strong>Fecha del movimiento</strong> <em>(obligatorio)</em> — fecha del conteo.</li>
-<li><strong>Nombre</strong> <em>(obligatorio)</em> — se autocompleta con la fecha, pero puede editarse.</li>
-<li><strong>Almacén</strong> <em>(obligatorio)</em> — el almacén que vas a contar. Una vez que el ajuste tiene líneas, este campo queda fijo.</li>
+<li><strong>Nombre</strong> <em>(obligatorio)</em> — se completa solo con la fecha, pero puedes cambiarlo.</li>
+<li><strong>Almacén</strong> <em>(obligatorio)</em> — el almacén que cuentas. Una vez que el ajuste tiene líneas, este campo queda fijo.</li>
 </ul>
 <p>Después cargas las líneas, una por producto contado. Tienes dos formas de hacerlo:</p>
 <ul>
@@ -5615,26 +5657,26 @@
 <li><strong>Producto</strong> <em>(obligatorio)</em>.</li>
 <li><strong>Unidad</strong> (solo lectura) — la unidad de medida del producto.</li>
 <li><strong>Conteo del sistema</strong> (solo lectura) — el stock que el sistema tiene registrado para ese producto en este almacén al momento del conteo. Se completa solo al elegir el producto.</li>
-<li><strong>Conteo del usuario</strong> <em>(obligatorio)</em> — la cantidad que contaste realmente. Viene precargado con el conteo del sistema, para que solo corrijas los productos con diferencias.</li>
+<li><strong>Conteo del usuario</strong> <em>(obligatorio)</em> — la cantidad que contaste realmente. Viene con el conteo del sistema, para que solo corrijas los productos con diferencias.</li>
 <li><strong>Diferencia</strong> (calculada) — la resta entre el conteo del usuario y el del sistema. Puede ser positiva (sobrante, en verde) o negativa (faltante, en rojo).</li>
 </ul>
 <p>Además de las líneas, cada ajuste tiene una pestaña <strong>Adjuntos</strong> para sumar archivos relacionados (por ejemplo, fotos del conteo físico).</p>
 <h2 id="que-pasa-al-confirmar-el-ajuste">Qué pasa al confirmar el ajuste<a class="headerlink" href="#que-pasa-al-confirmar-el-ajuste" title="Permanent link">¶</a></h2>
 <p>Al hacer clic en <strong>Confirmar</strong>, el sistema genera un movimiento de stock por cada línea con diferencia distinta de cero: suma stock si el conteo del usuario es mayor al del sistema, o lo resta si es menor.</p>
 <p>El ajuste queda con estado <strong>Procesado</strong> y bloqueado para edición: si te equivocaste, se corrige con un nuevo ajuste.</p>
-<p>Contablemente, el ajuste se registra contra la cuenta de ajuste de existencias definida en la <a href="../../productos/#categoria-y-configuracion-contable">categoría del producto</a>. La contabilización no es inmediata: justo después de confirmar, el ajuste aparece como <strong>Sin contabilizar</strong> hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.</p>
+<p>Contablemente, el ajuste se registra contra la cuenta de ajuste de existencias definida en la <a href="../../productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto/">categoría del producto</a>. La contabilización no es inmediata: justo después de confirmar, el ajuste aparece como <strong>Sin contabilizar</strong> hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.</p>
 <div class="admonition warning">
 <p class="admonition-title">Si la contabilización falla</p>
 <p>El ajuste queda marcado como "Error al contabilizar", pero el movimiento de stock ya se aplicó igual. Revisa la configuración contable de la categoría del producto.</p>
 </div>
 <h2 id="recursos-y-proximos-pasos">Recursos y próximos pasos<a class="headerlink" href="#recursos-y-proximos-pasos" title="Permanent link">¶</a></h2>
-<p>Es habitual usar un ajuste de inventario físico para cargar el stock inicial de un <a href="../../almacenes/">almacén</a> recién creado, antes de empezar a operar con <a href="../../../compras/que-es-la-seccion-compras/que-es-la-seccion-compras/">compras</a> y <a href="../../../../comercial/ventas/que-es-la-seccion-ventas/que-es-la-seccion-ventas/">ventas</a>. Si en cambio necesitas registrar una salida puntual de stock, usa <a href="../../consumo-interno/consumo-interno/">Consumo interno</a>; si necesitas transferir mercadería a otro almacén, usa <a href="../../movimiento-de-almacenes/movimiento-de-almacenes/">Movimiento entre almacenes</a>.</p>
+<p>Es habitual usar un ajuste de inventario físico para registrar el stock inicial de un <a href="../../almacenes/">almacén</a> recién creado, antes de empezar a operar con <a href="../../../compras/que-es-la-seccion-compras/que-es-la-seccion-compras/">compras</a> y <a href="../../../../comercial/ventas/que-es-la-seccion-ventas/que-es-la-seccion-ventas/">ventas</a>. Si en cambio necesitas registrar una salida puntual de stock, usa <a href="../../consumo-interno/consumo-interno/">Consumo interno</a>; si necesitas transferir mercancía a otro almacén, usa <a href="../../movimiento-de-almacenes/movimiento-de-almacenes/">Movimiento entre almacenes</a>.</p>
 <hr>
 <h2 id="articulos-relacionados">Artículos Relacionados<a class="headerlink" href="#articulos-relacionados" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../../que-es-inventario/que-es-inventario/">¿Qué es la sección Inventario?</a></li>
-<li><a href="../../productos/">¿Qué es la sección de Productos?</a></li>
-<li><a href="../../almacenes/">¿Qué es la sección Almacén?</a></li>
+<li><a href="../../productos/">Gestionar tus productos</a></li>
+<li><a href="../../almacenes/">Gestionar tus almacenes</a></li>
 </ul>
 <hr>
 <p>Esta obra está bajo la licencia <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m11.89 10.34-1.34.7c-.14-.3-.31-.51-.52-.63s-.41-.18-.58-.18c-.9 0-1.34.59-1.34 1.77 0 .54.11.97.34 1.29.22.32.55.48 1 .48.58 0 .99-.27 1.23-.86l1.23.63c-.26.49-.62.87-1.09 1.15q-.69.42-1.53.42c-.9 0-1.62-.27-2.17-.82C6.58 13.74 6.3 13 6.3 12c0-.95.28-1.7.83-2.26q.84-.84 2.1-.84c1.24-.01 2.13.48 2.66 1.44m5.77 0-1.32.7c-.14-.3-.34-.51-.53-.63q-.315-.18-.6-.18c-.89 0-1.34.59-1.34 1.77 0 .54.13.97.34 1.29.23.32.56.48 1 .48.59 0 1-.27 1.24-.86l1.25.63c-.28.49-.65.87-1.11 1.15-.47.28-.97.42-1.52.42-.9 0-1.63-.27-2.17-.82S12.09 13 12.09 12c0-.95.28-1.7.83-2.26S14.17 8.9 15 8.9c1.26-.01 2.14.48 2.66 1.44M12 3.5a8.5 8.5 0 0 1 8.5 8.5 8.5 8.5 0 0 1-8.5 8.5A8.5 8.5 0 0 1 3.5 12 8.5 8.5 0 0 1 12 3.5M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"></path></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M322.9 194.4v101.4h-28.3v120.5h-77.1V295.9h-28.3V194.4c0-4.4 1.6-8.2 4.6-11.3 3.1-3.1 6.9-4.7 11.3-4.7H307c4.1 0 7.8 1.6 11.1 4.7 3.1 3.2 4.8 6.9 4.8 11.3m-32.5-64.5a34.5 34.5 0 1 1-69 .8 34.5 34.5 0 1 1 69-.8M255.6 8C397.4 8 504 118.1 504 256c0 147.1-118.5 248-248.4 248C121.6 504 8 394.5 8 256 8 123.1 112.7 8 255.6 8m.8 44.7C138.2 52.7 52.7 150.6 52.7 256c0 109.8 91.2 202.8 203.7 202.8 103.2 0 202.8-81.1 202.8-202.8.1-113.8-90.2-203.3-202.8-203.3"></path></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M255.6 8C397.4 8 504 118.1 504 256c0 147.1-118.5 248-248.4 248C121.6 504 8 394.5 8 256 8 123.1 112.7 8 255.6 8m.8 44.7C138.2 52.7 52.7 150.6 52.7 256c0 109.8 91.2 202.8 203.7 202.8 103.2 0 202.8-81.1 202.8-202.8.1-113.8-90.2-203.3-202.8-203.3M145.7 221c13-83.9 80.5-95.7 108.9-95.7 99.8 0 127.5 82.5 127.5 134.2 0 63.6-41 132.9-128.9 132.9-38.9 0-99.1-20-109.4-97h62.5c1.5 30.1 19.6 45.2 54.5 45.2 23.3 0 58-18.2 58-82.8 0-82.5-49.1-80.6-56.7-80.6q-49.65 0-55.8 43.8h18.2l-49.2 49.2-49-49.2z"></path></svg></span> <a href="https://creativecommons.org/licenses/by-sa/2.5/es/" target="_blank">CC BY-SA 2.5 ES</a> de <a href="https://etendo.software" target="_blank">Futit Services S.L</a>.</p>
@@ -5660,7 +5702,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 de septiembre de 2026 14:39:59 UTC">30 de septiembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:10:55 UTC">1 de diciembre de 2026</span>
   </span>
 
     
@@ -5675,29 +5717,6 @@
 
     
     
-    
-      
-  <span class="md-source-file__fact">
-    
-      
-  <span class="md-icon" title="Contribuidores">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path></svg>
-  </span>
-  <span>GitHub</span>
-
-    
-    <nav>
-      
-        <a href="https://github.com/isaiasb-etendo" class="md-author" title="@isaiasb-etendo">
-          
-          <img src="https://avatars.githubusercontent.com/u/106354215?v=4&amp;size=72" alt="isaiasb-etendo">
-        </a>
-      
-      
-      
-    </nav>
-  </span>
-
     
   </aside>
 

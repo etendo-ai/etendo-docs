@@ -3,6 +3,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Cambia los datos de un producto, desactívalo para que no aparezca en documentos nuevos o elimínalo si todavía no tiene movimientos.">
+      
       
       
         <link rel="canonical" href="https://help.etendo.ai/operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto/">
@@ -11,7 +13,7 @@
         <link rel="prev" href="../../crear-una-categoria-de-producto/crear-una-categoria-de-producto/">
       
       
-        <link rel="next" href="../../gestionar-tarifas-de-producto/gestionar-tarifas-de-producto/">
+        <link rel="next" href="../../consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto/">
       
       
         
@@ -59,6 +61,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="Editar o eliminar un producto - Etendo Academy">
+<meta property="og:description" content="Cambia los datos de un producto, desactívalo para que no aparezca en documentos nuevos o elimínalo si todavía no tiene movimientos.">
 <meta property="og:image" content="https://help.etendo.ai/assets/images/social/operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -66,6 +69,7 @@
 <meta property="og:url" content="https://help.etendo.ai/operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="Editar o eliminar un producto - Etendo Academy">
+<meta property="twitter:description" content="Cambia los datos de un producto, desactívalo para que no aparezca en documentos nuevos o elimínalo si todavía no tiene movimientos.">
 <meta property="twitter:image" content="https://help.etendo.ai/assets/images/social/operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto.png">
 <link href="../../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -2485,6 +2489,8 @@
       
         
       
+        
+      
     
     
     
@@ -2690,10 +2696,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edita-un-producto" class="md-nav__link">
+  <a href="#editar-un-producto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Edita un producto
+        Editar un producto
       
     </span>
   </a>
@@ -2701,10 +2707,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#elimina-un-producto" class="md-nav__link">
+  <a href="#desactivar-un-producto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Elimina un producto
+        Desactivar un producto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#eliminar-un-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eliminar un producto
       
     </span>
   </a>
@@ -2726,6 +2743,42 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Consultar los movimientos de un producto
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--beta" title="En beta · aún no disponible en todas las cuentas">
+    </span>
+  
+
+  
+
+      </a>
     </li>
   
 
@@ -5368,10 +5421,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#edita-un-producto" class="md-nav__link">
+  <a href="#editar-un-producto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Edita un producto
+        Editar un producto
       
     </span>
   </a>
@@ -5379,10 +5432,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#elimina-un-producto" class="md-nav__link">
+  <a href="#desactivar-un-producto" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Elimina un producto
+        Desactivar un producto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#eliminar-un-producto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Eliminar un producto
       
     </span>
   </a>
@@ -5540,32 +5604,44 @@
 
 
 <h1 id="editar-o-eliminar-un-producto">Editar o eliminar un producto<a class="headerlink" href="#editar-o-eliminar-un-producto" title="Permanent link">¶</a></h1>
-<p>Este artículo cubre cómo modificar los datos de un producto existente y cómo eliminarlo cuando ya no lo necesites.</p>
-<h2 id="edita-un-producto">Edita un producto<a class="headerlink" href="#edita-un-producto" title="Permanent link">¶</a></h2>
-<p>Ve a <strong><a href="https://app.etendo.ai/product" target="_blank">Inventario &gt; Producto</a></strong> y abre el producto desde la lista. El formulario se abre directamente en modo edición: modifica el campo que necesites y haz clic en <strong>Guardar</strong>.</p>
-<h2 id="elimina-un-producto">Elimina un producto<a class="headerlink" href="#elimina-un-producto" title="Permanent link">¶</a></h2>
-<p>Pasa el cursor sobre la fila del producto en la lista y haz clic en el ícono de papelera, o abre el producto y usa el ícono de papelera de la barra superior.</p>
+<p>Sigue esta guía cuando necesites cambiar los datos de un producto, dejar de usarlo o borrarlo.</p>
+<h2 id="editar-un-producto">Editar un producto<a class="headerlink" href="#editar-un-producto" title="Permanent link">¶</a></h2>
+<ol>
+<li>Accede a <strong><a href="https://app.etendo.ai/product" target="_blank">Inventario &gt; Producto</a></strong> y abre el producto desde la lista. También puedes pasar el cursor sobre su fila y hacer clic en <strong>Editar</strong>.</li>
+<li>La ficha se abre lista para editar. Cambia lo que necesites.</li>
+<li>Haz clic en <strong>Guardar</strong>.</li>
+</ol>
+<h2 id="desactivar-un-producto">Desactivar un producto<a class="headerlink" href="#desactivar-un-producto" title="Permanent link">¶</a></h2>
+<p>Si ya no compras ni vendes un producto, pero tiene documentos o movimientos que quieres conservar, desactívalo en lugar de eliminarlo:</p>
+<ol>
+<li>Abre el producto.</li>
+<li>Desmarca la casilla <strong>Activo</strong>.</li>
+<li>Haz clic en <strong>Guardar</strong>.</li>
+</ol>
+<p>El producto deja de aparecer al crear documentos nuevos, pero sigue en los que ya tenías. Para volver a usarlo, marca otra vez <strong>Activo</strong>.</p>
+<h2 id="eliminar-un-producto">Eliminar un producto<a class="headerlink" href="#eliminar-un-producto" title="Permanent link">¶</a></h2>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-editar-o-eliminar-un-producto-1.png" data-desc-position="bottom"><img alt="Íconos de editar y eliminar al pasar el cursor sobre una fila" src="../assets/como-editar-o-eliminar-un-producto-1.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-editar-o-eliminar-un-producto-1.png" data-desc-position="bottom"><img alt="Accesos Editar y Eliminar al pasar el cursor sobre una fila de la lista de productos" src="../assets/como-editar-o-eliminar-un-producto-1.png"></a>
 <br>
-<figcaption>Al pasar el cursor sobre una fila de la lista aparecen los íconos de editar y eliminar.</figcaption>
+<figcaption>Al pasar el cursor sobre una fila aparecen los accesos Editar y Eliminar.</figcaption>
 </figure>
-<p>En ambos casos aparece el modal <strong>Eliminar registro</strong>, con la advertencia de que la acción no se puede deshacer.</p>
+<ol>
+<li>Pasa el cursor sobre la fila del producto y haz clic en <strong>Eliminar</strong> (icono de papelera). También puedes abrir el producto y hacer clic en el icono de papelera de la barra superior.</li>
+<li>Se abre la ventana <strong>Eliminar registro</strong>, que te avisa de que la acción no se puede deshacer. Haz clic en <strong>Eliminar</strong> para confirmar, o en <strong>Cancelar</strong> si te lo has pensado mejor.</li>
+</ol>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-editar-o-eliminar-un-producto-2.png" data-desc-position="bottom"><img alt="Modal de confirmación al eliminar un producto" src="../assets/como-editar-o-eliminar-un-producto-2.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-editar-o-eliminar-un-producto-2.png" data-desc-position="bottom"><img alt="Ventana Eliminar registro con los botones Cancelar y Eliminar" src="../assets/como-editar-o-eliminar-un-producto-2.png"></a>
 <br>
-<figcaption>Modal de confirmación "Eliminar registro".</figcaption>
+<figcaption>Ventana Eliminar registro, para confirmar que quieres borrar el producto.</figcaption>
 </figure>
 <div class="admonition warning">
 <p class="admonition-title">No puedes eliminar un producto con movimientos</p>
-<p>Si el producto tiene transacciones de stock o documentos asociados (pedidos, facturas, albaranes), Etendo bloquea la eliminación con un error: borrarlo rompería esos registros ya generados. En ese caso, el producto no se puede eliminar; solo puedes dejar de usarlo en documentos nuevos.</p>
+<p>Si el producto ya aparece en pedidos, albaranes o facturas, o tiene movimientos de stock, Etendo no deja eliminarlo, porque esos documentos se quedarían sin producto. En ese caso, <a href="#desactivar-un-producto">desactívalo</a>.</p>
 </div>
-<hr>
 <h2 id="articulos-relacionados">Artículos Relacionados<a class="headerlink" href="#articulos-relacionados" title="Permanent link">¶</a></h2>
 <ul>
+<li><a href="../../">Gestionar tus productos</a></li>
 <li><a href="../../crear-un-producto/crear-un-producto/">Crear un producto</a></li>
-<li><a href="../../importar-productos/importar-productos/">Importar productos</a></li>
-<li><a href="../../">¿Qué es la sección de Productos?</a></li>
 <li><a href="../../gestionar-tarifas-de-producto/gestionar-tarifas-de-producto/">Gestionar tarifas de producto</a></li>
 </ul>
 <hr>
@@ -5592,7 +5668,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="23 de septiembre de 2026 14:32:30 UTC">23 de septiembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:10:55 UTC">1 de diciembre de 2026</span>
   </span>
 
     
@@ -5607,34 +5683,6 @@
 
     
     
-    
-      
-  <span class="md-source-file__fact">
-    
-      
-  <span class="md-icon" title="Contribuidores">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"></path></svg>
-  </span>
-  <span>GitHub</span>
-
-    
-    <nav>
-      
-        <a href="https://github.com/isaiasb-etendo" class="md-author" title="@isaiasb-etendo">
-          
-          <img src="https://avatars.githubusercontent.com/u/106354215?v=4&amp;size=72" alt="isaiasb-etendo">
-        </a>
-      
-        <a href="https://github.com/mapenglishservices" class="md-author" title="@mapenglishservices">
-          
-          <img src="https://avatars.githubusercontent.com/u/125575495?v=4&amp;size=72" alt="mapenglishservices">
-        </a>
-      
-      
-      
-    </nav>
-  </span>
-
     
   </aside>
 

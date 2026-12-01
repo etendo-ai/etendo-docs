@@ -403,6 +403,12 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/productos/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/operaciones/inventario/productos/consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/productos/consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/operaciones/inventario/productos/crear-un-producto/crear-un-producto/</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>daily</changefreq>
