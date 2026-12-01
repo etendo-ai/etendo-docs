@@ -28,7 +28,9 @@ Aplica a cuentas de tipo **Banco** o **Tarjeta** que están **Sin conexión**. U
 3. En **Elige tu banco**, busca tu banco por su nombre y selecciónalo.
 4. Completa la autenticación con tu banco. La ventana se cierra sola al terminar.
 
-Cuando la conexión está activa, la cuenta muestra en el listado **Sincronizado hace…** con el tiempo transcurrido desde la última sincronización. Mientras esté conectada, sus extractos llegan desde tu banco, y también puedes traerlos cuando quieras con **Traer extractos**, en su menú **⋮**.
+Cuando la conexión está activa, la cuenta muestra en el listado **Sincronizado hace…** con el tiempo transcurrido desde la última sincronización. Mientras esté conectada, sus extractos llegan desde tu banco, y también puedes traerlos cuando quieras con **Sincronizar movimientos bancarios**: está en su menú **⋮**, en el icono que aparece en la fila al pasar el cursor y en **Editar cuenta**, sección **Conexión bancaria**.
+
+Mientras una cuenta se sincroniza, no puedes volver a sincronizarla hasta que termine. Bajo su nombre aparece **Trayendo extractos…** y, arriba del listado, el aviso **Trayendo extractos de** seguido del nombre de la cuenta: *Puedes seguir trabajando; te avisaremos cuando termine.* El icono de la fila y la opción del menú **⋮** quedan deshabilitados con el texto **Trayendo extractos, por favor espera…**, igual que **Desconectar banco** y **Borrar conexión bancaria**; en **Editar cuenta**, el botón pasa a **Trayendo extractos…**. Al terminar, Etendo muestra el resultado y puedes volver a sincronizar.
 
 ![Menú ⋮ de una cuenta conectada, con el estado Sincronizado hace 2 horas y las opciones Traer extractos, Desconectar banco, Borrar conexión bancaria, Archivar cuenta y Eliminar cuenta](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-2.png)
 
@@ -103,8 +105,6 @@ La cuenta deja de aparecer en el listado. Para verla, abre el desplegable **Toda
 - [Añadir y configurar un banco, tarjeta o caja](../como-anadir-y-configurar-un-banco-tarjeta-o-caja/como-anadir-y-configurar-un-banco-tarjeta-o-caja.md)
 - [Cómo editar una cuenta](../como-editar-una-cuenta/como-editar-una-cuenta.md)
 - [Importar o descargar el extracto bancario](../como-importar-o-descargar-el-extracto-bancario/como-importar-o-descargar-el-extracto-bancario.md)
-- [Borrar un extracto o un movimiento](../como-borrar-transacciones-del-extracto-bancario/como-borrar-transacciones-del-extracto-bancario.md)
-- [¿Qué es la conciliación bancaria en Etendo?](../que-es-la-conciliacion-bancaria-en-etendo/que-es-la-conciliacion-bancaria-en-etendo.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
