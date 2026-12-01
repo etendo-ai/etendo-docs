@@ -8,7 +8,7 @@ hide:
 
 # Sistema
 
-Todo lo que necesitas para configurar y mantener al día los datos generales de tu organización en Etendo.
+Todo lo que necesitas para configurar y mantener al día los datos generales de tu organización en Etendo, incluidos los tipos de cambio de tus divisas.
 
 ## Configuración
 
@@ -37,6 +37,14 @@ Todo lo que necesitas para configurar y mantener al día los datos generales de 
     Consulta cuándo se contabilizaron tus documentos por última vez y lanza la contabilización al momento.
 
     [:octicons-arrow-right-24: Leer más](configuracion/como-revisar-el-proceso-contable/como-revisar-el-proceso-contable.md)
+
+-   :material-currency-eur:{ .lg .middle } **Cómo gestionar la conversión de divisas**
+
+    ---
+
+    Consulta los tipos de cambio, añade divisas nuevas y registra, modifica o elimina sus tasas.
+
+    [:octicons-arrow-right-24: Leer más](configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md)
 
 </div>
 
