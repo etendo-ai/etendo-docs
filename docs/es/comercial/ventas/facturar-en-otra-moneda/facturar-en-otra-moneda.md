@@ -19,7 +19,7 @@ Si tienes clientes que te pagan en otra moneda, puedes emitirles el presupuesto,
 **Antes de empezar**, necesitas:
 
 - El [contacto](../../contactos/como-crear-un-contacto/como-crear-un-contacto.md) del cliente, con su dirección.
-- Que la moneda en la que vas a facturar tenga **tipo de cambio** con la de tu empresa. Etendo actualiza cada día los tipos de cambio y en la lista de monedas solo aparecen las que lo tienen.
+- Que la moneda en la que vas a facturar tenga **tipo de cambio** con la de tu empresa. En la lista de monedas solo aparecen las que lo tienen. Etendo actualiza cada día USD y GBP; para cualquier otra moneda, registra tú su tasa como se explica en [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md).
 
 ```mermaid
 flowchart LR
