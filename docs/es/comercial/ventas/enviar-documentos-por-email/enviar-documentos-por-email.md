@@ -1,5 +1,6 @@
 ---
 title: Enviar documentos por email
+features: [bp-portal-link]
 description: >-
   Aprende a enviar presupuestos, pedidos, albaranes y facturas por email desde
   Etendo, añadir destinatarios en copia y consultar el historial de envíos.

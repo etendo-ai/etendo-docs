@@ -1,5 +1,6 @@
 ---
 title: Crear y gestionar presupuestos
+features: [bp-portal-link]
 description: >-
   Aprende a crear, enviar y confirmar presupuestos de venta en Etendo, y a
   convertirlos en pedidos o facturas sin volver a escribir los mismos datos.

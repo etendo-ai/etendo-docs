@@ -1,6 +1,7 @@
 ---
 title: ¿Qué es el portal del cliente?
 status: beta
+features: [bp-portal-link]
 description: >-
   Descubre el portal donde tus clientes consultan los documentos de venta que
   les envías y responden a tus presupuestos, y cuánto dura su acceso.
