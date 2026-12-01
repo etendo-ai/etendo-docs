@@ -56,7 +56,7 @@ Para el léxico, aplica la sección 3 de `overrides/knowledge-base/guia-de-docum
 - El email solo llega a quien ya tiene la funcionalidad activada. No se avisa de activación progresiva ni se escribe «si ya lo tienes activado» o «puede que todavía no la veas».
 - Dejar los enlaces personales o de seguimiento como marcadores (`{{LINK_OPINION}}` y similares) y listarlos en la nota de entrega. Nunca copiar un enlace personal de otro email: llevan el correo del destinatario.
 - Español neutro con tuteo, sin voseo, sin países, aplicando la tabla **Términos a evitar**. Los nombres de botones y campos van como en la interfaz.
-- Extensión: el cuerpo del email, sin contar el pie, entre 200 y 350 palabras.
+- Extensión: el cuerpo del email, entre 200 y 350 palabras.
 - No envías emails ni creas borradores en el correo de nadie: entregas los archivos y el equipo de marketing los envía.
 
 ## Output Format

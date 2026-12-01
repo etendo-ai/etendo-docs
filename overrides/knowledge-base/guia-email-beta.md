@@ -35,9 +35,8 @@ Las secciones van en este orden, el mismo de la plantilla. Las marcadas como opc
 | 8 | Captura de detalle *(opcional)* | Una captura publicada que muestre el momento clave del flujo, con una leyenda de una línea. |
 | 9 | Dónde se encuentra | Línea con 📍 y **Lo encontrarás**, con los nombres de la interfaz. |
 | 10 | Antes de empezar | Bloque gris con lo que el usuario tiene que saber: limitaciones, condiciones o cambios respecto a lo de antes. De 2 a 4 puntos con •. |
-| 11 | Llamada a la acción | Un solo botón principal (con borde, sin relleno), que lleva al artículo de ayuda. El texto del botón dice qué aprende el lector y sobre qué (por ejemplo, «Ver cómo añadir una dirección a un contacto»), y la URL lleva a la sección exacta (`#ancla`) si el artículo es largo. Debajo, *(opcional)* una frase que invite a probarlo y un enlace secundario a otro artículo de la Academy. |
+| 11 | Llamada a la acción | Un solo botón principal (con borde, sin relleno), que lleva al artículo de ayuda. El texto del botón dice qué aprende el lector y sobre qué (por ejemplo, «Ver cómo añadir una dirección a un contacto»), y la URL lleva a la sección exacta (`#ancla`) si el artículo es largo. Debajo, *(opcional)* una frase que invite a probarlo y un enlace secundario a otro artículo de Etendo Academy. |
 | 12 | Opinión | Bloque oscuro «Estás en la beta: tu opinión decide qué sigue» con el botón **Dar mi opinión** (`{{LINK_OPINION}}`) y la invitación a responder al email. |
-| 13 | Pie | Por qué recibe el email y que puede responder si tiene dudas. |
 
 El email solo lo reciben testers que ya tienen la funcionalidad activada. No se avisa de activación progresiva ni se escribe «si ya lo tienes activado» o «puede que todavía no la veas».
 
@@ -47,7 +46,7 @@ El email solo lo reciben testers que ya tienen la funcionalidad activada. No se 
 - Se puede ser más entusiasta que en un artículo de ayuda, pero sin superlativos vacíos («revolucionario», «increíble») ni promesas que la funcionalidad no cumpla.
 - Cada beneficio habla del negocio del lector: «Cobras con menos recordatorios», no «Se muestra el saldo pendiente».
 - Frases cortas. Una idea por frase.
-- Extensión del cuerpo, sin el pie: entre 200 y 350 palabras. Si el email lleva **Qué te pedimos**, puede pasar algo de 350; se indica en la nota de entrega.
+- Extensión del cuerpo: entre 200 y 350 palabras. Si el email lleva **Qué te pedimos**, puede pasar algo de 350; se indica en la nota de entrega.
 - Todo lo que se afirma tiene que estar en la documentación aprobada o haberlo confirmado el equipo de producto. Lo segundo se lista en la nota de entrega para que se agregue a la documentación.
 - Se cuenta lo que el usuario ve y hace en su pantalla. Nada de cómo funcionaba antes por dentro ni de lo que el sistema calcula solo.
 - Si el cambio no afecta a lo que el usuario ya tiene (sus documentos se imprimen igual, sus datos siguen ahí), se dice. Si afecta a datos que ya tenía, se cuenta cómo adaptarlos.
@@ -68,7 +67,7 @@ No se cambian los colores ni las tipografías de la plantilla.
 | Números de los pasos y botón de opinión | `#b8fa50` |
 | Etiqueta de área y de sección, botón principal (borde y texto) y enlaces | `#325cff` |
 | Texto del bloque de opinión | `#ffffff` y `#d6d9e0` |
-| Texto secundario (aviso de beta, frase bajo el botón, pie) | `#4a4852` |
+| Texto secundario (aviso de beta, frase bajo el botón) | `#4a4852` |
 | Leyendas de las capturas | `#6b7280` |
 | Fondo exterior, diagrama de pasos y bloque «Antes de empezar» | `#f3f5f9` |
 | Borde de las capturas | `#e3e7ec` |
