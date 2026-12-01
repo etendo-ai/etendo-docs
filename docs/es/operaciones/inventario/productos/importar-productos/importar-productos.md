@@ -1,5 +1,6 @@
 ---
 title: Importar productos
+description: Da de alta muchos productos a la vez desde un archivo CSV o Excel, revisa los errores y corrígelos antes de terminar.
 tags:
     - Producto
     - Inventario
@@ -14,7 +15,7 @@ Si necesitas dar de alta varios productos a la vez, en vez de crearlos uno por u
 ## Antes de empezar
 
 - **Solo se crean productos nuevos.** Si el **Código** ya existe, la fila se omite y el producto no se actualiza (tampoco sus precios). Si repites el mismo código en varias filas, solo se importa la primera.
-- **Las categorías que no existen se crean automáticamente al importar.** Si quieres configurar una categoría tú mismo (por ejemplo, para definir sus cuentas contables), créala antes desde [Crear y configurar una categoría de producto](../crear-una-categoria-de-producto/crear-una-categoria-de-producto.md).
+- **Las categorías que no existen se crean automáticamente al importar.** Si quieres configurar una categoría tú mismo (por ejemplo, para elegir su identificador o marcarla como predeterminada), créala antes desde [Crear y configurar una categoría de producto](../crear-una-categoria-de-producto/crear-una-categoria-de-producto.md).
 
 ## Abre la ventana de importación
 
@@ -36,7 +37,7 @@ Si necesitas dar de alta varios productos a la vez, en vez de crearlos uno por u
     </figure>
 
 2. Completa una fila por producto. Consulta qué va en cada columna en [Columnas de la plantilla](#columnas-de-la-plantilla).
-3. Vuelve a la ventana **Importar** y arrastra tu archivo a la zona indicada, o haz clic para seleccionarlo desde tu ordenador.
+3. Vuelve a la ventana **Importar** y arrastra tu archivo a la zona indicada, o haz clic para seleccionarlo desde tu equipo.
 
 ## Columnas de la plantilla
 
@@ -76,7 +77,7 @@ Etendo separa las filas de tu archivo en tres pestañas: **Todas**, **Correctas*
 
 <figure markdown="span">
   ![Ventana Importar con una fila en la pestaña Errores y el campo Código vacío resaltado](assets/importar-productos-4.jpg)
-  <figcaption>Pestaña Errores: fila sin Código, editable en la misma tabla.</figcaption>
+  <figcaption>Pestaña Errores: fila sin Código, que puedes corregir en la misma tabla.</figcaption>
 </figure>
 
 Para cada fila de la pestaña **Errores**, elige una opción:

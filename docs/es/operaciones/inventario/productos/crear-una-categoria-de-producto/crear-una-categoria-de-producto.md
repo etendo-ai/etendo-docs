@@ -1,57 +1,54 @@
 ---
+title: Crear y configurar una categoría de producto
+description: Crea categorías para agrupar tus productos, elige cuál se propone por defecto, indica sus cuentas contables y edítalas, desactívalas o elimínalas cuando ya no las uses.
 tags:
     - Categoría de producto
-    - Producto
     - Inventario
+    - Productos
     - Etendo
 ---
 
 # Crear y configurar una categoría de producto
 
-Este artículo cubre cómo crear una categoría de producto y configurar la información contable que hereda cada producto asignado a ella.
+Sigue esta guía cuando quieras agrupar tus productos, por ejemplo «Cuerdas», «Mochilas y accesorios» o «Alimentación y bebidas». Cada producto pertenece a una categoría, y con ella puedes filtrar y ordenar la lista de productos.
 
-## Ve a la ventana Categoría del producto
-
-Ve a **[Inventario > Categoría del producto](https://app.etendo.ai/product-category){target="_blank"}** y haz clic en **+ Nueva categoría**.
+## Crear una categoría
 
 <figure markdown="span">
-  ![Vista lista de Categoría del producto](assets/como-crear-una-categoria-de-producto-1.png)
-  <figcaption>Vista lista de Categoría del producto, con los íconos de editar y eliminar al pasar el cursor.</figcaption>
+  ![Vista lista de Categoría del producto con las columnas Identificador, Nombre y Valor por defecto](assets/como-crear-una-categoria-de-producto-1.png)
+  <figcaption>Vista lista de Categoría del producto. La columna Valor por defecto indica qué categoría se propone al crear un producto.</figcaption>
 </figure>
 
-## Completa el formulario
+1. Accede a **[Inventario > Categoría del producto](https://app.etendo.ai/product-category){target="_blank"}** y haz clic en **+ Nueva categoría**.
+2. Completa los datos:
+    - **Nombre** *(obligatorio)* — el nombre de la categoría, por ejemplo «Equipo de escalada».
+    - **Identificador** *(obligatorio)* — un código único, por ejemplo `EQUIPO_DE_ESCALADA`.
+    - **Valor por defecto** — márcala si quieres que esta categoría venga ya elegida al crear un producto. Solo una categoría puede ser la predeterminada.
+    - **Activo** — mientras esté marcada, la categoría se puede asignar a productos. Viene marcada.
+    - **Descripción** *(opcional)*.
+3. Haz clic en **Guardar**.
 
 <figure markdown="span">
-  ![Formulario de categoría con la pestaña Contabilidad](assets/como-crear-una-categoria-de-producto-2.png)
-  <figcaption>Formulario de la categoría, con la pestaña Contabilidad y sus cuatro cuentas.</figcaption>
+  ![Formulario de una categoría de producto con Nombre, Identificador, Valor por defecto, Activo, Descripción y las pestañas Contabilidad y Adjuntos](assets/como-crear-una-categoria-de-producto-2.png)
+  <figcaption>Formulario de una categoría de producto, con las pestañas Contabilidad y Adjuntos debajo.</figcaption>
 </figure>
 
-- **Nombre** *(obligatorio)* — Nombre descriptivo. Ej. "Materiales".
-- **Identificador** *(obligatorio)* — Código único de la categoría. Ej. `CAT-MAT`.
-- **Descripción** *(opcional)*.
-- **Valor por defecto** *(opcional)* — Si lo activas, esta categoría se preselecciona al crear un producto nuevo.
-- **Agrupable** *(opcional)* — Actívalo si esta categoría es solo una carpeta para organizar otras categorías (por ejemplo, una categoría "Bebidas" que agrupa a "Bebidas con alcohol" y "Bebidas sin alcohol"). Una categoría agrupable no se puede asignar directamente a un producto.
+Debajo del formulario tienes dos pestañas:
 
-## Configura la contabilidad de la categoría
+- **Contabilidad** — las cuentas contables de los productos de la categoría: **Inmovilizado del producto**, **Gastos del producto**, **Ingresos por el producto**, **Costo del producto** y **Desviación pr. factura**. Haz clic en **+ Añadir línea** para indicarlas. Si no sabes qué cuentas usar, consúltalo con quien lleve tu contabilidad.
+- **Adjuntos** — archivos asociados a la categoría, como un catálogo del proveedor. Se activa al guardar la categoría.
 
-En la pestaña **Contabilidad** defines las cuentas que van a heredar todos los productos asignados a esta categoría:
+## Editar, desactivar o eliminar una categoría
 
-- **Inmovilizado del producto** — cuenta donde se valoriza el stock de estos productos mientras están en el almacén.
-- **Gastos del producto** — cuenta que se usa al comprarlos.
-- **Ingresos por el producto** — cuenta que se usa al venderlos.
-- **Costo del producto** — cuenta donde se registra su costo de venta.
-
-Una vez guardada la categoría, cualquier producto que la use toma esta configuración contable automáticamente, sin necesidad de definirla producto por producto.
-
-También puedes usar la pestaña **Adjuntos** para asociar archivos a la categoría.
-
----
+- **Editar** — abre la categoría desde la lista, o pasa el cursor sobre su fila y haz clic en **Editar**. Cambia lo que necesites y haz clic en **Guardar**.
+- **Desactivar** — abre la categoría, desmarca **Activo** y haz clic en **Guardar**. Deja de proponerse para productos nuevos, pero los que ya la tienen la conservan.
+- **Eliminar** — pasa el cursor sobre su fila y haz clic en **Eliminar**, o usa el icono de papelera dentro de la categoría. Confirma en la ventana **Eliminar registro**. Si la categoría ya tiene productos, desactívala en lugar de eliminarla.
 
 ## Artículos Relacionados
 
 - [Crear un producto](../crear-un-producto/crear-un-producto.md)
+- [Gestionar tus productos](../index.md)
 - [Importar productos](../importar-productos/importar-productos.md)
-- [¿Qué es la sección de Productos?](../index.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
