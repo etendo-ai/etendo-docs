@@ -6,7 +6,7 @@ tags:
   - Clientes
   - Proveedores
   - Etendo
-features: [contact-category-type]
+features: [contact-category-type, structured-address-for-sepa]
 ---
 
 # Cómo crear un contacto
