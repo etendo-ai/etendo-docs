@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!--
+  Plantilla del email para testers beta de Etendo.
+  Reglas: overrides/knowledge-base/guia-email-beta.md
+  Ejemplo aprobado: comunicaciones/portal-del-cliente/email-beta.html
+  Reemplaza cada {{MARCADOR}}; deja {{LINK_OPINION}} para marketing.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>{{ASUNTO}}</title>
+<style>
+  @media only screen and (max-width:620px){
+    .container{width:100% !important;}
+    .px{padding-left:20px !important;padding-right:20px !important;}
+    .col{display:block !important;width:100% !important;}
+    .col-img{padding:0 0 16px 0 !important;text-align:center !important;}
+    .h1{font-size:26px !important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f3f5f9;">
+
+<!-- Preheader: lo que se ve junto al asunto en la bandeja de entrada -->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#f3f5f9;font-size:1px;line-height:1px;">
+{{TEXTO_PREVIO — máx. 90 caracteres}}&#8202;&#847;&#8202;&#847;&#8202;&#847;&#8202;&#847;&#8202;&#847;&#8202;&#847;&#8202;&#847;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f5f9;">
+<tr><td align="center" style="padding:32px 12px;">
+
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;background:#ffffff;border:1px solid #e3e7ec;border-radius:12px;">
+
+  <!-- 1. CABECERA. Quita la etiqueta Beta si la funcionalidad no está en beta. -->
+  <tr><td class="px" style="padding:18px 32px;background:#1b1a1f;border-radius:12px 12px 0 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td style="font:700 12px/1.3 'Space Mono',Courier,monospace;letter-spacing:.08em;text-transform:uppercase;color:#b8fa50;">Etendo &middot; Novedades</td>
+      <td align="right"><span style="display:inline-block;padding:4px 10px;border-radius:999px;background:#6b2fd6;color:#ffffff;font:700 11px/1.2 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;letter-spacing:.04em;text-transform:uppercase;">Beta</span></td>
+    </tr></table>
+  </td></tr>
+
+  <!-- 2-3. TITULAR (máx. 8 palabras) Y ENTRADILLA (1-2 frases; el beneficio clave en negrita) -->
+  <tr><td class="px" style="padding:32px 32px 8px;">
+    <div class="h1" style="font:800 30px/1.2 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;letter-spacing:-0.02em;color:#1b1a1f;">{{TITULAR}}</div>
+  </td></tr>
+  <tr><td class="px" style="padding:8px 32px 24px;font:400 16px/1.6 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;">
+    {{ENTRADILLA}} <strong style="color:#1b1a1f;">{{BENEFICIO_CLAVE}}</strong>.
+  </td></tr>
+
+  <!-- 4. CAPTURA PRINCIPAL. URL absoluta de https://help.etendo.ai/ que responda 200. -->
+  <tr><td class="px" style="padding:0 32px 8px;">
+    <img src="{{URL_CAPTURA_PRINCIPAL}}" width="536" alt="{{ALT_CAPTURA_PRINCIPAL}}" style="display:block;width:100%;max-width:536px;height:auto;border:1px solid #e3e7ec;border-radius:10px;">
+  </td></tr>
+  <tr><td class="px" style="padding:0 32px 32px;font:400 13px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#6b7280;text-align:center;">
+    {{LEYENDA_CAPTURA_PRINCIPAL}}
+  </td></tr>
+
+  <!-- 5. QUÉ GANAS: de 2 a 4 beneficios. Cada <tr> es uno; el último no lleva padding inferior. Colores de los números: azul #f0f4ff/#325cff, verde #edfed3/#3a5a00, violeta #f5f0ff/#6b2fd6. -->
+  <tr><td class="px" style="padding:0 32px 8px;font:700 12px/1.3 'Space Mono',Courier,monospace;letter-spacing:.08em;text-transform:uppercase;color:#325cff;">Qué ganas</td></tr>
+  <tr><td class="px" style="padding:8px 32px 24px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr>
+        <td width="44" valign="top" style="padding:0 0 18px;"><div style="width:32px;height:32px;border-radius:8px;background:#f0f4ff;color:#325cff;font:800 16px/32px 'Plus Jakarta Sans',Arial,sans-serif;text-align:center;">1</div></td>
+        <td valign="top" style="padding:0 0 18px;font:400 15px/1.55 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{BENEFICIO_1_TITULO}}</strong><br>{{BENEFICIO_1_TEXTO}}</td>
+      </tr>
+      <tr>
+        <td width="44" valign="top" style="padding:0 0 18px;"><div style="width:32px;height:32px;border-radius:8px;background:#edfed3;color:#3a5a00;font:800 16px/32px 'Plus Jakarta Sans',Arial,sans-serif;text-align:center;">2</div></td>
+        <td valign="top" style="padding:0 0 18px;font:400 15px/1.55 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{BENEFICIO_2_TITULO}}</strong><br>{{BENEFICIO_2_TEXTO}}</td>
+      </tr>
+      <tr>
+        <td width="44" valign="top"><div style="width:32px;height:32px;border-radius:8px;background:#f5f0ff;color:#6b2fd6;font:800 16px/32px 'Plus Jakarta Sans',Arial,sans-serif;text-align:center;">3</div></td>
+        <td valign="top" style="font:400 15px/1.55 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{BENEFICIO_3_TITULO}}</strong><br>{{BENEFICIO_3_TEXTO}}</td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- 6. CÓMO FUNCIONA: de 3 a 5 pasos. Entre paso y paso va la fila con la línea vertical. El último paso lleva la marca ✓ en azul y es el resultado para el usuario. -->
+  <tr><td class="px" style="padding:8px 32px 8px;font:700 12px/1.3 'Space Mono',Courier,monospace;letter-spacing:.08em;text-transform:uppercase;color:#325cff;">Cómo funciona</td></tr>
+  <tr><td class="px" style="padding:8px 32px 28px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f5f9;border-radius:12px;">
+      <tr><td style="padding:22px 20px 6px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <!-- Paso 1 -->
+          <tr>
+            <td width="40" valign="top" align="center"><div style="width:28px;height:28px;border-radius:999px;background:#1b1a1f;color:#b8fa50;font:800 13px/28px 'Plus Jakarta Sans',Arial,sans-serif;">1</div></td>
+            <td valign="top" style="padding:3px 0 0 8px;font:400 14px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{PASO_1_TITULO}}</strong><br>{{PASO_1_TEXTO}}</td>
+          </tr>
+          <tr><td align="center" style="padding:4px 0;"><div style="width:2px;height:18px;background:#c3d0ff;margin:0 auto;"></div></td><td></td></tr>
+          <!-- Paso 2 -->
+          <tr>
+            <td width="40" valign="top" align="center"><div style="width:28px;height:28px;border-radius:999px;background:#1b1a1f;color:#b8fa50;font:800 13px/28px 'Plus Jakarta Sans',Arial,sans-serif;">2</div></td>
+            <td valign="top" style="padding:3px 0 0 8px;font:400 14px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{PASO_2_TITULO}}</strong><br>{{PASO_2_TEXTO}}</td>
+          </tr>
+          <tr><td align="center" style="padding:4px 0;"><div style="width:2px;height:18px;background:#c3d0ff;margin:0 auto;"></div></td><td></td></tr>
+          <!-- Paso 3 -->
+          <tr>
+            <td width="40" valign="top" align="center"><div style="width:28px;height:28px;border-radius:999px;background:#1b1a1f;color:#b8fa50;font:800 13px/28px 'Plus Jakarta Sans',Arial,sans-serif;">3</div></td>
+            <td valign="top" style="padding:3px 0 0 8px;font:400 14px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{PASO_3_TITULO}}</strong><br>{{PASO_3_TEXTO}}</td>
+          </tr>
+          <tr><td align="center" style="padding:4px 0;"><div style="width:2px;height:18px;background:#c3d0ff;margin:0 auto;"></div></td><td></td></tr>
+          <!-- Paso 4 -->
+          <tr>
+            <td width="40" valign="top" align="center" style="padding-bottom:16px;"><div style="width:28px;height:28px;border-radius:999px;background:#325cff;color:#ffffff;font:800 13px/28px 'Plus Jakarta Sans',Arial,sans-serif;">&#10003;</div></td>
+            <td valign="top" style="padding:3px 0 16px 8px;font:400 14px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;"><strong style="color:#1b1a1f;">{{RESULTADO_TITULO}}</strong><br>{{RESULTADO_TEXTO}}</td>
+          </tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- 7. CAPTURA DE DETALLE (opcional): el momento clave del flujo. -->
+  <tr><td class="px" style="padding:0 32px 8px;">
+    <img src="{{URL_CAPTURA_DETALLE}}" width="536" alt="{{ALT_CAPTURA_DETALLE}}" style="display:block;width:100%;max-width:536px;height:auto;border:1px solid #e3e7ec;border-radius:10px;">
+  </td></tr>
+  <tr><td class="px" style="padding:0 32px 32px;font:400 13px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#6b7280;text-align:center;">
+    {{LEYENDA_CAPTURA_DETALLE}}
+  </td></tr>
+
+  <!-- 8. BLOQUE LATERAL (opcional): imagen pequeña (160 px) con texto al lado; por ejemplo, la versión para teléfono. -->
+  <tr><td class="px" style="padding:0 32px 32px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid #e3e7ec;border-radius:12px;">
+      <tr>
+        <td class="col col-img" width="190" valign="middle" style="padding:20px 0 20px 20px;">
+          <img src="{{URL_IMAGEN_LATERAL}}" width="160" alt="{{ALT_IMAGEN_LATERAL}}" style="display:inline-block;width:160px;height:auto;border:1px solid #e3e7ec;border-radius:14px;">
+        </td>
+        <td class="col" valign="middle" style="padding:20px 24px;font:400 15px/1.55 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;">
+          <div style="font:800 18px/1.3 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#1b1a1f;margin-bottom:6px;">{{LATERAL_TITULO}}</div>
+          {{LATERAL_TEXTO}}
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <!-- 9. ANTES DE EMPEZAR: de 2 a 4 puntos. El último <tr> no lleva padding-bottom. -->
+  <tr><td class="px" style="padding:0 32px 32px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f0ff;border:1px solid #d9c7ff;border-radius:12px;">
+      <tr><td style="padding:20px 24px;font:400 14px/1.55 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#40465c;">
+        <div style="font:700 15px/1.3 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#6b2fd6;margin-bottom:10px;">Antes de empezar</div>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+          <tr><td width="18" valign="top" style="color:#6b2fd6;font-weight:700;">&bull;</td><td style="padding-bottom:8px;">{{SABER_1}}</td></tr>
+          <tr><td width="18" valign="top" style="color:#6b2fd6;font-weight:700;">&bull;</td><td style="padding-bottom:8px;">{{SABER_2}}</td></tr>
+          <tr><td width="18" valign="top" style="color:#6b2fd6;font-weight:700;">&bull;</td><td>{{SABER_3}}</td></tr>
+        </table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- 10. LLAMADA A LA ACCIÓN: un solo botón, al artículo de ayuda publicado. -->
+  <tr><td class="px" align="center" style="padding:0 32px 12px;">
+    <a href="{{URL_ARTICULO}}" style="display:inline-block;padding:14px 28px;border-radius:999px;background:#325cff;color:#ffffff;font:700 15px/1 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;text-decoration:none;">{{TEXTO_BOTON}}</a>
+  </td></tr>
+  <tr><td class="px" align="center" style="padding:0 32px 32px;font:400 13px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#6b7280;">
+    {{INVITACION_A_PROBAR}}
+  </td></tr>
+
+  <!-- 11. OPINIÓN: {{LINK_OPINION}} lo completa marketing o la herramienta de envío. -->
+  <tr><td class="px" style="padding:0 32px 28px;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#1b1a1f;border-radius:12px;">
+      <tr><td style="padding:22px 24px;font:400 14px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#d6d9e0;">
+        <div style="font:700 16px/1.3 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#ffffff;margin-bottom:4px;">Estás en la beta: tu opinión decide qué sigue</div>
+        Cuéntanos qué te funciona y qué no. Responde a este email o déjanos tu opinión en un minuto.
+        <div style="margin-top:14px;"><a href="{{LINK_OPINION}}" style="display:inline-block;padding:11px 20px;border-radius:999px;background:#b8fa50;color:#1b1a1f;font:700 14px/1 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;text-decoration:none;">Dar mi opinión</a></div>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- 12. PIE. Si no es beta, quita la segunda frase. -->
+  <tr><td class="px" style="padding:16px 32px 28px;border-top:1px solid #e3e7ec;font:400 12px/1.5 'Plus Jakarta Sans',Arial,Helvetica,sans-serif;color:#6b7280;">
+    Recibes este email porque participas en el programa beta de Etendo. {{FUNCIONALIDAD}} se está activando de forma progresiva; si todavía no la ves en tu cuenta, responde a este mensaje y lo revisamos.
+  </td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

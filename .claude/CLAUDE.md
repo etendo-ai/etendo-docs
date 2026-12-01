@@ -21,3 +21,8 @@ Cualquier rechazo en Revisor, QA o Aprobador vuelve siempre al Escritor, quien r
 - `python3 overrides/knowledge-base/check_docs.py [archivos.md]` hace las comprobaciones que no necesitan criterio: front matter, artículos relacionados, términos a evitar, voseo, países, listas, imágenes, enlaces y capturas recortadas. Sin argumentos revisa los `.md` de `docs/` modificados según git. Correrlo antes de dar por terminado cualquier cambio en `docs/`.
 - Cada rol del pipeline tiene una checklist corta en `overrides/knowledge-base/checklists/`. Revisor, QA y Aprobador leen su checklist, no la guía entera.
 - El pipeline completo (Escritor → Revisor → QA → Aprobador) es para artículos nuevos o reescrituras. Para correcciones puntuales (léxico, un enlace, una captura) basta con `check_docs.py` sin errores y una sola revisión de todo el lote.
+
+## Comunicación externa
+
+- Fuera del pipeline Escritor → Revisor → QA → Aprobador está el agente de Comunicación (Carla, `egdocs-comunicacion`). Cuando una funcionalidad ya está documentada, aprobada y publicada, convierte esa documentación en el email HTML para el grupo de testers beta, que envía el equipo de marketing.
+- Sus reglas están en `overrides/knowledge-base/guia-email-beta.md`, la plantilla en `overrides/knowledge-base/plantillas/email-beta.html` y los emails entregados en `comunicaciones/<slug>/`.
