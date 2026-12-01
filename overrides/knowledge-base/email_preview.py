@@ -10,7 +10,9 @@ Esa copia NO se envía: Gmail y la mayoría de clientes de correo bloquean
 las imágenes incrustadas.
 
 Uso:
-    python3 overrides/knowledge-base/email_preview.py comunicaciones/<slug>/email-beta.html
+    python3 overrides/knowledge-base/email_preview.py <carpeta>/email-beta.html
+
+<carpeta> está fuera del repositorio: el email no se commitea.
 
 Crea email-beta-vista-previa.html junto al original. Sale con código 1 si
 alguna imagen de help.etendo.ai no está en docs/es/.

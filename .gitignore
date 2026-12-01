@@ -12,3 +12,7 @@ fyso/team.json
 
 # Configuracion local de Claude Code (puede contener credenciales)
 .claude/settings.local.json
+
+# Emails para testers beta: son salida de la conversación, no del proyecto
+comunicaciones/
+*-vista-previa.html

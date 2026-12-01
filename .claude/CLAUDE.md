@@ -25,4 +25,4 @@ Cualquier rechazo en Revisor, QA o Aprobador vuelve siempre al Escritor, quien r
 ## Comunicación externa
 
 - Fuera del pipeline Escritor → Revisor → QA → Aprobador está el agente de Comunicación (Carla, `egdocs-comunicacion`). Cuando una funcionalidad ya está documentada, aprobada y publicada, convierte esa documentación en el email HTML para el grupo de testers beta, que envía el equipo de marketing.
-- Sus reglas están en `overrides/knowledge-base/guia-email-beta.md`, la plantilla en `overrides/knowledge-base/plantillas/email-beta.html` y los emails entregados en `comunicaciones/<slug>/`.
+- Sus reglas están en `overrides/knowledge-base/guia-email-beta.md`, la plantilla en `overrides/knowledge-base/plantillas/email-beta.html` y un ejemplo aprobado en `overrides/knowledge-base/plantillas/ejemplo-email-beta-portal-del-cliente.html`. El email que genera es una salida de la conversación: no se guarda en el repositorio ni se commitea.
