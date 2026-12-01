@@ -6,6 +6,7 @@ tags:
   - Clientes
   - Proveedores
   - Etendo
+features: [structured-address-for-sepa]
 ---
 
 # Gestionar tus contactos
