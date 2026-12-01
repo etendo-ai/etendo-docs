@@ -121,6 +121,7 @@ plugins:
                         - Importar productos: operaciones/inventario/productos/importar-productos/importar-productos.md
                         - Crear y configurar una categoría de producto: operaciones/inventario/productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md
                         - Editar o eliminar un producto: operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto.md
+                        - Consultar los movimientos de un producto: operaciones/inventario/productos/consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto.md
                         - Gestionar tarifas de producto: operaciones/inventario/productos/gestionar-tarifas-de-producto/gestionar-tarifas-de-producto.md
                     - Almacén:
                         - operaciones/inventario/almacenes/index.md
