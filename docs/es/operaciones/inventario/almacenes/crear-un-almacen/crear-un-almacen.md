@@ -1,4 +1,6 @@
 ---
+title: Crear un almacén
+description: Da de alta un almacén con su nombre, su código y su dirección, y edítalo o elimínalo cuando lo necesites.
 tags:
     - Almacén
     - Inventario
@@ -7,7 +9,7 @@ tags:
 
 # Crear un almacén
 
-Este artículo cubre cómo dar de alta un almacén nuevo en Etendo.
+Sigue esta guía cuando necesites dar de alta un lugar donde guardas mercancía: un almacén, una nave o una tienda.
 
 ## Ve a la ventana Almacén
 
@@ -44,22 +46,27 @@ Para el detalle de cada campo, consulta [Añadir una dirección](../../../../com
 Cuando termines de completar el formulario, haz clic en **Guardar**.
 
 !!! info "Los datos de stock aparecen después de guardar"
-    Hasta que el almacén no esté guardado, el panel de datos de stock muestra $0,00 y 0 productos, la pestaña Productos muestra "No hay stock para este almacén" y la pestaña Transacciones muestra "No se encontraron transacciones para este almacén". Una vez guardado y con movimientos, vas a poder ver ahí el stock y la valoración de cada producto en este almacén.
+    Hasta que el almacén no tiene movimientos, el panel **Datos de stock** muestra 0,00 € y 0 productos, y las pestañas **Productos** y **Transacciones** aparecen vacías. Con el primer movimiento verás ahí el stock y la valoración de cada producto en este almacén.
 
 <figure markdown="span">
   ![Ficha de un almacén recién guardado](assets/como-crear-un-almacen-2.png)
   <figcaption>Ficha de un almacén recién guardado, todavía sin movimientos de stock.</figcaption>
 </figure>
 
-Al guardar, el almacén queda disponible para registrar su stock. Puedes hacerlo de dos formas: con un recuento desde la ventana **Inventario físico**, o registrando compras a proveedores — el stock se suma al completar el albarán de compra correspondiente.
+Al guardar, el almacén queda disponible para registrar su stock. Puedes hacerlo de dos formas: con un recuento desde la ventana [Inventario físico](../../inventario-fisico/inventario-fisico.md), o registrando lo que te llega de tus proveedores, porque el stock se suma al confirmar el [albarán de compra](../../../compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md).
+
+## Editar o eliminar un almacén
+
+- **Editar** — abre el almacén desde la lista, o pasa el cursor sobre su fila y haz clic en **Editar**. Cambia lo que necesites y haz clic en **Guardar**.
+- **Eliminar** — pasa el cursor sobre su fila y haz clic en **Eliminar**, o usa el icono de papelera dentro del almacén, y confirma en la ventana **Eliminar registro**. Si el almacén ya tiene movimientos de stock, Etendo no deja eliminarlo.
 
 ---
 
 ## Artículos Relacionados
 
-- [¿Qué es la sección Almacén?](../index.md)
-- [¿Qué es la sección de Productos?](../../productos/index.md)
+- [Gestionar tus almacenes](../index.md)
+- [Gestionar tus productos](../../productos/index.md)
 - [¿Qué es la sección Inventario?](../../que-es-inventario/que-es-inventario.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

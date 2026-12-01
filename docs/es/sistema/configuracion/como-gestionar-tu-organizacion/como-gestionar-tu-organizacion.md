@@ -155,4 +155,4 @@ Apenas modificas uno de estos últimos campos, aparece al pie de la pantalla una
 - [Cómo Activar tu Sistema Fiscal](../../../impuestos/como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md) — configura el sistema fiscal (SII, TicketBAI o VERI\*FACTU) que hace aparecer la sección Certificado digital.
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

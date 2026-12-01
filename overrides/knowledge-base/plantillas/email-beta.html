@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<!-- PLANTILLA del email para testers beta. Reglas en overrides/knowledge-base/guia-email-beta.md.
+     Ejemplo aprobado: overrides/knowledge-base/plantillas/ejemplo-email-beta-portal-del-cliente.html.
+     El email terminado no se guarda en el repositorio: es una salida de la conversación.
+     Reemplaza cada texto entre [CORCHETES] y quita los bloques marcados como (opcional) si no se usan. -->
+<title>[TITULAR]</title>
+</head>
+<body bgcolor="#F3F5F9" style="margin:0;padding:0;background-color:#F3F5F9;">
+<!-- Preheader (oculto): texto previo, máximo 90 caracteres -->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#F3F5F9;">[TEXTO PREVIO]</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F3F5F9" style="background-color:#F3F5F9;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:100%;">
+
+<!-- Barra superior (fondo noche horneado en la imagen). Imagen fija de marca: la aloja marketing. -->
+<tr><td bgcolor="#1B1A1F" style="padding:0;background-color:#1B1A1F;border-radius:12px 12px 0 0;">
+<!-- ANTES DE ENVIAR: reemplazar {{IMG_BARRA}} por la URL alojada de barra.png. -->
+<img src="{{IMG_BARRA}}" width="600" alt="etendo.ai · Novedades · Beta" style="display:block;border:0;width:100%;max-width:600px;height:auto;">
+</td></tr>
+
+<!-- Tarjeta -->
+<tr><td bgcolor="#FFFFFF" style="background-color:#FFFFFF;border-radius:0 0 12px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+<!-- Imagen de cabecera: la diseña y aloja marketing para cada email. -->
+<tr><td bgcolor="#FFFFFF" style="background-color:#FFFFFF;">
+<!-- ANTES DE ENVIAR: reemplazar {{IMG_CABECERA}} por la URL alojada de la imagen (p. ej. HubSpot Files). -->
+<img src="{{IMG_CABECERA}}" width="600" alt="[DESCRIPCIÓN DE LA IMAGEN DE CABECERA]" style="display:block;border:0;width:100%;max-width:600px;height:auto;">
+</td></tr>
+
+<tr><td bgcolor="#FFFFFF" style="padding:28px 32px 8px 32px;background-color:#FFFFFF;font-family:'Plus Jakarta Sans',Arial,sans-serif;color:#1B1A1F;">
+
+<!-- Área del producto (Ventas, Contactos, Tesorería…) -->
+<p style="margin:0;font-family:'Space Mono','Courier New',monospace;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#325CFF;">[ÁREA]</p>
+
+<h1 style="margin:8px 0 12px 0;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:28px;line-height:34px;font-weight:800;color:#1B1A1F;">[TITULAR]</h1>
+
+<!-- Entradilla: qué es y qué gana el usuario, en 2 o 3 frases -->
+<p style="margin:0 0 16px 0;font-size:16px;line-height:24px;color:#1B1A1F;">[ENTRADILLA]</p>
+
+<!-- Frase gancho que introduce los beneficios -->
+<p style="margin:0 0 8px 0;font-size:16px;line-height:24px;font-weight:700;color:#1B1A1F;">[GANCHO]:</p>
+
+<!-- Beneficios: de 2 a 4 -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="padding:6px 0;font-size:16px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;">✓ <strong>[BENEFICIO 1]:</strong> [frase].</td></tr>
+<tr><td style="padding:6px 0;font-size:16px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;">✓ <strong>[BENEFICIO 2]:</strong> [frase].</td></tr>
+<tr><td style="padding:6px 0;font-size:16px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;">✓ <strong>[BENEFICIO 3]:</strong> [frase].</td></tr>
+</table>
+
+<!-- Cómo funciona: de 3 a 5 pasos. Si el email pide pruebas a los testers, este bloque se titula «Qué te pedimos» y cada fila es una prueba. -->
+<p style="margin:24px 0 8px 0;font-family:'Space Mono','Courier New',monospace;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#325CFF;">Cómo funciona</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F3F5F9" style="background-color:#F3F5F9;border-radius:10px;">
+<tr><td bgcolor="#F3F5F9" style="padding:12px 16px;background-color:#F3F5F9;border-radius:10px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td width="32" valign="top" style="padding:6px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" height="24" align="center" bgcolor="#1B1A1F" style="background-color:#1B1A1F;border-radius:12px;font-family:'Space Mono','Courier New',monospace;font-size:13px;font-weight:700;color:#B8FA50;line-height:24px;">1</td></tr></table></td>
+<td valign="top" style="padding:6px 0;font-size:15px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;"><strong>[PASO 1]</strong> [detalle].</td>
+</tr>
+<tr>
+<td width="32" valign="top" style="padding:6px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" height="24" align="center" bgcolor="#1B1A1F" style="background-color:#1B1A1F;border-radius:12px;font-family:'Space Mono','Courier New',monospace;font-size:13px;font-weight:700;color:#B8FA50;line-height:24px;">2</td></tr></table></td>
+<td valign="top" style="padding:6px 0;font-size:15px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;"><strong>[PASO 2]</strong> [detalle].</td>
+</tr>
+<tr>
+<td width="32" valign="top" style="padding:6px 0;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" height="24" align="center" bgcolor="#1B1A1F" style="background-color:#1B1A1F;border-radius:12px;font-family:'Space Mono','Courier New',monospace;font-size:13px;font-weight:700;color:#B8FA50;line-height:24px;">3</td></tr></table></td>
+<td valign="top" style="padding:6px 0;font-size:15px;line-height:24px;color:#1B1A1F;font-family:'Plus Jakarta Sans',Arial,sans-serif;"><strong>[PASO 3]</strong> [detalle].</td>
+</tr>
+</table>
+</td></tr>
+</table>
+
+<!-- Captura de detalle (opcional): una captura publicada en https://help.etendo.ai/ -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;">
+<tr><td align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;">
+<img src="https://help.etendo.ai/[RUTA]/assets/[CAPTURA].png" width="536" alt="[DESCRIPCIÓN DE LA CAPTURA]" style="display:block;border:1px solid #E3E7EC;border-radius:10px;width:100%;max-width:536px;height:auto;">
+</td></tr>
+<tr><td align="center" style="padding-top:8px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:13px;line-height:20px;color:#6B7280;">[LEYENDA DE UNA LÍNEA]</td></tr>
+</table>
+
+<div style="height:16px;line-height:16px;font-size:0;">&nbsp;</div>
+
+<!-- Dónde se encuentra -->
+<p style="margin:0 0 20px 0;font-size:16px;line-height:24px;color:#1B1A1F;">📍 <strong>Lo encontrarás</strong> [dónde está la funcionalidad, con los nombres de la interfaz].</p>
+
+<!-- Antes de empezar: de 2 a 4 puntos -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F3F5F9" style="background-color:#F3F5F9;border-radius:10px;margin-bottom:20px;">
+<tr><td bgcolor="#F3F5F9" style="padding:16px 20px;background-color:#F3F5F9;border-radius:10px;font-family:'Plus Jakarta Sans',Arial,sans-serif;color:#1B1A1F;">
+<p style="margin:0 0 8px 0;font-size:15px;line-height:22px;font-weight:800;color:#1B1A1F;">Antes de empezar</p>
+<p style="margin:0 0 6px 0;font-size:14px;line-height:22px;color:#1B1A1F;">• [PUNTO 1]</p>
+<p style="margin:0;font-size:14px;line-height:22px;color:#1B1A1F;">• [PUNTO 2]</p>
+</td></tr>
+</table>
+
+<!-- Llamada a la acción: un solo botón principal, al artículo de ayuda. El texto dice qué aprende el lector y sobre qué. -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 24px 0;">
+<tr><td align="center">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;border:2px solid #325CFF;border-radius:8px;">
+<a href="https://help.etendo.ai/[RUTA DEL ARTÍCULO]/" style="display:inline-block;padding:12px 24px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:16px;font-weight:700;color:#325CFF;text-decoration:none;">[TEXTO DEL BOTÓN]</a>
+</td></tr></table>
+</td></tr>
+<!-- (opcional) Frase que invita a probarlo y enlace secundario. Quitar la fila entera si no se usa. -->
+<tr><td align="center" style="padding-top:10px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:14px;line-height:22px;color:#4A4852;">[FRASE QUE INVITA A PROBARLO]<br>[Enlace secundario opcional: <a href="https://help.etendo.ai/[RUTA]/" style="color:#325CFF;text-decoration:underline;">texto</a> en la Academy.]</td></tr>
+</table>
+
+</td></tr>
+
+<!-- Bloque beta oscuro: opinión -->
+<tr><td bgcolor="#FFFFFF" style="padding:0 32px 32px 32px;background-color:#FFFFFF;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#1B1A1F" style="background-color:#1B1A1F;border-radius:10px;">
+<tr><td bgcolor="#1B1A1F" style="padding:22px 24px;background-color:#1B1A1F;border-radius:10px;font-family:'Plus Jakarta Sans',Arial,sans-serif;">
+<p style="margin:0 0 8px 0;font-size:18px;line-height:24px;font-weight:800;color:#FFFFFF;">Estás en la beta: tu opinión decide qué sigue</p>
+<p style="margin:0 0 16px 0;font-size:15px;line-height:22px;color:#D6D9E0;">Cuéntanos qué te funciona y qué no, o responde a este email.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td align="center" bgcolor="#B8FA50" style="background-color:#B8FA50;border-radius:8px;">
+<a href="{{LINK_OPINION}}" style="display:inline-block;padding:12px 24px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:16px;font-weight:700;color:#1B1A1F;text-decoration:none;">Dar mi opinión</a>
+</td></tr></table>
+</td></tr>
+</table>
+</td></tr>
+
+</table>
+</td></tr>
+
+<!-- Pie -->
+<tr><td style="padding:16px 12px 0 12px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:12px;line-height:18px;color:#4A4852;">
+Recibes este email porque participas en el programa beta de etendo.ai. Si tienes alguna duda con [la funcionalidad], responde a este mensaje.
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

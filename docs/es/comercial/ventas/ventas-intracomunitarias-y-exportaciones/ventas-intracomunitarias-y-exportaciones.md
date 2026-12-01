@@ -1,5 +1,6 @@
 ---
 title: Ventas intracomunitarias y exportaciones
+status: new
 description: >-
   Aprende a facturar a clientes de otros países: cómo preparar su ficha,
   qué impuesto aplica Etendo a cada línea y qué añadir en la factura.
@@ -89,4 +90,4 @@ Las facturas a clientes intracomunitarios se declaran en el [Modelo 349](../../.
 - [Cómo crear un contacto](../../contactos/como-crear-un-contacto/como-crear-un-contacto.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

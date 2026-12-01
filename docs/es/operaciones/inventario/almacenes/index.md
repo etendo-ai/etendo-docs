@@ -1,53 +1,67 @@
 ---
+title: Gestionar tus almacenes
+description: Consulta tus almacenes en Inventario > Almacén, revisa el stock y la valoración de cada uno y el historial de entradas y salidas.
 tags:
     - Almacén
     - Inventario
-    - Productos
+    - Stock
     - Etendo
 ---
 
-# ¿Qué es la sección Almacén?
+# Gestionar tus almacenes
 
-La sección **Almacén** es donde gestionas tus ubicaciones físicas de stock. Cada almacén lleva su propio inventario por separado, aunque después puedas transferir mercancía entre almacenes cuando lo necesites.
+La ventana **[Inventario > Almacén](https://app.etendo.ai/warehouse){target="_blank"}** reúne los lugares donde guardas tu mercancía. Cada almacén lleva su propio stock, y puedes pasar mercancía de uno a otro cuando lo necesites. Este artículo repasa la vista lista, la ficha de un almacén y sus acciones. Para dar de alta uno nuevo, consulta [Crear un almacén](crear-un-almacen/crear-un-almacen.md).
 
 ## Vista lista
 
-La lista de almacenes muestra las columnas **Nombre**, **Identificador**, **Ubicación** (la dirección del almacén) y **Productos** (cantidad de productos con stock en ese almacén). Para crear un almacén nuevo usa el botón **+ Nuevo almacén**.
-
 <figure markdown="span">
-  ![Vista lista de Almacén](assets/que-es-almacenes-1.png)
-  <figcaption>Vista lista de Almacén, con columnas de Nombre, Identificador, Ubicación y Productos.</figcaption>
+  ![Vista lista de Almacén con las columnas Nombre, Identificador, Ubicación y Productos](assets/que-es-almacenes-1.png)
+  <figcaption>Vista lista de Almacén, con la dirección de cada uno y cuántos productos tiene con stock.</figcaption>
 </figure>
 
-## Detalle de un almacén
+| Columna | Qué muestra |
+|---|---|
+| **Nombre** | El nombre del almacén. |
+| **Identificador** | Su código. |
+| **Ubicación** | La dirección del almacén. |
+| **Productos** | Cuántos productos tienen stock en ese almacén. |
 
-Al seleccionar un almacén de la lista se abre su ficha con el formulario y un resumen de stock en tiempo real:
+En la barra superior tienes **Filtros**, **Ordenar por**, **Actualizar** y **+ Nuevo almacén**. Al pasar el cursor sobre una fila aparecen los accesos **Editar** y **Eliminar**.
+
+## Ficha del almacén
 
 <figure markdown="span">
-  ![Detalle de un almacén](assets/que-es-almacenes-2.png)
-  <figcaption>Ficha de un almacén, con el formulario, los datos de stock y la pestaña Productos.</figcaption>
+  ![Ficha de un almacén con el formulario, el panel Datos de stock y las pestañas Productos, Transacciones, Contabilidad y Adjuntos](assets/que-es-almacenes-2.png)
+  <figcaption>Ficha de un almacén: sus datos, la valoración del stock y el stock de cada producto.</figcaption>
 </figure>
 
-- **Formulario** — **Nombre**, **Identificador**, **Dirección** y **Descripción** del almacén.
-- **Datos de stock** (solo lectura) — **Valoración total** (para cada producto del almacén, multiplica su stock por el costo que el sistema tiene registrado para ese producto, y suma el resultado de todos) y **Productos con stock** (cantidad de productos con existencia mayor a cero).
-- **Pestaña Productos** — el stock de cada producto en este almacén: producto, unidad, stock, coste y valoración.
-- **Pestaña Transacciones** — el historial de movimientos.
+Al abrir un almacén ves:
+
+- **Datos del almacén** — **Identificador**, **Nombre**, **Dirección** y **Descripción**. Puedes cambiarlos aquí mismo y guardar.
+- **Datos de stock** — dos indicadores:
+    - **Valoración total** — cuánto vale lo que tienes en ese almacén: el stock de cada producto por su costo actual, sumado.
+    - **Productos con stock** — cuántos productos tienen existencias en ese almacén.
+- **Pestaña Productos** — el stock de cada producto en el almacén, con su **Unidad**, **Stock**, **Coste** y **Valoración**.
+- **Pestaña Transacciones** — el historial de entradas y salidas: **Fecha**, **Tipo** (por ejemplo **Movimiento entrada**, **Movimiento salida**, **Inventario entrante** o **Consumo interno**), el **Documento** que lo originó, el **Producto** y la **Cantidad**. Haz clic en el documento para abrirlo.
+- **Pestaña Contabilidad** — la cuenta contable de **Diferencias de almacén** asociada a ese almacén.
 - **Pestaña Adjuntos** — archivos asociados al almacén.
 
-!!! info "Mientras el almacén no esté guardado"
-    En un almacén recién creado y todavía sin guardar, el panel de datos de stock muestra $0,00 y 0 productos, la pestaña Productos muestra "No hay stock para este almacén" y la pestaña Transacciones muestra "No se encontraron transacciones para este almacén" — esa información solo empieza a completarse una vez que el almacén existe como registro guardado y tiene movimientos.
+Un almacén recién creado muestra la valoración en 0,00 € y las pestañas vacías hasta que registras su primer movimiento.
 
-## Recursos y próximos pasos
+## Acciones disponibles
 
-Para dar de alta tu primer almacén, sigue la guía [Crear un almacén](crear-un-almacen/crear-un-almacen.md).
+| Acción | Dónde está | Qué hace |
+|---|---|---|
+| **Editar** | Fila de la lista, o abriendo el almacén | Abre la ficha para cambiar sus datos. Guarda con **Guardar**. |
+| **Eliminar** | Fila de la lista, o icono de papelera en la ficha | Borra el almacén, tras confirmar en la ventana **Eliminar registro**. Si el almacén ya tiene movimientos, Etendo no deja eliminarlo. |
 
----
+Para registrar lo que tienes en un almacén, usa un [inventario físico](../inventario-fisico/inventario-fisico.md). Para pasar mercancía de un almacén a otro, usa un [movimiento entre almacenes](../movimiento-de-almacenes/movimiento-de-almacenes.md).
 
 ## Artículos Relacionados
 
 - [Crear un almacén](crear-un-almacen/crear-un-almacen.md)
-- [¿Qué es la sección de Productos?](../productos/index.md)
+- [Gestionar tus productos](../productos/index.md)
 - [¿Qué es la sección Inventario?](../que-es-inventario/que-es-inventario.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

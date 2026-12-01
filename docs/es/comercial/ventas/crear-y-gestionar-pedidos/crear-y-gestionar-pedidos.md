@@ -7,7 +7,6 @@ tags:
     - Pedido de Venta
     - Ventas
     - Comercial
-    - Gestión Documental
     - Etendo
 ---
 
@@ -196,6 +195,7 @@ Con el pedido **Completado**, tienes tres formas de hacérselo llegar al cliente
     - **Mensaje** trae un saludo que puedes cambiar.
 
     Haz clic en **Enviar** para mandar el correo.
+
 - **Descarga el PDF y envíalo por otro medio** — con el botón **Descargar PDF**.
 - **Imprímelo y entrégalo en persona** — usa el icono **Imprimir** de la barra superior.
 
@@ -264,4 +264,4 @@ La barra superior del formulario muestra estas acciones:
 - [Crear una factura de venta](../crear-una-factura-de-venta/crear-una-factura-de-venta.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

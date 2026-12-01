@@ -30,7 +30,7 @@ Cuando creas tu entorno productivo, Etendo te propone un calendario de enero a d
     - **Confirmar** — si tu ejercicio va de enero a diciembre.
     - **Modificar** — si tu ejercicio empieza en otro mes. Elige **Enero - Diciembre**, **Abril - Marzo**, **Julio - Junio** u **Octubre - Septiembre** y haz clic en **Aplicar**. Etendo sustituye el calendario por un único ejercicio que incluye el día de hoy.
 
-    En los dos casos la tarea queda completada y los períodos siguen sin abrir.
+    En los dos casos la tarea queda completada y los períodos siguen sin abrir. Al confirmar, Etendo muestra *"Calendario revisado. Ahora abre los periodos en los que vayas a trabajar."* y te lleva a **Calendario**.
 
 3. Abre los períodos en los que vas a trabajar, como se explica en [Abrir o cerrar un período](#abrir-o-cerrar-un-periodo).
 
@@ -135,4 +135,4 @@ Cuando terminas un año, puedes cerrarlo desde su ficha: haz clic en el menú **
 - [Glosario de Finanzas](../glosario-de-finanzas/glosario-de-finanzas.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

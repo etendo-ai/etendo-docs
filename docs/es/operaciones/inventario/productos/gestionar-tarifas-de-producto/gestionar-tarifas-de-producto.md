@@ -1,4 +1,6 @@
 ---
+title: Gestionar tarifas de producto
+description: Cambia los precios de venta y de compra de un producto en cada tarifa desde la pestaña Precio de su ficha.
 tags:
     - Producto
     - Tarifas
@@ -30,7 +32,7 @@ Cada cambio se guarda automáticamente al perder el foco del campo — no hay un
 
 ## Edita o quita un precio asignado
 
-Para editar, modifica el **Precio unitario** o el **Precio de lista** de una fila ya cargada. Para quitarlo, pasa el cursor sobre la fila y haz clic en el ícono de papelera que aparece: esto elimina el precio que el producto tiene asignado en esa tarifa, no la tarifa en sí.
+Para editar, modifica el **Precio unitario** o el **Precio de lista** de una fila que ya tiene precio. Para quitarlo, pasa el cursor sobre la fila y haz clic en el icono de papelera que aparece: esto elimina el precio que el producto tiene asignado en esa tarifa, no la tarifa en sí.
 
 ---
 
@@ -39,7 +41,6 @@ Para editar, modifica el **Precio unitario** o el **Precio de lista** de una fil
 - [Crear un producto](../crear-un-producto/crear-un-producto.md)
 - [Importar productos](../importar-productos/importar-productos.md)
 - [Editar o eliminar un producto](../editar-o-eliminar-un-producto/editar-o-eliminar-un-producto.md)
-- [¿Qué es la sección de Productos?](../index.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

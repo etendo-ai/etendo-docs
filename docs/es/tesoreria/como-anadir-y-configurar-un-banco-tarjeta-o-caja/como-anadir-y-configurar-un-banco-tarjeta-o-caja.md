@@ -58,10 +58,28 @@ Usa esta opción para que Etendo reciba los movimientos directamente de tu banco
 
 3. Completa la autenticación con tu banco. La ventana se cierra sola al terminar.
 
+4. En Etendo se abre la ventana **Cuentas de [tu banco]** con tus cuentas en ese banco. Haz clic en la que quieres vincular.
+
+    ![Ventana Cuentas de Commerzbank con dos cuentas disponibles, la primera seleccionada, los campos Importar desde y Agrupación de extractos y el botón Vincular cuenta activo](assets/como-anadir-y-configurar-un-banco-tarjeta-o-caja-6.png)
+
+5. Completa los campos:
+
+    - **Importar desde** *(obligatorio)*: solo se importan los movimientos a partir de esta fecha. Debajo del campo verás cuántos días de historial entrega como máximo tu banco.
+    - **Agrupación de extractos** *(obligatorio)*: cómo se reparten los movimientos en extractos.
+
+        - **Diaria**: las sincronizaciones de un mismo día se suman al mismo extracto.
+        - **Semanal**: las sincronizaciones de una misma semana se suman al mismo extracto.
+        - **Mensual**: las sincronizaciones de un mismo mes se suman al mismo extracto.
+        - **Por extracto**: cada sincronización crea un extracto nuevo.
+
+6. Haz clic en **Vincular cuenta**.
+
 !!! tip "Si cambias de idea"
     Si no quieres terminar la conexión, cierra la ventana **Conectar Cuenta**. No se crea ninguna cuenta hasta que completas la autenticación con tu banco.
 
-Cuando la conexión está activa, la cuenta aparece en el listado con el estado **Sincronizado**.
+La cuenta aparece en el listado con el estado **Nunca sincronizada** hasta su primera sincronización.
+
+Para más detalle sobre estos campos, consulta [Elegir desde qué fecha se importan los extractos (beta)](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md#elegir-desde-que-fecha-se-importan-los-extractos-beta).
 
 ## Completar la configuración
 
@@ -89,4 +107,4 @@ El detalle de cada campo está en [Cómo editar una cuenta](../como-editar-una-c
 - [Importar o descargar el extracto bancario](../como-importar-o-descargar-el-extracto-bancario/como-importar-o-descargar-el-extracto-bancario.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

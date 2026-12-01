@@ -1,4 +1,6 @@
 ---
+title: ¿Qué es la sección Consumo interno?
+description: Registra en Etendo las salidas de stock que no son una venta, como mercancía dañada, muestras o material de uso propio.
 tags:
     - Consumo interno
     - Inventario
@@ -8,7 +10,7 @@ tags:
 
 # ¿Qué es la sección Consumo interno?
 
-La sección **Consumo interno** es donde registras salidas de stock que no son una venta — por ejemplo, mercadería dañada, muestras, uso interno o materia prima consumida en un proceso. A diferencia de un [albarán de venta](../../../comercial/ventas/crear-y-gestionar-albaranes/crear-y-gestionar-albaranes.md), un consumo interno no está asociado a ningún cliente ni genera una factura.
+La sección **Consumo interno** es donde registras salidas de stock que no son una venta — por ejemplo, mercancía dañada, muestras, uso interno o materia prima consumida en un proceso. A diferencia de un [albarán de venta](../../../comercial/ventas/crear-y-gestionar-albaranes/crear-y-gestionar-albaranes.md), un consumo interno no está asociado a ningún cliente ni genera una factura.
 
 ## Vista lista
 
@@ -36,7 +38,7 @@ A diferencia de un ajuste de [Inventario físico](../inventario-fisico/inventari
 - **Producto** — el buscador muestra los productos con stock y, al desplegar uno, los almacenes donde lo tiene y la cantidad disponible en cada uno. Al elegir un almacén de esa lista, se completan el producto y el almacén de la línea.
 - **Cant. movida** *(obligatorio)* — la cantidad que sale del almacén.
 - **Unidad** (solo lectura) — la unidad de medida del producto.
-- **Almacén** — el almacén del que sale la mercadería. Se completa con la opción que elegiste en **Producto**, pero puedes cambiarlo desde el desplegable.
+- **Almacén** — el almacén del que sale la mercancía. Se completa con la opción que elegiste en **Producto**, pero puedes cambiarlo desde el desplegable.
 
 Además de las líneas, cada consumo tiene una pestaña **Adjuntos** para sumar archivos relacionados.
 
@@ -44,7 +46,7 @@ Además de las líneas, cada consumo tiene una pestaña **Adjuntos** para sumar 
 
 Al hacer clic en **Confirmar**, el sistema resta el stock del almacén elegido en cada línea. El documento queda con estado **Completado** y bloqueado para edición: si te equivocaste, se corrige con un nuevo consumo.
 
-Contablemente, ese movimiento no se registra como venta: se contabiliza contra la cuenta de gastos definida en la [categoría del producto](../productos/index.md#categoria-y-configuracion-contable), en lugar de la cuenta de ingresos que usaría un albarán de venta. La contabilización no es inmediata: justo después de confirmar, el documento aparece como **Sin contabilizar** hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.
+Contablemente, ese movimiento no se registra como venta: se contabiliza contra la cuenta de gastos definida en la [categoría del producto](../productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md), en lugar de la cuenta de ingresos que usaría un albarán de venta. La contabilización no es inmediata: justo después de confirmar, el documento aparece como **Sin contabilizar** hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.
 
 !!! warning "Si la contabilización falla"
     El documento queda marcado como "Error al contabilizar", pero la salida de stock ya se aplicó igual. Revisa la configuración contable de la categoría del producto.
@@ -58,8 +60,8 @@ Si en cambio la salida de stock corresponde a una venta a un cliente, usa la [se
 ## Artículos Relacionados
 
 - [¿Qué es la sección Inventario?](../que-es-inventario/que-es-inventario.md)
-- [¿Qué es la sección Almacén?](../almacenes/index.md)
+- [Gestionar tus almacenes](../almacenes/index.md)
 - [¿Qué es la sección Movimiento entre almacenes?](../movimiento-de-almacenes/movimiento-de-almacenes.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

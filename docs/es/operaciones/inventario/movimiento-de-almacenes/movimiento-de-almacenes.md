@@ -1,4 +1,6 @@
 ---
+title: ¿Qué es la sección Movimiento entre almacenes?
+description: Pasa stock de un almacén a otro en Etendo sin que cuente como una venta ni como una compra.
 tags:
     - Movimiento entre almacenes
     - Inventario
@@ -8,7 +10,7 @@ tags:
 
 # ¿Qué es la sección Movimiento entre almacenes?
 
-La sección **Movimiento entre almacenes** es donde transfieres stock de un almacén a otro dentro de Etendo, sin que eso se registre como una venta ni como una compra. Se usa, por ejemplo, para redistribuir mercadería entre sucursales o para centralizar stock antes de un pedido grande.
+La sección **Movimiento entre almacenes** es donde transfieres stock de un almacén a otro dentro de Etendo, sin que eso se registre como una venta ni como una compra. Se usa, por ejemplo, para redistribuir mercancía entre sucursales o para centralizar stock antes de un pedido grande.
 
 ## Vista lista
 
@@ -28,15 +30,15 @@ La lista de Movimiento entre almacenes muestra los movimientos creados, con colu
 
 El encabezado del documento incluye:
 
-- **Nombre** *(obligatorio)* — se autocompleta con la fecha, pero puede editarse.
+- **Nombre** *(obligatorio)* — se completa solo con la fecha, pero puedes cambiarlo.
 - **Fecha del movimiento** *(obligatorio)*.
 - **Nº documento** (solo lectura) — número secuencial que asigna el sistema al crear el registro.
 
-Para cargar productos haz clic en **+ Añadir líneas**: el encabezado se guarda automáticamente y se habilita la primera línea. En cada línea agregas un producto:
+Para añadir productos haz clic en **+ Añadir líneas**: el encabezado se guarda automáticamente y se habilita la primera línea. En cada línea agregas un producto:
 
 - **Producto** *(obligatorio)* — el buscador muestra los productos con stock y, al desplegar uno, los almacenes donde lo tiene y la cantidad disponible en cada uno. Al elegir un almacén de esa lista, se completan el producto y el almacén origen.
 - **Unidad** (solo lectura) — la unidad de medida del producto.
-- **Almacén origen** *(obligatorio)* — de dónde sale la mercadería. Se completa con la opción que elegiste en **Producto**.
+- **Almacén origen** *(obligatorio)* — de dónde sale la mercancía. Se completa con la opción que elegiste en **Producto**.
 - **Almacén destino** *(obligatorio)* — a dónde llega. El desplegable no muestra el almacén origen.
 - **Cantidad** *(obligatorio)* — la cantidad a transferir. No puede superar el stock disponible del producto en el almacén origen: si lo supera, el sistema muestra un aviso con la cantidad disponible y no guarda la línea.
 
@@ -59,8 +61,8 @@ Antes de transferir stock entre dos almacenes, ambos deben existir: revisa cómo
 ## Artículos Relacionados
 
 - [¿Qué es la sección Inventario?](../que-es-inventario/que-es-inventario.md)
-- [¿Qué es la sección de Productos?](../productos/index.md)
-- [¿Qué es la sección Almacén?](../almacenes/index.md)
+- [Gestionar tus productos](../productos/index.md)
+- [Gestionar tus almacenes](../almacenes/index.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

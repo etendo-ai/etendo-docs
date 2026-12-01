@@ -1,5 +1,6 @@
 ---
 title: Facturar en otra moneda
+status: new
 description: >-
   Aprende a emitir presupuestos, pedidos y facturas de venta en una moneda
   distinta de la de tu empresa, revisar el tipo de cambio y cobrarlas.
@@ -18,7 +19,7 @@ Si tienes clientes que te pagan en otra moneda, puedes emitirles el presupuesto,
 **Antes de empezar**, necesitas:
 
 - El [contacto](../../contactos/como-crear-un-contacto/como-crear-un-contacto.md) del cliente, con su dirección.
-- Que la moneda en la que vas a facturar tenga **tipo de cambio** con la de tu empresa. Etendo actualiza cada día los tipos de cambio y en la lista de monedas solo aparecen las que lo tienen.
+- Que la moneda en la que vas a facturar tenga **tipo de cambio** con la de tu empresa. En la lista de monedas solo aparecen las que lo tienen. Etendo actualiza cada día USD y GBP; para cualquier otra moneda, registra tú su tasa como se explica en [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md).
 
 ```mermaid
 flowchart LR
@@ -110,4 +111,4 @@ El cobro se registra desde la factura con **Añadir cobro**, como cualquier otro
 - [Crear y gestionar pedidos](../crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

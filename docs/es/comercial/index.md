@@ -60,6 +60,14 @@ Todo lo que necesitas para gestionar tus contactos y el ciclo de ventas en Etend
 
     [:octicons-arrow-right-24: Leer más](ventas/que-es-la-seccion-ventas/que-es-la-seccion-ventas.md)
 
+-   :material-web:{ .lg .middle } **¿Qué es el portal del cliente?**
+
+    ---
+
+    Descubre el portal donde tus clientes consultan los documentos de venta que les envías y responden a tus presupuestos. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](ventas/que-es-el-portal-del-cliente/que-es-el-portal-del-cliente.md)
+
 -   :material-file-document-edit-outline:{ .lg .middle } **Crear y gestionar presupuestos**
 
     ---
@@ -139,6 +147,14 @@ Todo lo que necesitas para gestionar tus contactos y el ciclo de ventas en Etend
     Respuestas a las dudas más comunes sobre presupuestos, pedidos, albaranes, facturas y devoluciones.
 
     [:octicons-arrow-right-24: Leer más](ventas/documentos-de-venta-preguntas-frecuentes/documentos-de-venta-preguntas-frecuentes.md)
+
+-   :material-book-open-variant-outline:{ .lg .middle } **Glosario de documentos comerciales**
+
+    ---
+
+    Consulta las definiciones de los términos que vas a encontrar en los presupuestos, pedidos, albaranes, facturas, cobros y devoluciones de Ventas y Compras.
+
+    [:octicons-arrow-right-24: Leer más](glosario-de-documentos-comerciales/glosario-de-documentos-comerciales.md)
 
 </div>
 

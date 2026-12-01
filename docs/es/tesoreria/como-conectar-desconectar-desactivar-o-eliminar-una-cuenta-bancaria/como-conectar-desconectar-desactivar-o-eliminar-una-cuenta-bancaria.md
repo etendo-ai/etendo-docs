@@ -1,9 +1,14 @@
 ---
+title: Conectar, desconectar, archivar, desarchivar o eliminar una cuenta
+description: >-
+    Conecta una cuenta con tu banco y elige desde qué fecha se importan sus
+    extractos, o desconéctala, archívala o elimínala cuando ya no la uses.
 tags:
     - Cuentas
     - Tesorería
     - Bancos
     - Etendo
+features: [psd2-statement-import-settings]
 ---
 
 # Conectar, desconectar, archivar, desarchivar o eliminar una cuenta
@@ -23,12 +28,38 @@ Aplica a cuentas de tipo **Banco** o **Tarjeta** que están **Sin conexión**. U
 3. En **Elige tu banco**, busca tu banco por su nombre y selecciónalo.
 4. Completa la autenticación con tu banco. La ventana se cierra sola al terminar.
 
-Cuando la conexión está activa, la cuenta muestra en el listado **Sincronizado hace…** con el tiempo transcurrido desde la última sincronización. Mientras esté conectada, sus extractos llegan desde tu banco, y también puedes traerlos cuando quieras con **Traer extractos**, en su menú **⋮**.
+Cuando la conexión está activa, la cuenta muestra en el listado **Sincronizado hace…** con el tiempo transcurrido desde la última sincronización. Mientras esté conectada, sus extractos llegan desde tu banco, y también puedes traerlos cuando quieras con **Sincronizar movimientos bancarios**: está en su menú **⋮**, en el icono que aparece en la fila al pasar el cursor y en **Editar cuenta**, sección **Conexión bancaria**.
+
+Mientras una cuenta se sincroniza, no puedes volver a sincronizarla hasta que termine. Bajo su nombre aparece **Trayendo extractos…** y, arriba del listado, el aviso **Trayendo extractos de** seguido del nombre de la cuenta: *Puedes seguir trabajando; te avisaremos cuando termine.* El icono de la fila y la opción del menú **⋮** quedan deshabilitados con el texto **Trayendo extractos, por favor espera…**, igual que **Desconectar banco** y **Borrar conexión bancaria**; en **Editar cuenta**, el botón pasa a **Trayendo extractos…**. Al terminar, Etendo muestra el resultado y puedes volver a sincronizar.
 
 ![Menú ⋮ de una cuenta conectada, con el estado Sincronizado hace 2 horas y las opciones Traer extractos, Desconectar banco, Borrar conexión bancaria, Archivar cuenta y Eliminar cuenta](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-2.png)
 
 !!! tip "Comprueba que tus extractos están al día"
     **Sincronizado hace…**, bajo el nombre de la cuenta, indica cuándo se trajeron los últimos extractos; pasa el cursor por encima para ver la fecha y la hora exactas. El mismo dato aparece en **Editar cuenta**, sección **Conexión bancaria** (**Última sincronización**), junto con los días que faltan para que expire la autorización de tu banco. Si la fecha deja de avanzar o la autorización está a punto de caducar, haz clic en **Re-autorizar** para no interrumpir la sincronización. Las cuentas sin conexión no muestran este dato.
+
+## Elegir desde qué fecha se importan los extractos (beta)
+
+!!! experimental "Funcionalidad en beta"
+    Elegir la fecha de importación y la agrupación de los extractos está en **beta** y todavía no está activado en todas las cuentas. Si no ves estos campos en la sección **Conexión bancaria**, tu cuenta aún no lo tiene.
+
+Para que la primera sincronización no traiga todo el historial que guarda tu banco, puedes indicar desde qué fecha se importan los movimientos y cómo se agrupan en extractos. Etendo te pide estos datos al conectar la cuenta, y después puedes consultarlos y cambiarlos en **Editar cuenta**, sección **Conexión bancaria**. Las cuentas que ya estaban conectadas tienen unos valores por defecto que también puedes cambiar ahí.
+
+![Sección Conexión bancaria de Editar cuenta con el estado Conectada, el botón Sincronizar movimientos bancarios, los campos Importar desde, Importar hasta y Agrupación de extractos, y el aviso de que la autorización bancaria expira en 75 días](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-5.png)
+
+- **Importar desde** *(obligatorio)*: solo se importan los movimientos a partir de esta fecha. Al conectar, Etendo propone el primer día del mes en curso. Debajo del campo verás cuántos días de historial entrega como máximo tu banco, por ejemplo 365.
+- **Importar hasta**: déjalo vacío para que cada sincronización siga trayendo los movimientos nuevos.
+- **Agrupación de extractos** *(obligatorio)*: cómo se reparten los movimientos en extractos.
+    - **Diaria**: las sincronizaciones de un mismo día se suman al mismo extracto.
+    - **Semanal**: las sincronizaciones de una misma semana, de lunes a domingo, se suman al mismo extracto.
+    - **Mensual**: las sincronizaciones de un mismo mes se suman al mismo extracto.
+    - **Por extracto**: cada sincronización crea un extracto nuevo.
+
+Si cambias algo en **Editar cuenta**, haz clic en **Guardar cambios**. Ten en cuenta que:
+
+- La primera sincronización trae en un único extracto todos los movimientos desde **Importar desde** hasta hoy. La agrupación se aplica a las sincronizaciones siguientes.
+- Cambiar la agrupación no modifica los extractos que ya se importaron, solo los nuevos.
+- Si eliges una fecha futura en **Importar desde**, no se importa ningún movimiento hasta esa fecha.
+- Si la sincronización trajo extractos que no querías, puedes borrarlos aunque la cuenta siga conectada, siempre que no tengan líneas conciliadas. Etendo no los vuelve a traer en las siguientes sincronizaciones. Consulta [Borrar un extracto o un movimiento](../como-borrar-transacciones-del-extracto-bancario/como-borrar-transacciones-del-extracto-bancario.md).
 
 ## Desconectar una cuenta de tu banco
 
@@ -74,8 +105,6 @@ La cuenta deja de aparecer en el listado. Para verla, abre el desplegable **Toda
 - [Añadir y configurar un banco, tarjeta o caja](../como-anadir-y-configurar-un-banco-tarjeta-o-caja/como-anadir-y-configurar-un-banco-tarjeta-o-caja.md)
 - [Cómo editar una cuenta](../como-editar-una-cuenta/como-editar-una-cuenta.md)
 - [Importar o descargar el extracto bancario](../como-importar-o-descargar-el-extracto-bancario/como-importar-o-descargar-el-extracto-bancario.md)
-- [Borrar un extracto o un movimiento](../como-borrar-transacciones-del-extracto-bancario/como-borrar-transacciones-del-extracto-bancario.md)
-- [¿Qué es la conciliación bancaria en Etendo?](../que-es-la-conciliacion-bancaria-en-etendo/que-es-la-conciliacion-bancaria-en-etendo.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

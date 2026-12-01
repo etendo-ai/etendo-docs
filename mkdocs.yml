@@ -66,6 +66,7 @@ plugins:
                 - ¿Qué es Etendo?: primeros-pasos/que-es-etendo/que-es-etendo.md
                 - Cómo crear tu cuenta: primeros-pasos/como-crear-tu-cuenta/como-crear-tu-cuenta.md
                 - Navegar en Etendo: primeros-pasos/navegar-en-etendo/navegar-en-etendo.md
+                - Personalizar las columnas de una tabla: primeros-pasos/personalizar-columnas/personalizar-columnas.md
             - Comercial:
                 - comercial/index.md
                 - Contactos:
@@ -76,6 +77,7 @@ plugins:
                 - Ventas:
                     - Introducción:
                         - ¿Qué es la sección Ventas?: comercial/ventas/que-es-la-seccion-ventas/que-es-la-seccion-ventas.md
+                        - ¿Qué es el portal del cliente?: comercial/ventas/que-es-el-portal-del-cliente/que-es-el-portal-del-cliente.md
                     - Gestión de ventas:
                         - Crear y gestionar presupuestos: comercial/ventas/crear-y-gestionar-presupuestos/crear-y-gestionar-presupuestos.md
                         - Crear y gestionar pedidos: comercial/ventas/crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md
@@ -90,7 +92,8 @@ plugins:
                         - Facturar en otra moneda: comercial/ventas/facturar-en-otra-moneda/facturar-en-otra-moneda.md
                         - Facturación agrupada y cobros parciales: comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md
                         - Ventas intracomunitarias y exportaciones: comercial/ventas/ventas-intracomunitarias-y-exportaciones/ventas-intracomunitarias-y-exportaciones.md
-                    - Ventas - Preguntas frecuentes: comercial/ventas/documentos-de-venta-preguntas-frecuentes/documentos-de-venta-preguntas-frecuentes.md
+                    - Preguntas frecuentes: comercial/ventas/documentos-de-venta-preguntas-frecuentes/documentos-de-venta-preguntas-frecuentes.md
+                    - Glosario de documentos comerciales: comercial/glosario-de-documentos-comerciales/glosario-de-documentos-comerciales.md
             - Operaciones:
                 - operaciones/index.md
                 - Compras:
@@ -108,6 +111,8 @@ plugins:
                         - Registrar una factura rectificativa: operaciones/compras/registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md
                         - Gestionar tus albaranes de devolución: operaciones/compras/gestionar-tus-albaranes-de-devolucion/gestionar-tus-albaranes-de-devolucion.md
                         - Relación albarán-factura: operaciones/compras/relacion-albaran-factura/relacion-albaran-factura.md
+                        - "Documentos de compra: preguntas frecuentes": operaciones/compras/documentos-de-compra-preguntas-frecuentes/documentos-de-compra-preguntas-frecuentes.md
+                        - Glosario de documentos comerciales: comercial/glosario-de-documentos-comerciales/glosario-de-documentos-comerciales.md
                 - Inventario:
                     - ¿Qué es la sección Inventario?: operaciones/inventario/que-es-inventario/que-es-inventario.md
                     - Productos:
@@ -116,6 +121,7 @@ plugins:
                         - Importar productos: operaciones/inventario/productos/importar-productos/importar-productos.md
                         - Crear y configurar una categoría de producto: operaciones/inventario/productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md
                         - Editar o eliminar un producto: operaciones/inventario/productos/editar-o-eliminar-un-producto/editar-o-eliminar-un-producto.md
+                        - Consultar los movimientos de un producto: operaciones/inventario/productos/consultar-los-movimientos-de-un-producto/consultar-los-movimientos-de-un-producto.md
                         - Gestionar tarifas de producto: operaciones/inventario/productos/gestionar-tarifas-de-producto/gestionar-tarifas-de-producto.md
                     - Almacén:
                         - operaciones/inventario/almacenes/index.md
@@ -145,6 +151,7 @@ plugins:
                     - ¿Qué es la conciliación bancaria en Etendo?: tesoreria/que-es-la-conciliacion-bancaria-en-etendo/que-es-la-conciliacion-bancaria-en-etendo.md
                     - Conciliar o desconciliar movimientos contra documentos: tesoreria/como-conciliar-o-desconciliar-movimientos-contra-documentos/como-conciliar-o-desconciliar-movimientos-contra-documentos.md
                     - Configurar reglas de matcheo: tesoreria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md
+                    - Cómo descartar los rechazos bancarios: tesoreria/como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md
                 - Condiciones de pago:
                     - Cómo configurar las condiciones de pago: tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md
             - Finanzas:
@@ -180,12 +187,15 @@ plugins:
                 - sistema/index.md
                 - Configuración:
                     - Cómo gestionar tu organización: sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md
+                    - Configurar los imprimibles: sistema/configuracion/configurar-imprimibles/configurar-imprimibles.md
                     - Cómo configurar las categorías de contacto: sistema/configuracion/como-configurar-las-categorias-de-contacto/como-configurar-las-categorias-de-contacto.md
                     - Cómo revisar el proceso contable: sistema/configuracion/como-revisar-el-proceso-contable/como-revisar-el-proceso-contable.md
+                    - Cómo gestionar la conversión de divisas: sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md
                     - ¿Qué es la sección Roles y usuarios?: sistema/configuracion/que-es-roles-y-usuarios/que-es-roles-y-usuarios.md
                     - Cómo invitar a un usuario: sistema/configuracion/como-invitar-a-un-usuario/como-invitar-a-un-usuario.md
                     - Gestionar tus usuarios: sistema/configuracion/gestionar-tus-usuarios/gestionar-tus-usuarios.md
                     - Glosario de Roles y usuarios: sistema/configuracion/glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md
+                    - Cómo acceder a la API pública de Etendo: sistema/configuracion/como-acceder-a-la-api-publica/como-acceder-a-la-api-publica.md
 
   - glightbox
   - tags
@@ -220,6 +230,10 @@ plugins:
         sistema/configuracion/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md: https://help.etendo.ai/tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago/
 
 extra:
+  status:
+    new: Nuevo
+    alpha: En alfa · disponible para pruebas internas
+    beta: En beta · aún no disponible en todas las cuentas
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/etendosoftware
@@ -236,7 +250,7 @@ extra:
       Utilizamos cookies y otras tecnologías de seguimiento para mejorar tu experiencia de navegación,
       mostrarte contenido personalizado, analizar el tráfico del sitio y entender de dónde provienen
       nuestros visitantes. Al hacer clic en "Aceptar", aceptas el uso de cookies.
-      <a href="https://etendo.software/politica-de-cookies-2/" target="_blank">Política de cookies</a>
+      <a href="https://etendo.ai/aviso-legal/#cookies" target="_blank">Política de cookies</a>
     actions:
       - accept
       - manage

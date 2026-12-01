@@ -76,6 +76,10 @@ Registro del dinero que entregas a un proveedor. Normalmente se crea desde una f
 
 En un **Cobro** o un **Pago**, acción que revierte su confirmación (ver [Gestionar pagos y cobros](../como-gestionar-pagos-y-cobros/como-gestionar-pagos-y-cobros.md)). No debe confundirse con **Desarchivar**, la acción que reactiva una cuenta archivada (ver [Conectar, desconectar, desactivar o reactivar una cuenta](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md)).
 
+## Rechazo bancario
+
+Devolución de una transferencia que enviaste y que el banco no pudo completar. En el extracto aparece como dos movimientos por el mismo importe y signo contrario: la salida y su devolución. En las cuentas conectadas con tu banco, Etendo los detecta y te propone descartarlos juntos para que no queden pendientes de conciliar (función en beta). Ver [Cómo descartar los rechazos bancarios](../como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md).
+
 ## Regla de matcheo
 
 Regla configurable que concilia automáticamente líneas de extracto recurrentes sin factura asociada —por ejemplo, una comisión bancaria mensual— sin que tengas que buscarlas a mano cada vez. Ver [Configurar reglas para automatizar la conciliación](../como-configurar-reglas-para-automatizar-la-conciliacion-bancaria/como-configurar-reglas-para-automatizar-la-conciliacion-bancaria.md).
@@ -93,4 +97,4 @@ Margen configurable por cuenta, desde **Editar cuenta > General**, que le indica
 - [Gestionar pagos y cobros](../como-gestionar-pagos-y-cobros/como-gestionar-pagos-y-cobros.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

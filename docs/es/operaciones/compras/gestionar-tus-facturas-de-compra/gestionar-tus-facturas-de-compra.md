@@ -4,13 +4,12 @@ tags:
   - Factura de Compra
   - Compras
   - Operaciones
-  - Gestión Documental
   - Etendo
 ---
 
 # Gestionar tus facturas de compra
 
-Una vez que tienes facturas de compra cargadas, vas a necesitar consultarlas, editarlas o revisar su estado de pago. Este artículo repasa la ventana de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** — la vista lista, la vista detalle y la vista formulario. Si todavía no has creado ninguna, empieza por [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md).
+Cuando ya tengas facturas de compra registradas, necesitarás consultarlas, editarlas o revisar su estado de pago. Este artículo repasa la ventana de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** — la vista lista, la vista detalle y la vista formulario. Si todavía no has creado ninguna, empieza por [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md).
 
 ## Vista Lista
 
@@ -66,7 +65,7 @@ Al hacer clic sobre una factura existente en la lista se abre el panel de detall
 - Si se adjuntó el documento original de la factura del proveedor (por ejemplo, el PDF que te envió), se previsualiza a la izquierda del panel.
 - **Total**, **Contacto**, **Fecha**, **Fecha de vencimiento**, **Estado** y **Recibido**, este último con el porcentaje de lo facturado que ya recibiste. Como comportamiento general del producto, si la factura está en una moneda distinta a la de tu empresa, el Total se muestra en la moneda de tu empresa, con el importe original en la moneda del documento justo debajo entre paréntesis.
 - Sección **PAGOS** — con el indicador **Pagada** cuando corresponde, el historial de pagos registrados (número, método, importe y su propio estado) y el enlace **Añadir pago**. Si todavía no registraste ninguno, muestra "Aún no hay pagos registrados para esta factura". Ver [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md).
-- Sección **DOCUMENTOS RELACIONADOS** — con el pedido y/o albarán de origen, cuando la factura se generó a partir de alguno de ellos.
+- Sección **DOCUMENTOS RELACIONADOS** — el pedido o el albarán del que sale la factura, cuando se generó a partir de alguno de ellos.
 
 ## Vista Formulario
 
@@ -87,8 +86,8 @@ En una factura Completada, el formulario muestra:
 
 | Estado | Descripción |
 |---|---|
-| <span style="background:#F3F4F6;color:#6B7280;padding:2px 10px;border-radius:12px;font-size:.85em;white-space:nowrap">Borrador</span> | En preparación. El documento es completamente editable. |
-| <span style="background:#F0FDF4;color:#22C55E;padding:2px 10px;border-radius:12px;font-size:.85em;white-space:nowrap">Completado</span> | Confirmada. Ya no es editable. Queda pendiente de pago al proveedor hasta registrar los pagos correspondientes. |
+| <span style="background:#F3F4F6;color:#6B7280;padding:2px 10px;border-radius:12px;font-size:.85em;white-space:nowrap">Borrador</span> | En preparación. Puedes cambiar cualquier dato de la factura. |
+| <span style="background:#F0FDF4;color:#22C55E;padding:2px 10px;border-radius:12px;font-size:.85em;white-space:nowrap">Completado</span> | Confirmada. Ya no se puede cambiar. Queda pendiente de pago al proveedor hasta registrar los pagos correspondientes. |
 
 !!! warning "La factura no se puede editar tras confirmar"
     Una vez confirmada, la factura queda bloqueada. Verifica los importes, el contacto y las condiciones de pago antes de confirmar. Para corregir errores en una factura completada, puedes devolverla a Borrador con **Reactivar** si todavía cumple las condiciones (ver [Acciones disponibles](#acciones-disponibles)); si no, registra la Factura Rectificativa que te envíe el proveedor — ver [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md).
@@ -105,7 +104,7 @@ En estado Completado, la barra superior del formulario muestra además un indica
 | **Copiar enlace** | Copia la dirección de la factura para compartirla con otra persona de tu equipo. | Completado |
 | **Clonar** | Crea un nuevo borrador con el mismo proveedor, líneas y condiciones. | Borrador y Completado |
 | **Eliminar** | Elimina el documento con confirmación previa. | Solo en Borrador |
-| **Reactivar** | Disponible en el menú ⋮. Vuelve la factura a estado Borrador para poder corregirla. Solo disponible si la factura no tiene pagos asociados, no se ha enviado a Hacienda (SII o VERI*FACTU) y, si incluye mercancía, esta aún no se ha recibido. Si ya no puedes reactivarla, corrígela con una rectificativa: consulta [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md). | Solo en Completado |
+| **Reactivar** | Disponible en el menú ⋮. Vuelve la factura a estado Borrador para poder corregirla. Solo disponible si la factura no tiene pagos asociados, no se ha enviado a la administración tributaria y, si incluye mercancía, esta aún no se ha recibido. Si ya no puedes reactivarla, corrígela con una rectificativa: consulta [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md). | Solo en Completado |
 | **Contabilizar** | Disponible en el menú ⋮. Registra la factura en la contabilidad de la empresa. | Completado y Sin contabilizar |
 | **Descontabilizar** | Disponible en el menú ⋮. Revierte la contabilización de la factura. | Completado y Contabilizado |
 | **Añadir pago** | Disponible en la vista detalle. Registra un pago de la factura — ver [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md). | Solo en Completado |
@@ -118,7 +117,7 @@ En estado Completado, la barra superior del formulario muestra además un indica
   <figcaption>Vista lista filtrada por la pestaña Factura rectificativa: la columna Saldo pendiente muestra la etiqueta azul • A favor con el importe, en vez de un importe pendiente.</figcaption>
 </figure>
 
-Una Factura Rectificativa se gestiona desde la misma ventana y vista lista de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}**, filtrando por la pestaña **Factura rectificativa**. Se identifica con su propio **Nº interno** (por ejemplo, `FCR1000003`). Si la rectificativa baja el importe, al confirmarla la columna **Saldo pendiente** muestra la etiqueta azul **• A favor** *[importe]* (por ejemplo, **• A favor 28,40 €**) en vez de un importe pendiente; si lo sube, muestra el importe pendiente de pago, como cualquier factura. Ese saldo a favor es un importe que el proveedor te debe en general, no un descuento aplicado automáticamente a una factura puntual — se concilia por **Contacto**, no seleccionando una factura origen específica. En la práctica, esto significa que ese saldo queda disponible para aplicarlo al pagar cualquier factura de ese proveedor, también la original si aún no la has pagado.
+Una Factura Rectificativa se gestiona desde la misma ventana y vista lista de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}**, filtrando por la pestaña **Factura rectificativa**. Se identifica con su propio **Nº interno** (por ejemplo, `FCR1000003`). Si la rectificativa baja el importe, al confirmarla la columna **Saldo pendiente** muestra la etiqueta azul **• A favor** *[importe]* (por ejemplo, **• A favor 28,40 €**) en vez de un importe pendiente; si lo sube, muestra el importe pendiente de pago, como cualquier factura. Ese saldo a favor es un importe que el proveedor te debe en general, no un descuento aplicado automáticamente a una factura puntual — se concilia por **Contacto**, no contra la factura que corrige. En la práctica, esto significa que ese saldo queda disponible para aplicarlo al pagar cualquier factura de ese proveedor, también la original si aún no la has pagado.
 
 El saldo a tu favor puede ser menor que el importe de la Factura Rectificativa cuando una parte ya se consumió. Por ejemplo, una Factura Rectificativa de `-85,00 €` puede mostrar **• A favor 16,00 €**.
 
@@ -129,4 +128,4 @@ El saldo a tu favor puede ser menor que el importe de la Factura Rectificativa c
 - [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)
 
 ---
-Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
+Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.
