@@ -18,11 +18,11 @@ Personaliza el aspecto de los documentos que compartes con tus clientes y provee
 ## Elegir el diseño de los documentos
 
 1. En **Configuración**, abre **Configuración de imprimibles** y selecciona **Documentos**.
-2. En **Diseño**, elige **Actual**, **Compacta** o **Moderna**. En **Color base**, elige un tono de una gama, selecciona un color personalizado o conserva el color del diseño. También puedes ajustar la **Tipografía**, el **Tamaño de texto** y el **Texto del pie**.
+2. En **Diseño**, elige **Actual**, **Compacta** o **Moderna**. En **Paleta de colores**, selecciona una paleta completa o usa **Elegir un color base** para crear la tuya. Los tonos derivados se generan a partir de ese color. Para conservar los colores originales, elige **Según el diseño**. También puedes ajustar la **Tipografía**, el **Tamaño de texto** y el **Texto del pie**.
 3. Revisa el resultado en **Vista previa**. Si necesitas más espacio para verlo, haz clic en **Ampliar vista previa**.
 4. Haz clic en **Guardar**. El diseño y las opciones se aplican a las facturas de venta, los pedidos de venta, los pedidos de compra y los presupuestos de la organización.
 
-Los documentos usan el logo que se gestiona en [la configuración de tu organización](../como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md). Si todavía falta y tienes permiso para cambiarlo, haz clic en **Añadir un logo en Organización**.
+Los documentos usan el logo que se gestiona en [la configuración de tu organización](../como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md). Si tienes permiso para editar la organización, puedes abrir **Cambiar logo de la organización** desde **Documentos** o **Listados**. El enlace te lleva directamente a **Subir logo**, incluso si ya hay un logo configurado.
 
 ![Opciones de diseño y vista previa de una factura con datos de ejemplo](assets/vista-previa.png)
 
