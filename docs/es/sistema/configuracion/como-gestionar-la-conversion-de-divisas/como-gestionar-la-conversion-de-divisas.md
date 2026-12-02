@@ -52,7 +52,7 @@ Para encontrar una tasa concreta, usa los filtros de la barra superior: **Divisa
 ## Añadir una divisa nueva
 
 <figure markdown="span">
-  ![Ventana Nueva divisa con la Moneda origen EUR, la Moneda destino ARS, la Tasa 1580, el Válido desde de ahora y el resumen de las dos tasas que se crean](assets/como-gestionar-la-conversion-de-divisas-2.png){ width=420 }
+  ![Ventana Nueva divisa con la Moneda origen EUR, la Moneda destino ARS, la Tasa 1580, el Válido desde de ahora y el resumen de la tasa que se crea](assets/como-gestionar-la-conversion-de-divisas-2.png){ width=420 }
   <figcaption>Ventana Nueva divisa, completada para empezar a trabajar en ARS.</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ Si un cliente o un proveedor trabaja contigo en una moneda que todavía no tiene
 3. Elige la **Moneda destino**. Solo aparecen las divisas que todavía no tienen tasas. USD y GBP no aparecen porque Etendo las descarga solo.
 4. Completa **Tasa** *(obligatorio)*: cuántas unidades de la moneda destino equivalen a una de tu moneda. Por ejemplo, `1580` si 1 EUR vale 1.580 ARS.
 5. Revisa **Válido desde** *(obligatorio)*: viene con la fecha y la hora actuales. Como es la primera tasa de la divisa, puedes cambiarlo a un momento anterior, pero no a uno futuro.
-6. Revisa el resumen: Etendo crea la tasa en los dos sentidos, de tu moneda a la divisa y de la divisa a tu moneda.
+6. Revisa el resumen con la tasa que se crea. Etendo la guarda en los dos sentidos, de tu moneda a la divisa y de la divisa a tu moneda.
 7. Haz clic en **Crear divisa**.
 
 La divisa aparece en la lista con la etiqueta **Manual**, y ya puedes elegirla en tus documentos.
@@ -71,7 +71,7 @@ La divisa aparece en la lista con la etiqueta **Manual**, y ya puedes elegirla e
 ## Registrar una tasa nueva
 
 <figure markdown="span">
-  ![Ventana Nueva tasa de PEN con la tasa vigente de 3,92 debajo de las monedas, la Tasa nueva 3,95 y el resumen que indica hasta cuándo rige la tasa anterior](assets/como-gestionar-la-conversion-de-divisas-3.png){ width=420 }
+  ![Ventana Nueva tasa de PEN con la tasa vigente de 3,95 debajo de las monedas, la Tasa nueva 3,98 y el resumen que indica hasta cuándo rige la tasa anterior](assets/como-gestionar-la-conversion-de-divisas-3.png){ width=420 }
   <figcaption>Al registrar una tasa nueva, el resumen te muestra hasta cuándo rige la anterior.</figcaption>
 </figure>
 
@@ -81,7 +81,7 @@ Cuando cambie el tipo de cambio de una divisa manual, registra la tasa nueva. La
 2. Las monedas ya vienen completadas. Debajo ves la tasa que rige ahora.
 3. Completa **Tasa** *(obligatorio)*.
 4. Revisa **Válido desde** *(obligatorio)*: viene con la fecha y la hora actuales.
-5. Revisa el resumen: verás las dos tasas que se crean y hasta cuándo queda la tasa anterior.
+5. Revisa el resumen: verás la tasa que se crea y hasta cuándo queda la tasa anterior.
 6. Haz clic en **Crear tasa**.
 
 ### Desde cuándo puede empezar una tasa
