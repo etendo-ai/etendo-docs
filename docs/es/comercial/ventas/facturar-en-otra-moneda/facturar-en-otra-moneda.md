@@ -109,9 +109,9 @@ El cobro se registra desde la factura con **Añadir cobro**, como cualquier otro
 
 ## Artículos relacionados
 
+- [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md)
 - [Crear una factura de venta](../crear-una-factura-de-venta/crear-una-factura-de-venta.md)
 - [Añadir cobros a tu factura de venta](../anadir-cobros-a-tu-factura-de-venta/anadir-cobros-a-tu-factura-de-venta.md)
-- [Crear y gestionar pedidos](../crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.software){target="_blank"}.
