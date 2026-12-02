@@ -19,7 +19,7 @@ Si tienes clientes que te pagan en otra moneda, puedes emitirles el presupuesto,
 **Antes de empezar**, necesitas:
 
 - El [contacto](../../contactos/como-crear-un-contacto/como-crear-un-contacto.md) del cliente, con su dirección.
-- Que la moneda en la que vas a facturar tenga **tipo de cambio** con la de tu empresa. En la lista de monedas solo aparecen las que lo tienen. Etendo actualiza cada día USD y GBP; para cualquier otra moneda, registra tú su tasa como se explica en [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md).
+- Que la moneda en la que vas a facturar esté añadida en **Conversión de divisas**, con su tipo de cambio. USD y GBP ya vienen añadidas y Etendo actualiza su tipo de cambio cada día. Cualquier otra moneda tienes que añadirla tú como divisa nueva, como se explica en [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md): hasta entonces no aparece en el desplegable **Moneda**.
 
 ```mermaid
 flowchart LR
@@ -42,6 +42,9 @@ La moneda se elige en la cabecera de cada documento, y funciona igual en el [pre
 1. Crea el documento como siempre y elige el **Contacto**.
 2. Haz clic en **Moneda**. La lista muestra las **Conversiones** del día del documento: cuántas unidades de cada moneda equivalen a una de la moneda de tu empresa.
 3. Elige la moneda que has acordado con el cliente. El campo pasa a mostrar la moneda y su tipo de cambio, por ejemplo `USD — 1,10`, y los totales del documento se muestran en esa moneda.
+
+!!! tip "¿No aparece la moneda que necesitas?"
+    En el desplegable **Moneda** solo aparecen las monedas añadidas en **Conversión de divisas**. Para habilitar una nueva, por ejemplo el peso argentino (ARS), añádela con **+ Nueva divisa** y su tipo de cambio, como se explica en [Añadir una divisa nueva](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md#anadir-una-divisa-nueva). Desde ese momento ya puedes elegirla en tus documentos.
 
 Si cambias la fecha del documento, Etendo busca el tipo de cambio de ese día y lo aplica. Si para esa fecha no hay ninguno registrado, tienes que escribirlo tú con el lápiz, como se explica a continuación: sin tipo de cambio no puedes guardar ni confirmar el documento.
 
@@ -106,9 +109,9 @@ El cobro se registra desde la factura con **Añadir cobro**, como cualquier otro
 
 ## Artículos relacionados
 
+- [Cómo gestionar la conversión de divisas](../../../sistema/configuracion/como-gestionar-la-conversion-de-divisas/como-gestionar-la-conversion-de-divisas.md)
 - [Crear una factura de venta](../crear-una-factura-de-venta/crear-una-factura-de-venta.md)
 - [Añadir cobros a tu factura de venta](../anadir-cobros-a-tu-factura-de-venta/anadir-cobros-a-tu-factura-de-venta.md)
-- [Crear y gestionar pedidos](../crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.
