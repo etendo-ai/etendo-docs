@@ -3,6 +3,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Aprende a registrar la factura de un proveedor, a mano o desde un pedido o un albarán de compra, para saber cuánto le debes y cuándo pagarle.">
+      
       
       
         <link rel="canonical" href="https://help.etendo.ai/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra/">
@@ -59,6 +61,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="Registrar una factura de compra - Etendo Academy">
+<meta property="og:description" content="Aprende a registrar la factura de un proveedor, a mano o desde un pedido o un albarán de compra, para saber cuánto le debes y cuándo pagarle.">
 <meta property="og:image" content="https://help.etendo.ai/assets/images/social/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -66,6 +69,7 @@
 <meta property="og:url" content="https://help.etendo.ai/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="Registrar una factura de compra - Etendo Academy">
+<meta property="twitter:description" content="Aprende a registrar la factura de un proveedor, a mano o desde un pedido o un albarán de compra, para saber cuánto le debes y cuándo pagarle.">
 <meta property="twitter:image" content="https://help.etendo.ai/assets/images/social/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.png">
 <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -2161,6 +2165,17 @@
   
     <nav class="md-nav" aria-label="Añadir las líneas">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#si-el-pedido-tiene-descuento-global" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Si el pedido tiene descuento global
+      
+    </span>
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#totales-notas-y-documentos" class="md-nav__link">
@@ -5506,6 +5521,17 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#si-el-pedido-tiene-descuento-global" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Si el pedido tiene descuento global
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#totales-notas-y-documentos" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5765,9 +5791,17 @@
 <li><strong>Importar desde pedido</strong> — trae las líneas de un pedido de compra confirmado de ese mismo proveedor.</li>
 </ul>
 <p>Las dos opciones de importar abren un buscador con los albaranes o pedidos de ese proveedor que aún tienen algo pendiente de facturar. Puedes desplegar cada uno para elegir líneas concretas y, en cada línea, indicar cuántas unidades quieres facturar: no hace falta importar todas las unidades de la línea, por ejemplo si el proveedor te factura solo una parte. También puedes marcar varios (o usar <strong>Seleccionar todo</strong>) y traerlos a la vez con <strong>Importar seleccionadas</strong>. Así, una sola factura puede agrupar varios albaranes o pedidos del mismo proveedor, por ejemplo si te factura a fin de mes todas las entregas.</p>
+<p>Lo que ya está en otra factura, aunque sea un borrador, no se puede volver a importar: así no registras dos veces la misma compra. La línea aparece en gris y te dice en qué factura en borrador está. En <strong>Importar desde recibo</strong>, las líneas del albarán que ya están facturadas también aparecen en gris y no se pueden importar. El detalle de cada caso está en <a href="../../../../comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales/#lo-que-ya-esta-en-una-factura-en-borrador">Facturación agrupada y cobros parciales</a>.</p>
 <p>Al elegir un producto, su descripción, su precio de tarifa y su impuesto se completan solos. Puedes cambiar los tres en cada línea.</p>
 <p>La columna <strong>Importe bruto de línea</strong> se calcula sola: precio × cantidad facturada, menos el descuento de la línea, más el impuesto de la línea.</p>
 <p>Para guardar una línea, usa la tecla <span class="keys"><kbd class="key-enter">Enter</kbd></span> o haz clic fuera de la fila. Para salir sin guardar, usa la tecla <span class="keys"><kbd class="key-escape">Esc</kbd></span>.</p>
+<h3 id="si-el-pedido-tiene-descuento-global">Si el pedido tiene descuento global<a class="headerlink" href="#si-el-pedido-tiene-descuento-global" title="Permanent link">¶</a></h3>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/crear-una-factura-de-compra-4.png" data-desc-position="bottom"><img alt="Ventana Importar desde pedido de una factura de compra con el pedido PC1000030 marcado, la etiqueta % Dto. global 10%, sus dos líneas y el interruptor Llevar el descuento global del pedido (10 %) activado" src="../assets/crear-una-factura-de-compra-4.png"></a>
+<br>
+<figcaption>Si el pedido de compra tiene descuento global, puedes llevarlo a la factura al importarlo.</figcaption>
+</figure>
+<p>Si en el pedido el proveedor te hizo un <strong>Descuento total</strong>, el pedido aparece en la ventana con la etiqueta <strong>% Dto. global</strong>. Al marcarlo, el interruptor <strong>Llevar el descuento global del pedido</strong> viene activado y pasa ese porcentaje a la factura como <strong>Descuento total</strong>. Funciona igual que en las facturas de venta: cuándo no se puede llevar, cómo queda la factura y qué pasa si facturas una parte del pedido está en <a href="../../../../comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales/#si-los-pedidos-tienen-descuento-global">Facturación agrupada y cobros parciales</a>.</p>
 <h3 id="totales-notas-y-documentos">Totales, notas y documentos<a class="headerlink" href="#totales-notas-y-documentos" title="Permanent link">¶</a></h3>
 <figure>
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/crear-una-factura-de-compra-3.png" data-desc-position="bottom"><img alt="Factura con varias líneas de producto y el panel de totales" src="../assets/crear-una-factura-de-compra-3.png"></a>
@@ -5782,7 +5816,7 @@
 <li><strong>Impuesto</strong></li>
 <li><strong>Total</strong></li>
 </ul>
-<p>Si el proveedor te ha hecho un descuento sobre toda la factura, añádelo con <strong>+ Añadir descuento total</strong>.</p>
+<p>Si el proveedor te ha hecho un descuento sobre toda la factura, añádelo con <strong>+ Añadir descuento total</strong>. Si lo trajiste del pedido, la casilla <strong>Descuento total</strong> ya viene marcada con su porcentaje.</p>
 <p>En <strong>Notas</strong> puedes apuntar observaciones para ti o tu equipo. No salen en el PDF de la factura.</p>
 <p>La sección <strong>Documentos</strong> muestra el pedido o el albarán del que sale la factura, si lo hay.</p>
 <h2 id="generar-la-factura-desde-un-pedido-de-compra">Generar la factura desde un pedido de compra<a class="headerlink" href="#generar-la-factura-desde-un-pedido-de-compra" title="Permanent link">¶</a></h2>
@@ -5791,7 +5825,7 @@
 <li><strong>Al confirmar el pedido</strong> — marca la opción <strong>Crear factura</strong> en la ventana <strong>Confirmar pedido</strong>.</li>
 <li><strong>Si el pedido ya está confirmado</strong> — abre el pedido y haz clic en <strong>Gestionar recepción y factura</strong>, arriba. Si ya has recibido toda la mercancía, el botón se llama <strong>Gestionar factura</strong>. En la ventana <strong>Generar factura</strong>, elige <strong>Crear factura</strong> y haz clic en <strong>Crear →</strong>.</li>
 </ul>
-<p>En los dos casos, la factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor, la dirección, las condiciones de pago y las líneas pendientes del pedido. Consulta <a href="../../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra/#gestionar-los-documentos-pendientes">Gestionar tus pedidos de compra</a>.</p>
+<p>En los dos casos, la factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor, la dirección, las condiciones de pago, las líneas pendientes del pedido y su <strong>Descuento total</strong>, si lo tiene. Lo que ya está en una factura en borrador no entra. Consulta <a href="../../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra/#gestionar-los-documentos-pendientes">Gestionar tus pedidos de compra</a>.</p>
 <h2 id="generar-la-factura-desde-un-albaran-de-compra">Generar la factura desde un albarán de compra<a class="headerlink" href="#generar-la-factura-desde-un-albaran-de-compra" title="Permanent link">¶</a></h2>
 <p>Si ya has recibido la mercancía y el albarán de compra está confirmado, puedes generar la factura directamente desde él, sin pasar por un pedido:</p>
 <ol>
@@ -5829,7 +5863,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:41:34 UTC">1 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2 de diciembre de 2026 16:07:52 UTC">2 de diciembre de 2026</span>
   </span>
 
     

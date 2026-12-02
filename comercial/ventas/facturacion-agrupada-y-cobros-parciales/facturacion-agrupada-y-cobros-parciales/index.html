@@ -1730,6 +1730,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="5. Factura más adelante lo pendiente">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#lo-que-ya-esta-en-una-factura-en-borrador" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lo que ya está en una factura en borrador
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -5586,6 +5603,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="5. Factura más adelante lo pendiente">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#lo-que-ya-esta-en-una-factura-en-borrador" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lo que ya está en una factura en borrador
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -5787,14 +5821,77 @@
 <figcaption>Ventana Importar desde pedido: eliges los pedidos y, en cada línea, cuánto facturas.</figcaption>
 </figure>
 <ol>
-<li>En la pestaña <strong>Líneas</strong>, haz clic en <strong>Importar desde pedido</strong>. Se abre una ventana con los pedidos confirmados del cliente que tienen algo pendiente de facturar, con su fecha y su importe.</li>
-<li>Marca la casilla de cada pedido que quieras incluir. Al marcarlo, se despliegan sus líneas.</li>
+<li>En la pestaña <strong>Líneas</strong>, haz clic en <strong>Importar desde pedido</strong>. Se abre una ventana con los pedidos confirmados del cliente que tienen algo pendiente de facturar, con su fecha y el importe que queda por facturar.</li>
+<li>Marca la casilla de cada pedido que quieras incluir, o usa <strong>Seleccionar todo</strong>. Al marcar un pedido se marcan todas sus líneas y se despliegan.</li>
 <li>En cada línea, revisa la <strong>Cant.</strong>: viene con todo lo pendiente. Si solo vas a facturar una parte, por ejemplo lo que ya has entregado, bájala con <strong>−</strong> o escribe la cantidad. Desmarca las líneas que no quieras facturar todavía.</li>
-<li>Haz clic en <strong>Importar seleccionadas</strong>. Las líneas se añaden a la factura con el precio, el impuesto y el descuento de cada pedido.</li>
+<li>Abajo, la ventana te dice cuántas líneas llevas marcadas. Haz clic en <strong>Importar seleccionadas</strong>. Las líneas se añaden a la factura con el precio, el impuesto y el descuento de cada pedido, y un mensaje te confirma cuántas se importaron.</li>
 </ol>
 <h3 id="si-los-pedidos-tienen-descuento-global">Si los pedidos tienen descuento global<a class="headerlink" href="#si-los-pedidos-tienen-descuento-global" title="Permanent link">¶</a></h3>
-<p>Un pedido con descuento global aparece en la lista con la etiqueta <strong>% Dto. global</strong>. Al marcarlo, puedes elegir con <strong>Llevar el descuento global del pedido</strong> si ese descuento pasa a la factura como <strong>Descuento total</strong>.</p>
-<p>El descuento solo se lleva si es el mismo en todos los pedidos que marcas. Si mezclas pedidos con descuentos distintos, o uno con descuento y otro sin él, verás el aviso <em>Los pedidos seleccionados tienen descuentos globales distintos</em> y la factura se crea sin descuento global. En ese caso, haz dos facturas o añade tú el descuento con <strong>+ Añadir descuento total</strong>.</p>
+<div class="admonition info">
+<p class="admonition-title">También en las facturas de compra</p>
+<p>El descuento global, los avisos y la regla de las facturas en borrador funcionan igual al importar un pedido de compra en una factura de compra (ver <a href="../../../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra/#si-el-pedido-tiene-descuento-global">Registrar una factura de compra</a>).</p>
+</div>
+<p>Si en el pedido le hiciste al cliente un <strong>Descuento total</strong>, puedes llevarlo a la factura sin volver a escribirlo. En la ventana, ese pedido aparece con la etiqueta <strong>% Dto. global</strong>, por ejemplo <strong>% Dto. global 10%</strong>.</p>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-5.png" data-desc-position="bottom"><img alt="Ventana Importar desde pedido con un pedido de descuento global del 10 % marcado, sus tres líneas desplegadas y el interruptor Llevar el descuento global del pedido (10 %) activado" src="../assets/facturacion-agrupada-y-cobros-parciales-5.png"></a>
+<br>
+<figcaption>Al marcar un pedido con descuento global, aparece el interruptor para llevarlo a la factura.</figcaption>
+</figure>
+<p>Al marcar un pedido con descuento global, abajo en la ventana aparece el interruptor <strong>Llevar el descuento global del pedido</strong>, con el porcentaje. Viene activado:</p>
+<ul>
+<li><strong>Activado</strong> — el porcentaje del pedido pasa a la factura como <strong>Descuento total</strong>. Debajo del interruptor lees <em>Se aplicará como Descuento total de la factura</em>.</li>
+<li><strong>Desactivado</strong> — las líneas llegan solo con su propio descuento, y la factura queda sin descuento sobre el total.</li>
+</ul>
+<p>En los dos casos, el <strong>% Descuento</strong> de cada línea no cambia.</p>
+<p><strong>Cuándo no se puede llevar.</strong> Hay casos en los que el descuento del pedido no puede pasar a la factura.</p>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-6.png" data-desc-position="bottom"><img alt="Ventana Importar desde pedido con dos pedidos marcados, uno con descuento global del 5 % y otro del 10 %, y el aviso Los pedidos seleccionados tienen descuentos globales distintos" src="../assets/facturacion-agrupada-y-cobros-parciales-6.png" width="560"></a>
+<br>
+<figcaption>Si los pedidos tienen descuentos distintos, el interruptor no aparece y ves un aviso.</figcaption>
+</figure>
+<p>En ellos el interruptor no aparece y, en su lugar, ves un aviso. Puedes importar igual:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Situación</th>
+<th style="text-align: left;">Aviso</th>
+<th style="text-align: left;">Qué pasa con la factura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Marcas pedidos con descuentos distintos, o uno con descuento y otro sin él</td>
+<td style="text-align: left;"><em>Los pedidos seleccionados tienen descuentos globales distintos</em></td>
+<td style="text-align: left;">Queda sin <strong>Descuento total</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;">La factura ya tiene un <strong>Descuento total</strong> distinto al del pedido</td>
+<td style="text-align: left;"><em>La factura ya tiene un Descuento total del…</em></td>
+<td style="text-align: left;">Mantiene su propio <strong>Descuento total</strong>, que se aplica también a las líneas nuevas.</td>
+</tr>
+<tr>
+<td style="text-align: left;">La factura ya tiene líneas y no tiene <strong>Descuento total</strong></td>
+<td style="text-align: left;"><em>La factura ya tiene líneas y no tiene Descuento total</em></td>
+<td style="text-align: left;">Sigue sin <strong>Descuento total</strong>, para no cambiar el importe de las líneas que ya tenía.</td>
+</tr>
+</tbody>
+</table>
+<p>Si en esos casos necesitas el descuento, haz una factura por cada porcentaje o añádelo tú con <strong>+ Añadir descuento total</strong>.</p>
+<p><strong>Cómo queda la factura.</strong> El descuento llega al panel de totales, donde puedes cambiarlo.</p>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-7.png" data-desc-position="bottom"><img alt="Factura de venta con tres líneas importadas del pedido PV1000130 y el panel de totales con la casilla Descuento total marcada al 10 %" src="../assets/facturacion-agrupada-y-cobros-parciales-7.png"></a>
+<br>
+<figcaption>El descuento del pedido llega como Descuento total de la factura, y puedes cambiarlo.</figcaption>
+</figure>
+<p>Al importar, un mensaje te dice cuántas líneas se importaron y si se aplicó el descuento, por ejemplo <em>3 líneas importadas · Descuento total del 10 % aplicado a la factura</em>. En el panel de totales, la casilla <strong>Descuento total</strong> queda marcada con el porcentaje. Puedes cambiarlo, o desmarcar la casilla para quitarlo. Si la factura no tiene descuento, ves el enlace <strong>+ Añadir descuento total</strong>.</p>
+<div class="admonition info">
+<p class="admonition-title">Para tu asesor</p>
+<p>El descuento pasa a la factura como porcentaje, no como importe fijo. El <strong>Descuento total</strong> se calcula sobre el subtotal que queda después de los descuentos de cada línea. Por ejemplo, con 240,00 € de productos y 9,50 € de descuento por producto, el 10 % se aplica sobre 230,50 € y resta 23,05 €.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Con Copilot</p>
+<p>También puedes pedirle a Copilot que importe uno o varios pedidos a una factura en borrador. Sigue las mismas reglas que la ventana: lleva el descuento global cuando se puede y, si los descuentos no coinciden, te explica por qué antes de importar nada y solo importa sin el descuento si se lo confirmas.</p>
+</div>
 <h2 id="3-o-importa-varios-albaranes">3. O importa varios albaranes<a class="headerlink" href="#3-o-importa-varios-albaranes" title="Permanent link">¶</a></h2>
 <figure>
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-2.png" data-desc-position="bottom"><img alt="Ventana Importar desde albarán con dos albaranes seleccionados, cada uno con su pedido de origen y su línea de producto con la cantidad a facturar" src="../assets/facturacion-agrupada-y-cobros-parciales-2.png"></a>
@@ -5806,7 +5903,7 @@
 <p class="admonition-title">El descuento global no viaja con el albarán</p>
 <p>Al importar desde un albarán, el descuento global del pedido no pasa a la factura y no aparece ningún aviso. Si el pedido tenía descuento global, añádelo tú con <strong>+ Añadir descuento total</strong> antes de confirmar la factura.</p>
 </div>
-<p>Cuando la factura ya tiene líneas, el botón pasa a <strong>+ Añadir línea</strong> y las dos opciones de importar están en su desplegable, así que puedes combinar pedidos y albaranes en la misma factura. Etendo nunca factura dos veces lo mismo: lo que ya está en otra factura, aunque sea un borrador, no se ofrece de nuevo.</p>
+<p>Cuando la factura ya tiene líneas, el botón pasa a <strong>+ Añadir línea</strong> y las dos opciones de importar están en su desplegable, así que puedes combinar pedidos y albaranes en la misma factura. Etendo nunca factura dos veces lo mismo: lo que ya está en otra factura, aunque sea un borrador, no se puede volver a importar (ver <a href="#5-factura-mas-adelante-lo-pendiente">Factura más adelante lo pendiente</a>).</p>
 <h2 id="4-revisa-y-confirma-la-factura">4. Revisa y confirma la factura<a class="headerlink" href="#4-revisa-y-confirma-la-factura" title="Permanent link">¶</a></h2>
 <figure>
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-3.png" data-desc-position="bottom"><img alt="Factura de venta con dos líneas importadas de dos pedidos distintos y, en DOCUMENTOS, los enlaces a los dos pedidos de origen" src="../assets/facturacion-agrupada-y-cobros-parciales-3.png"></a>
@@ -5826,12 +5923,56 @@
 <figcaption>Un pedido facturado en parte muestra cuánto lleva facturado.</figcaption>
 </figure>
 <p>Si facturaste solo una parte de un pedido, el pedido muestra el porcentaje facturado, por ejemplo <strong>Facturado 50%</strong>, y en <strong>DOCUMENTOS</strong> enlaza a la factura. Lo que queda sigue apareciendo en <strong>Importar desde pedido</strong> para tu siguiente factura.</p>
+<p>Facturar una parte no gasta el descuento global del pedido. Lo que queda sigue mostrando la etiqueta <strong>% Dto. global</strong>, y cada factura lleva el mismo porcentaje, calculado solo sobre sus líneas. Por ejemplo, un pedido con un 10 % de descuento de 5 unidades a 10 € que facturas en dos veces, 2 y 3 unidades, da 2,00 € y 3,00 € de descuento: los mismos 5,00 € del pedido.</p>
 <div class="admonition tip">
 <p class="admonition-title">Termina desde el pedido lo que empezaste desde el pedido</p>
 <p>Si facturaste parte de un pedido antes de entregarlo, el albarán que haces después no aparece en <strong>Importar desde albarán</strong>. Factura lo que falta con <strong>Importar desde pedido</strong>.</p>
 </div>
+<h3 id="lo-que-ya-esta-en-una-factura-en-borrador">Lo que ya está en una factura en borrador<a class="headerlink" href="#lo-que-ya-esta-en-una-factura-en-borrador" title="Permanent link">¶</a></h3>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/facturacion-agrupada-y-cobros-parciales-8.png" data-desc-position="bottom"><img alt="Ventana Importar desde pedido en una segunda factura: el monitor indica 2 en factura borrador FV1000338 y deja importar la unidad que falta, y las otras dos líneas aparecen en gris con en factura borrador FV1000338" src="../assets/facturacion-agrupada-y-cobros-parciales-8.png" width="560"></a>
+<br>
+<figcaption>Cada línea te dice en qué factura en borrador está lo que ya no puedes importar.</figcaption>
+</figure>
+<p>Lo que ya está en una factura en borrador cuenta como facturado, aunque esa factura no esté confirmada. Así no facturas dos veces lo mismo. En la ventana lo ves en cada línea:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Qué pasa con la línea</th>
+<th style="text-align: left;">Qué ves</th>
+<th style="text-align: left;">¿Puedes importarla?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Está entera en otra factura en borrador</td>
+<td style="text-align: left;">En gris, con <em>en factura borrador</em> y el número de esa factura</td>
+<td style="text-align: left;">No</td>
+</tr>
+<tr>
+<td style="text-align: left;">Una parte está en otra factura en borrador</td>
+<td style="text-align: left;">Cuántas unidades están en esa factura, por ejemplo <em>2 en factura borrador FV1000338</em></td>
+<td style="text-align: left;">Sí, lo que falta</td>
+</tr>
+<tr>
+<td style="text-align: left;">Una parte ya está en esta misma factura</td>
+<td style="text-align: left;">Cuántas unidades ya tiene, por ejemplo <em>2 ya en esta factura</em></td>
+<td style="text-align: left;">Sí, lo que falta</td>
+</tr>
+<tr>
+<td style="text-align: left;">Está entera en esta misma factura</td>
+<td style="text-align: left;">En gris, con <em>ya importado</em></td>
+<td style="text-align: left;">No</td>
+</tr>
+</tbody>
+</table>
+<p>Para poder importar una línea que está en otra factura en borrador, confirma esa factura o quita la línea de ella.</p>
+<div class="admonition tip">
+<p class="admonition-title">Genera la factura desde el pedido</p>
+<p>Si quieres facturar todo lo que falta de un solo pedido, no hace falta importarlo a mano. En el pedido, haz clic en <strong>Gestionar envío y factura</strong> y marca <strong>Crear factura</strong> (ver <a href="../../crear-y-gestionar-pedidos/crear-y-gestionar-pedidos/#4-genera-los-documentos-pendientes">Crear y gestionar pedidos</a>). La factura sale con lo pendiente, sin lo que ya está en otra factura en borrador, y con el mismo descuento global del pedido.</p>
+</div>
 <h2 id="6-cobra-la-factura-en-varios-pagos">6. Cobra la factura en varios pagos<a class="headerlink" href="#6-cobra-la-factura-en-varios-pagos" title="Permanent link">¶</a></h2>
-<p>Cada factura tiene una única fecha de vencimiento, que Etendo calcula con sus <strong>Condiciones de pago</strong> (ver <a href="../../../sistema/configuracion/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md">Cómo configurar las condiciones de pago</a>). Si con el cliente acordaste pagar en varios plazos, registra cada pago como un cobro parcial cuando llegue:</p>
+<p>Cada factura tiene una única fecha de vencimiento, que Etendo calcula con sus <strong>Condiciones de pago</strong> (ver <a href="../../../../tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago/">Cómo configurar las condiciones de pago</a>). Si con el cliente acordaste pagar en varios plazos, registra cada pago como un cobro parcial cuando llegue:</p>
 <ol>
 <li>Abre la factura y haz clic en <strong>Añadir cobro</strong>.</li>
 <li>Escribe en <strong>Importe</strong> lo que te ha pagado esta vez. La <strong>Diferencia</strong> muestra lo que falta, por ejemplo <strong>Falta 200,00 €</strong>.</li>
@@ -5870,7 +6011,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:41:34 UTC">1 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2 de diciembre de 2026 16:07:52 UTC">2 de diciembre de 2026</span>
   </span>
 
     
@@ -5898,14 +6039,14 @@
     
     <nav>
       
-        <a href="https://github.com/valeg-etendo" class="md-author" title="@valeg-etendo">
-          
-          <img src="https://avatars.githubusercontent.com/u/95085326?v=4&amp;size=72" alt="valeg-etendo">
-        </a>
-      
         <a href="https://github.com/isaiasb-etendo" class="md-author" title="@isaiasb-etendo">
           
           <img src="https://avatars.githubusercontent.com/u/106354215?v=4&amp;size=72" alt="isaiasb-etendo">
+        </a>
+      
+        <a href="https://github.com/valeg-etendo" class="md-author" title="@valeg-etendo">
+          
+          <img src="https://avatars.githubusercontent.com/u/95085326?v=4&amp;size=72" alt="valeg-etendo">
         </a>
       
       
