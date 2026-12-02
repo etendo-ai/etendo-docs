@@ -6,6 +6,7 @@ tags:
     - Inventario
     - Almacén
     - Etendo
+features: [product-movements-tab]
 ---
 
 # ¿Qué es la sección Movimiento entre almacenes?
