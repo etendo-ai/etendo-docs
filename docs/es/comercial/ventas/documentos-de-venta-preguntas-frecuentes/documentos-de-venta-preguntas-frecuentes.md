@@ -38,6 +38,10 @@ No. Una vez confirmada no se anula ni se borra: la corriges con una [factura rec
 
 Lo que crees a partir de él sale con lo que queda pendiente, nunca con el total: si ya has entregado la mitad, el albarán se genera con la otra mitad. El botón **Gestionar envío y factura** sigue disponible mientras te quede algo por hacer, y dentro de la ventana solo verás lo que aún puedas hacer: entregado todo, te dejará únicamente facturar.
 
+## ¿Por qué una línea del pedido sale en gris al importarla en la factura?
+
+Porque ya está facturada: en otra factura, aunque sea un borrador, o en la misma factura que estás preparando. Así no facturas dos veces lo mismo. La línea te dice dónde está: *en factura borrador* con el número de esa factura, o *ya importado* si ya está en esta. Si está en otro borrador, confirma esa factura o quita la línea de ella para poder facturarla en otra. Más detalle en [Facturación agrupada y cobros parciales](../facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#lo-que-ya-esta-en-una-factura-en-borrador).
+
 ## ¿Por qué no me deja confirmar el albarán?
 
 Lo más habitual es que te falte stock. La ventana avisa con «No hay suficiente en stock» y el albarán se queda sin confirmar. Registra antes la entrada de esa mercancía, por ejemplo con un [albarán de compra](../../../operaciones/compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md).

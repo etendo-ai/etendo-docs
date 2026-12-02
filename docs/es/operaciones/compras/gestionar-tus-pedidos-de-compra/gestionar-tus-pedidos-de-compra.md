@@ -1,5 +1,8 @@
 ---
 title: Gestionar tus pedidos de compra
+description: >-
+  Consulta tus pedidos de compra, revisa qué falta recibir o facturar y genera
+  el albarán o la factura pendientes desde el pedido.
 tags:
   - Pedido de Compra
   - Compras
@@ -103,7 +106,7 @@ En estado Completado, el botón principal de la barra superior te permite genera
 En los dos casos, el botón abre una ventana que muestra el proveedor y el importe del pedido. Cuando quedan pendientes la recepción y la factura, la sección **Generar documentos (opcional)** ofrece dos casillas:
 
 - **Crear albarán de proveedor** — genera un [albarán de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md) en Borrador con las unidades pendientes de recibir. La ventana indica la cantidad pendiente (por ejemplo, *4 uds. pendientes de recibir*).
-- **Crear factura** — crea y confirma una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) por el importe pendiente de facturar (por ejemplo, *44,00 € pendientes de facturar*). La factura queda directamente en estado Completado.
+- **Crear factura** — crea y confirma una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) por el importe pendiente de facturar (por ejemplo, *44,00 € pendientes de facturar*). La factura queda directamente en estado Completado y lleva el mismo **Descuento total** del pedido, calculado solo sobre esas líneas. Lo que ya está en una factura de compra en borrador cuenta como facturado y no entra (ver [Facturación agrupada y cobros parciales](../../../comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#lo-que-ya-esta-en-una-factura-en-borrador)).
 
 Cuando solo queda pendiente la factura, la ventana ofrece únicamente la opción **Crear factura**, en la sección **Documento a generar**, junto con un resumen de lo ya facturado y lo pendiente.
 
