@@ -69,7 +69,7 @@ En un albarán de compra en borrador, la pestaña Líneas ofrece tres formas de 
 
 - **+ Añadir líneas** agrega una línea vacía para completar manualmente el producto y la cantidad recibida.
 - **Importar desde pedido** abre un buscador de pedidos de compra confirmados del proveedor. Puedes desplegar cada pedido para elegir qué líneas y qué cantidad importar. Puedes marcar varios pedidos, o usar **Seleccionar todo**, y traer sus líneas a la vez con **Importar seleccionadas**. Así un solo albarán recoge una entrega que corresponde a varios pedidos.
-- **Añadir desde Factura** importa líneas desde una factura de compra ya existente del mismo proveedor.
+- **Añadir desde Factura** importa líneas desde una factura de compra ya existente del mismo proveedor. La lista muestra cada factura con el importe que queda por recibir.
 
 <figure markdown="span">
   ![Albarán con dos líneas de producto añadidas manualmente](assets/crear-y-gestionar-albaranes-de-compra-2.png)

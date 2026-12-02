@@ -97,7 +97,7 @@ Puedes descontar en cada línea, con **% de descuento**, o sobre el total del pe
 
 - **Subtotal sin descuento** — precio por cantidad de todas las líneas, sin descuentos ni impuestos.
 - **Descuento por producto** — la suma de los descuentos de las líneas.
-- **Descuento total** — un descuento adicional sobre todo el pedido. Se añade con el enlace **+ Añadir descuento total**.
+- **Descuento total** — un descuento adicional sobre todo el pedido. Se añade con el enlace **+ Añadir descuento total**. Al facturar el pedido, este porcentaje puede pasar a la factura (ver [Facturación agrupada y cobros parciales](../facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#si-los-pedidos-tienen-descuento-global)).
 - **Subtotal** — el importe sin impuestos, con los descuentos ya aplicados.
 - **Impuesto** — el impuesto de todas las líneas.
 - **Total** — el importe final que paga el cliente.
@@ -213,11 +213,11 @@ Si queda algo por entregar o facturar, créalo desde el pedido **Completado**:
 1. Haz clic en **Gestionar envío y factura**, en la barra superior. Se abre la ventana del mismo nombre.
 2. En **Generar documentos (opcional)**, marca lo que necesites:
     - **Crear albarán** — debajo ves cuántas unidades quedan pendientes de entrega.
-    - **Crear factura** — debajo ves el importe pendiente de facturar.
+    - **Crear factura** — debajo ves lo ya facturado y lo pendiente. La factura se crea ya confirmada, con lo pendiente y con el mismo **Descuento total** del pedido, calculado solo sobre esas líneas.
 3. Haz clic en **Crear →**.
 
 !!! info "Solo se ofrece lo que queda pendiente"
-    Cuando el pedido ya está entregado o facturado al 100 %, la opción correspondiente deja de aparecer.
+    Cuando el pedido ya está entregado o facturado al 100 %, la opción correspondiente deja de aparecer. Lo que ya está en una factura en borrador también cuenta como facturado: no entra en la factura nueva y, si todo lo pendiente está en un borrador, **Crear factura** no aparece. Confirma ese borrador o quita esas líneas del borrador (ver [Facturación agrupada y cobros parciales](../facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#lo-que-ya-esta-en-una-factura-en-borrador)).
 
 ---
 

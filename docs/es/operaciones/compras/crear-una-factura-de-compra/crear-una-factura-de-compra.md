@@ -1,5 +1,8 @@
 ---
 title: Registrar una factura de compra
+description: >-
+  Aprende a registrar la factura de un proveedor, a mano o desde un pedido o
+  un albarán de compra, para saber cuánto le debes y cuándo pagarle.
 tags:
   - Factura de Compra
   - Compras
@@ -84,11 +87,22 @@ Con el proveedor elegido, tienes tres formas de añadir productos:
 
 Las dos opciones de importar abren un buscador con los albaranes o pedidos de ese proveedor que aún tienen algo pendiente de facturar. Puedes desplegar cada uno para elegir líneas concretas y, en cada línea, indicar cuántas unidades quieres facturar: no hace falta importar todas las unidades de la línea, por ejemplo si el proveedor te factura solo una parte. También puedes marcar varios (o usar **Seleccionar todo**) y traerlos a la vez con **Importar seleccionadas**. Así, una sola factura puede agrupar varios albaranes o pedidos del mismo proveedor, por ejemplo si te factura a fin de mes todas las entregas.
 
+Lo que ya está en otra factura, aunque sea un borrador, no se puede volver a importar: así no registras dos veces la misma compra. La línea aparece en gris y te dice en qué factura en borrador está. En **Importar desde recibo**, las líneas del albarán que ya están facturadas también aparecen en gris y no se pueden importar. El detalle de cada caso está en [Facturación agrupada y cobros parciales](../../../comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#lo-que-ya-esta-en-una-factura-en-borrador).
+
 Al elegir un producto, su descripción, su precio de tarifa y su impuesto se completan solos. Puedes cambiar los tres en cada línea.
 
 La columna **Importe bruto de línea** se calcula sola: precio × cantidad facturada, menos el descuento de la línea, más el impuesto de la línea.
 
 Para guardar una línea, usa la tecla ++enter++ o haz clic fuera de la fila. Para salir sin guardar, usa la tecla ++esc++.
+
+### Si el pedido tiene descuento global
+
+<figure markdown="span">
+  ![Ventana Importar desde pedido de una factura de compra con el pedido PC1000030 marcado, la etiqueta % Dto. global 10%, sus dos líneas y el interruptor Llevar el descuento global del pedido (10 %) activado](assets/crear-una-factura-de-compra-4.png)
+  <figcaption>Si el pedido de compra tiene descuento global, puedes llevarlo a la factura al importarlo.</figcaption>
+</figure>
+
+Si en el pedido el proveedor te hizo un **Descuento total**, el pedido aparece en la ventana con la etiqueta **% Dto. global**. Al marcarlo, el interruptor **Llevar el descuento global del pedido** viene activado y pasa ese porcentaje a la factura como **Descuento total**. Funciona igual que en las facturas de venta: cuándo no se puede llevar, cómo queda la factura y qué pasa si facturas una parte del pedido está en [Facturación agrupada y cobros parciales](../../../comercial/ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#si-los-pedidos-tienen-descuento-global).
 
 ### Totales, notas y documentos
 
@@ -105,7 +119,7 @@ El panel de totales te muestra de un vistazo cuánto le debes al proveedor por e
 - **Impuesto**
 - **Total**
 
-Si el proveedor te ha hecho un descuento sobre toda la factura, añádelo con **+ Añadir descuento total**.
+Si el proveedor te ha hecho un descuento sobre toda la factura, añádelo con **+ Añadir descuento total**. Si lo trajiste del pedido, la casilla **Descuento total** ya viene marcada con su porcentaje.
 
 En **Notas** puedes apuntar observaciones para ti o tu equipo. No salen en el PDF de la factura.
 
@@ -118,7 +132,7 @@ Si ya tienes un pedido de compra, no hace falta crear la factura desde cero. Có
 - **Al confirmar el pedido** — marca la opción **Crear factura** en la ventana **Confirmar pedido**.
 - **Si el pedido ya está confirmado** — abre el pedido y haz clic en **Gestionar recepción y factura**, arriba. Si ya has recibido toda la mercancía, el botón se llama **Gestionar factura**. En la ventana **Generar factura**, elige **Crear factura** y haz clic en **Crear →**.
 
-En los dos casos, la factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor, la dirección, las condiciones de pago y las líneas pendientes del pedido. Consulta [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes).
+En los dos casos, la factura se crea y se confirma sola, y queda en estado Completado. Ya viene con el proveedor, la dirección, las condiciones de pago, las líneas pendientes del pedido y su **Descuento total**, si lo tiene. Lo que ya está en una factura en borrador no entra. Consulta [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes).
 
 ## Generar la factura desde un albarán de compra
 

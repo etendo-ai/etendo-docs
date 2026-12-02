@@ -64,6 +64,8 @@ flowchart LR
 
 Con la factura vacía tienes tres formas de añadir los productos o servicios que facturas: **+ Añadir líneas**, para escribirlos tú, e **Importar desde albarán** o **Importar desde pedido**, para traer las líneas de un albarán o un pedido del mismo cliente. Cuando ya hay líneas, el botón pasa a **+ Añadir línea**, con las dos opciones de importar en su desplegable.
 
+Si el pedido que importas tiene descuento global, puedes llevarlo a la factura como **Descuento total** en el mismo paso. Cómo importar varios pedidos, facturar una parte y llevar el descuento está en [Facturación agrupada y cobros parciales](../facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#si-los-pedidos-tienen-descuento-global).
+
 <figure markdown="span">
   ![Pestaña Líneas con dos líneas de producto, sus cantidades, precios, descuentos, impuesto e importes, y el botón + Añadir línea](assets/crear-una-factura-de-venta-2.png)
   <figcaption>Pestaña Líneas con los productos facturados y sus importes.</figcaption>
@@ -91,7 +93,7 @@ Junto a **Líneas** están **Adjuntos**, para guardar archivos, y **SIF**, con l
 
 - **Subtotal sin descuento** — precio por cantidad de todas las líneas, sin descuentos ni impuestos.
 - **Descuento por producto** — la suma de los descuentos de las líneas.
-- **Descuento total** — un descuento adicional sobre toda la factura. El enlace **+ Añadir descuento total** activa la fila donde indicas el porcentaje.
+- **Descuento total** — un descuento adicional sobre toda la factura. El enlace **+ Añadir descuento total** activa la fila donde indicas el porcentaje. Si importaste un pedido con descuento global y lo llevaste a la factura, la casilla ya viene marcada con ese porcentaje. Para quitarlo, desmárcala.
 - **Subtotal**, **Impuesto** y **Total** — el importe sin impuestos con los descuentos ya aplicados, el impuesto de todas las líneas y el importe final que paga el cliente.
 
 En **Notas** puedes añadir observaciones. Ese texto se imprime en el PDF, en el bloque **Observaciones**, así que el cliente lo ve.
