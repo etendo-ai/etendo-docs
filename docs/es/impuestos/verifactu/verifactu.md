@@ -107,11 +107,11 @@ No tienes que enviar nada a mano. Así funciona:
 
 | Estado | Qué significa | Qué tienes que hacer |
 |---|---|---|
-| **Pendiente** | La factura todavía no se envió. | Nada: Etendo la envía en el próximo ciclo. |
-| **Aceptado** | Hacienda aceptó la factura. | Nada. |
-| **Parcialmente aceptado** | Hacienda aceptó la factura, pero con un aviso. | Revisa el aviso en el Monitor Fiscal. Si no lo entiendes, consúltalo con tu asesor. |
-| **Rechazado** | La factura llegó a Hacienda, pero Hacienda no la aceptó. | Revisa el motivo en el Monitor Fiscal y corrige la factura con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). |
-| **Inválido** | La factura no llegó a Hacienda: Etendo no pudo enviarla, por ejemplo porque Hacienda no respondió después de 3 intentos. | Cuando el problema esté resuelto, vuelve a enviarla desde el Monitor Fiscal ([ver abajo](#si-hay-un-problema-con-el-envio)). |
+| <span class="estado-sif estado-sif--neutral">Pendiente</span> | La factura todavía no se envió. | Nada: Etendo la envía en el próximo ciclo. |
+| <span class="estado-sif estado-sif--ok">Aceptado</span> | Hacienda aceptó la factura. | Nada. |
+| <span class="estado-sif estado-sif--aviso">Parcialmente aceptado</span> | Hacienda aceptó la factura, pero con un aviso. | Revisa el aviso en el Monitor Fiscal. Si no lo entiendes, consúltalo con tu asesor. |
+| <span class="estado-sif estado-sif--error">Rechazado</span> | La factura llegó a Hacienda, pero Hacienda no la aceptó. | Revisa el motivo en el Monitor Fiscal y corrige la factura con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). |
+| <span class="estado-sif estado-sif--error">Inválido</span> | La factura no llegó a Hacienda: Etendo no pudo enviarla, por ejemplo porque Hacienda no respondió después de 3 intentos. | Cuando el problema esté resuelto, vuelve a enviarla desde el Monitor Fiscal ([ver abajo](#si-hay-un-problema-con-el-envio)). |
 
 ### Si Hay un Problema con el Envío
 

@@ -1173,3 +1173,20 @@ body:has([data-md-toggle="drawer"]:checked) .etendo-chat__fab { display: none; }
   -webkit-mask-image: var(--md-status--beta);
           mask-image: var(--md-status--beta);
 }
+
+/* Estados de envío a los sistemas fiscales (SII, TicketBAI, VERI*FACTU).
+   Mismos colores que las insignias de estado de Etendo (ETP-6430). */
+.estado-sif {
+    display: inline-block;
+    padding: 0.05rem 0.55rem;
+    border: 1px solid;
+    border-radius: 999px;
+    font-size: 0.85em;
+    font-weight: 500;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+.estado-sif--ok      { color: #22693c; background: #eefbf4; border-color: #96e8ba; }
+.estado-sif--aviso   { color: #8b6202; background: #fff9eb; border-color: #fde3a3; }
+.estado-sif--error   { color: #d61042; background: #fef0f4; border-color: #f26868; }
+.estado-sif--neutral { color: #43444a; background: #f4f4f5; border-color: #e4e4e7; }
