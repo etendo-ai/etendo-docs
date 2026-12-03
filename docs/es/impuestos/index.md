@@ -62,7 +62,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Suministro Inmediato de Información: cuándo es obligatorio y cómo activarlo.
+    Cuándo es obligatorio, cómo activarlo, cómo se envían tus facturas y cómo resolver los rechazos.
 
     [:octicons-arrow-right-24: Leer más](sii/sii.md)
 

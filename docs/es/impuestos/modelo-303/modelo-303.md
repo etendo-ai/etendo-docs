@@ -126,7 +126,7 @@ El bloque **Resultado** traduce todo lo anterior en una única cifra. La casilla
 Muestra todas las facturas del período que Etendo usó (o usará, tras pulsar Calcular) para completar las casillas, con columnas de Fecha, Nº, Tipo (Venta o Compra), Tercero, Régimen, Base, Cuota, Total y las Casillas donde impacta cada factura. Es la forma de auditar de dónde sale cada importe de la declaración.
 
 !!! tip "¿Necesitas corregir el envío fiscal de una factura?"
-    Aunque **Calcular** no depende del estado del envío a SII o TicketBAI (ver arriba), si quieres corregirlo o reintentarlo igualmente puedes abrir la factura, en **Ventas > Factura de Venta** (o Compras), y usar el botón **Enviar a SIF** (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)).
+    Aunque **Calcular** no depende del estado del envío a SII o TicketBAI (ver arriba), si quieres corregirlo o reintentarlo igualmente puedes abrir la factura, en **Ventas > Factura de Venta** (o Compras), y usar el botón **Enviar a SIF** (SIF: Sistema de Información Fiscal) (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)).
 
 <figure markdown="span">
   ![Pestaña Facturas con una factura de venta y sus casillas asociadas](assets/modelo-303-7.jpg)

@@ -36,11 +36,14 @@ Una vez que tu organización tiene un sistema fiscal configurado, el Monitor Fis
 
 Se divide en **Facturas emitidas** y **Facturas recibidas**, y un filtro de período (**Período actual** o **Período anterior**). Cada fila muestra la Fecha, el Nº de Factura (enlaza a la factura original), el Cliente o Proveedor, el Tipo, el Total, el **Estado** del envío, una columna **Motivo error** y el **CSV AEAT** (el código de verificación que devuelve Hacienda una vez aceptado el envío). Puedes seleccionar facturas con la casilla de la izquierda y exportar el listado con el botón **Exportar**. Con **Columnas** eliges qué columnas ver, y con **Guardar vista** guardas esa selección para la próxima vez.
 
-El **Estado** puede ser:
+El **Estado** puede ser, entre otros:
 
-- **Pendiente** — la factura todavía no fue enviada, o el envío no obtuvo respuesta.
-- **Aceptado** — Hacienda validó el envío; la fila muestra su CSV AEAT.
-- **Error** — el envío se intentó y falló; la columna **Motivo error** detalla la causa (por ejemplo, un problema de conexión con el servicio o un adjunto que no se generó correctamente).
+- **Aceptado** — Hacienda aceptó la factura. La fila muestra su CSV AEAT.
+- **Aceptado con errores** — Hacienda la aceptó, pero con un aviso que ves en **Motivo error**.
+- **Rechazado** — Hacienda no aceptó la factura. **Motivo error** te dice qué corregir.
+- **Error** — la factura no llegó a Hacienda, por ejemplo por un problema de conexión. Etendo la vuelve a enviar en el próximo envío automático.
+
+Para ver todos los estados y qué hacer en cada caso, consulta [SII](../sii/sii.md#que-significa-cada-estado).
 
 ### Pestaña TicketBAI
 
@@ -83,17 +86,17 @@ Las facturas que todavía no se enviaron no aparecen aquí: su estado **Pendient
 
 El estado de envío también aparece directamente en el detalle de cada factura. La vista rápida (el panel que se abre al hacer clic en una factura del listado) resume su **Estado SII** junto al resto de su información general; si tu organización tiene varios sistemas activos (como SII y TicketBAI), muestra un indicador de estado por cada uno.
 
-Para el detalle completo, la factura tiene su propia pestaña **[SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif)**, con un panel por cada sistema fiscal activo (por ejemplo **SII**) que incluye su estado (Pendiente, Aceptado o Error) y los campos operativos del envío: **Fecha operación**, **Tipo factura** (por ejemplo *F1 — Factura*), **Descripción SII**, **Causa exención** y **Autorización**.
+Para el detalle completo, la factura tiene su propia pestaña **[SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif)** (Sistema de Información Fiscal), con un panel por cada sistema fiscal activo (por ejemplo **SII**) que incluye su estado y los campos operativos del envío: **Fecha operación**, **Tipo factura** (por ejemplo *F1 - Factura*), **Descripción SII**, **Causa exención**, **Autorización** y **Modificada error registral**. La casilla **Modificada error registral** sirve para volver a enviar una factura que Hacienda ya aceptó, después de corregirla, y **Autorización** para las facturas emitidas con una autorización especial de facturación (ver [SII](../sii/sii.md#si-necesitas-corregir-una-factura-ya-aceptada)).
 
 <figure markdown="span">
   ![Detalle de una factura con Estado SII y Estado TicketBAI](assets/monitor-fiscal-4.jpg)
   <figcaption>El detalle de la factura resume su Estado SII y su Estado TicketBAI de forma independiente.</figcaption>
 </figure>
 
-Desde ahí también puedes forzar el envío: el botón **Enviar a SIF** del detalle de la factura reenvía sus registros a todos los sistemas fiscales activos a la vez (por ejemplo, a SII y a TicketBAI si ambos están activos; solo a SII si es el único activo). Es la forma de reintentar una factura en estado Pendiente o Error, por ejemplo tras corregir el problema indicado en Motivo error.
+Si no quieres esperar al envío automático, puedes enviar una factura a mano desde su vista rápida. El botón se llama según tus sistemas activos: **Enviar a SII**, **Enviar a TicketBAI** o **Enviar a SII y TicketBAI**, y solo aparece mientras la factura no se haya enviado. Es la forma de reintentar al momento una factura en estado Pendiente o Error.
 
 !!! warning "Sin certificado digital, el envío falla"
-    Si tu organización todavía no subió un certificado digital válido en **Configuración Fiscal** (ver [SII](../sii/sii.md)), **Enviar a SIF** muestra el error *"No se ha encontrado ningún certificado válido. Añada el certificado a la organización legal configurada mediante el proceso 'Añadir Certificado Digital'."* y no llega a enviar nada. En una cuenta de demostración este error es permanente: el certificado solo se puede subir en una cuenta productiva.
+    Si tu organización todavía no subió un certificado digital válido en **Configuración Fiscal** (ver [SII](../sii/sii.md)), el envío a mano muestra el error *"No se ha encontrado ningún certificado válido. Añada el certificado a la organización legal configurada mediante el proceso 'Añadir Certificado Digital'."* y no llega a enviar nada. En una cuenta de demostración este error es permanente: el certificado solo se puede subir en una cuenta productiva.
 
 !!! tip "Cada sistema fiscal tiene su propia configuración"
     Los campos operativos de cada sistema (por ejemplo, el certificado digital, las autorizaciones especiales AEAT del SII o el envío automático de TicketBAI) se gestionan desde Configuración Fiscal. Ver [SII](../sii/sii.md), [TicketBAI](../ticketbai/ticketbai.md) y [VERI\*FACTU](../verifactu/verifactu.md).

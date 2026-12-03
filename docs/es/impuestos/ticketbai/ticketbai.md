@@ -59,7 +59,7 @@ Tras confirmar, la pantalla **[Impuestos > Configuración Fiscal](https://app.et
 </figure>
 
 - **Territorio** — el territorio histórico confirmado en el asistente de activación (Álava, Vizcaya o Guipúzcoa).
-- **Facturación** — interruptor de **envío automático al completar factura**: si está desactivado, tienes que enviar cada factura a Hacienda manualmente con el botón **Enviar a SIF** de su detalle; el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md) es el punto de partida para encontrarla y comprobar si quedó Pendiente.
+- **Facturación** — interruptor de **envío automático al completar factura**: si está desactivado, tienes que enviar cada factura a Hacienda manualmente con el botón **Enviar a SIF** (SIF: Sistema de Información Fiscal) de su detalle; el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md) es el punto de partida para encontrarla y comprobar si quedó Pendiente.
 - **Certificado digital** — el certificado con el que se autentican los envíos, con su fecha de vigencia y el botón **Reemplazar**. Es el mismo que ves en la pestaña **SII** y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
 
 Además, cada registro de **Impuesto** que uses en tus facturas tiene su propio campo **TBAI - Clave de Régimen Especial de IVA**, con el código oficial de régimen especial o trascendencia que se incluye en el envío a TicketBAI (ver [Tipos de Impuestos y sus Porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md#campos-del-registro-impuesto)).

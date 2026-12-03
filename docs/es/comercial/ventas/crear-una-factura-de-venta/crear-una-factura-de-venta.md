@@ -82,7 +82,7 @@ Para guardar una fila, usa ++enter++ o haz clic fuera de ella. Para descartarla,
 !!! info "La factura se guarda al añadir la primera línea"
     Al hacer clic en **+ Añadir líneas**, Etendo guarda la factura como borrador y le asigna su número. Si no quieres seguir, elimínala con el icono de papelera.
 
-Junto a **Líneas** están **Adjuntos**, para guardar archivos, y **SIF**, con la configuración del envío de la factura a la administración tributaria (ver [SIF](../../../impuestos/glosario-de-impuestos/glosario-de-impuestos.md#sif)).
+Junto a **Líneas** están **Adjuntos**, para guardar archivos, y **SIF** (Sistema de Información Fiscal), con la configuración del envío de la factura a la administración tributaria (ver [SIF](../../../impuestos/glosario-de-impuestos/glosario-de-impuestos.md#sif)).
 
 ### Totales y notas
 

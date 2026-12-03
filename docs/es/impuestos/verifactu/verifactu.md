@@ -82,7 +82,7 @@ Para enviar tus facturas, VERI\*FACTU necesita saber cómo se declara cada impue
 Puedes completar la clave de dos formas:
 
 - **Todos los impuestos a la vez, al activar VERI\*FACTU** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave en **Verifactu - Régimen Especial IVA**. Así no te encuentras ningún aviso al facturar.
-- **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** y haz clic en **Guardar**.
+- **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**.
 
 !!! warning "Sin la clave, la factura no se puede confirmar"
     Si confirmas una factura con un impuesto sin clave, Etendo muestra el mensaje *"Complete el campo de Clave Régimen Especial IVA para el impuesto…"* y la factura se queda en borrador hasta que completes la clave.
