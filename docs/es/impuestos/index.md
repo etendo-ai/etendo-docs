@@ -70,7 +70,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Sistema de facturación electrónica obligatorio en Álava, Bizkaia y Guipúzcoa.
+    Sistema de facturación electrónica obligatorio en Álava, Vizcaya y Guipúzcoa.
 
     [:octicons-arrow-right-24: Leer más](ticketbai/ticketbai.md)
 
@@ -78,7 +78,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Sistema de verificación de facturas, alternativa al SII voluntario.
+    Envía tus facturas a Hacienda de forma automática si no estás obligado al SII.
 
     [:octicons-arrow-right-24: Leer más](verifactu/verifactu.md)
 

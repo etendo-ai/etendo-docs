@@ -1,5 +1,6 @@
 ---
 title: SII
+description: Activa el SII en Etendo, de forma obligatoria o voluntaria, y configura el certificado digital y las autorizaciones para enviar tus facturas a Hacienda.
 tags:
     - Impuestos
     - Fiscalidad
@@ -35,10 +36,10 @@ Si no estás en ninguno de estos supuestos, puedes acogerte al SII de forma **vo
 
 ## Cómo Activarlo
 
-1. Ve a **[Configuración > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**.
+1. Ve a **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**.
 2. Selecciona tu territorio fiscal.
 3. Si tu territorio ofrece varias opciones (España/Baleares o Canarias), responde que **sí estás obligado al SII**, o elige **SII voluntario** si no lo estás pero prefieres este sistema frente a VERI\*FACTU. Si tu territorio es **Navarra**, el asistente te lleva directo a confirmar. Ceuta/Melilla no ofrece SII como opción.
-4. Revisa el resumen y pulsa **Confirmar**.
+4. Revisa el resumen y haz clic en **Confirmar**.
 
 <figure markdown="span">
   ![Paso de confirmación mostrando el sistema fiscal SII para Navarra](assets/sii-2.jpg)
@@ -47,7 +48,7 @@ Si no estás en ninguno de estos supuestos, puedes acogerte al SII de forma **vo
 
 ## Detalles Operativos
 
-Tras confirmar, la pantalla se llama **Configuración Fiscal** (con el sufijo del sistema activo, por ejemplo *"Configuración Fiscal SII + TBAI"* si además activaste TicketBAI) y queda disponible en **[Configuración > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, con una pestaña **SII** para completar sus detalles operativos y el panel **Estado** a la derecha (ver [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo)):
+Tras confirmar, la pantalla **Configuración Fiscal** queda disponible en **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, con una pestaña **SII** para completar sus detalles operativos y el panel **Estado** a la derecha (ver [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo)):
 
 <figure markdown="span">
   ![Pestaña SII de Configuración Fiscal con Autorizaciones AEAT, Certificado digital y el panel Estado](assets/sii-3.png)
@@ -55,10 +56,15 @@ Tras confirmar, la pantalla se llama **Configuración Fiscal** (con el sufijo de
 </figure>
 
 - **Autorizaciones especiales AEAT** — número de registro de la autorización, si tu organización cuenta con alguna.
-- **Certificado digital** — el certificado necesario para autenticar los envíos con Hacienda; muestra su fecha de vigencia y un botón **Reemplazar** para actualizarlo. Es el mismo certificado que ves en la pestaña **TicketBAI** (si la tienes) y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital), y el que usa la opción **Presentación telemática AEAT** al presentar el [Modelo 303](../modelo-303/modelo-303.md), salvo si marcas **Validar sin presentar**.
+- **Certificado digital** — el certificado necesario para autenticar los envíos con Hacienda; muestra su fecha de vigencia y un botón **Reemplazar** para actualizarlo. Es el mismo certificado que ves en la pestaña **TicketBAI** (si la tienes) y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital), y el que usa Etendo cuando presentas el [Modelo 303](../modelo-303/modelo-303.md) directamente desde Etendo.
 
-!!! info "El certificado solo se puede cargar en cuentas productivas"
-    En una cuenta de demostración puedes abrir la pestaña **SII** de Configuración Fiscal con normalidad, pero no puedes subir un certificado digital: esa carga requiere una cuenta productiva. Sin certificado cargado, los envíos al [SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif) no se pueden completar (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)).
+!!! info "El certificado solo se puede subir en cuentas productivas"
+    En una cuenta de demostración puedes abrir la pestaña **SII** de Configuración Fiscal con normalidad, pero no puedes subir un certificado digital: para eso necesitas una cuenta productiva. Sin certificado, los envíos al [SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif) no se pueden completar (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)).
+
+<!-- Pendiente de confirmación manual (QA): campo "Clave por defecto" de la pestaña SII. No aparece en la organización de validación. -->
+
+!!! tip "Si necesitas cambiar de sistema"
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF**. Si te acogiste al SII de forma voluntaria, recuerda que tienes que mantenerlo al menos un año natural. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 

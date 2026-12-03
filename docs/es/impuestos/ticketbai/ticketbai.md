@@ -1,5 +1,6 @@
 ---
 title: TicketBAI
+description: Activa TicketBAI en Etendo si tu domicilio fiscal está en Álava, Vizcaya o Guipúzcoa, y configura el envío automático de tus facturas.
 tags:
     - Impuestos
     - Fiscalidad
@@ -17,7 +18,7 @@ tags:
 
 ## Cuándo Aplica TicketBAI
 
-TicketBAI es **obligatorio** para toda sociedad con domicilio fiscal en los Territorios Históricos del País Vasco: **Álava**, **Vizcaya** o **Guipúzcoa**. A diferencia del SII o VERI\*FACTU, no depende de tu volumen de facturación ni de si estás inscrita en REDEME o perteneces a un grupo de IVA — solo del territorio.
+TicketBAI es **obligatorio** para las empresas y los profesionales independientes con domicilio fiscal en los Territorios Históricos del País Vasco: **Álava**, **Vizcaya** o **Guipúzcoa**. A diferencia del SII o VERI\*FACTU, no depende de tu volumen de facturación ni de si estás inscrita en REDEME o perteneces a un grupo de IVA — solo del territorio.
 
 Dentro de TicketBAI, esos mismos supuestos sí se evalúan para decidir si además debes declarar por SII:
 
@@ -26,7 +27,7 @@ Dentro de TicketBAI, esos mismos supuestos sí se evalúan para decidir si adem�
 
 ## Cómo Activarlo
 
-1. Ve a **[Configuración > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**.
+1. Ve a **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**.
 2. Selecciona tu territorio: **Álava**, **Vizcaya** o **Guipúzcoa**.
 
     <figure markdown="span">
@@ -41,7 +42,7 @@ Dentro de TicketBAI, esos mismos supuestos sí se evalúan para decidir si adem�
       <figcaption>"Solo TicketBAI" si tu empresa únicamente remite facturas mediante TicketBAI; "TicketBAI + SII" si además debes declarar por SII.</figcaption>
     </figure>
 
-4. Revisa el resumen y pulsa **Confirmar**.
+4. Revisa el resumen y haz clic en **Confirmar**.
 
     <figure markdown="span">
       ![Confirmación con territorio Vizcaya y sistema fiscal SII nacional y TicketBAI](assets/ticketbai-3.jpg)
@@ -50,7 +51,7 @@ Dentro de TicketBAI, esos mismos supuestos sí se evalúan para decidir si adem�
 
 ## Detalles Operativos
 
-Tras confirmar, la pantalla **[Configuración > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** incluye una pestaña **TicketBAI** con sus detalles operativos y el panel **Estado** a la derecha (ver [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo)):
+Tras confirmar, la pantalla **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** incluye una pestaña **TicketBAI** con sus detalles operativos y el panel **Estado** a la derecha (ver [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo)):
 
 <figure markdown="span">
   ![Pestaña TicketBAI de Configuración Fiscal con el territorio, el envío automático, el certificado digital y el panel Estado](assets/ticketbai-4.jpg)
@@ -62,6 +63,9 @@ Tras confirmar, la pantalla **[Configuración > Configuración Fiscal](https://a
 - **Certificado digital** — el certificado con el que se autentican los envíos, con su fecha de vigencia y el botón **Reemplazar**. Es el mismo que ves en la pestaña **SII** y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
 
 Además, cada registro de **Impuesto** que uses en tus facturas tiene su propio campo **TBAI - Clave de Régimen Especial de IVA**, con el código oficial de régimen especial o trascendencia que se incluye en el envío a TicketBAI (ver [Tipos de Impuestos y sus Porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md#campos-del-registro-impuesto)).
+
+!!! tip "Si necesitas cambiar de sistema"
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF**. Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 

@@ -1,5 +1,6 @@
 ---
 title: Glosario de Impuestos
+description: Consulta qué significan los términos fiscales que aparecen en la sección Impuestos de Etendo: sistemas fiscales, modelos, claves y más.
 tags:
     - Impuestos
     - Fiscalidad
@@ -39,7 +40,7 @@ La Hacienda ante la que tributa una organización según su domicilio fiscal: r�
 
 ## Sistema fiscal
 
-Mecanismo de envío telemático de la facturación asociado al territorio fiscal de la organización: **SII**, **TicketBAI** o **VERI\*FACTU**. Se activa desde Configuración Fiscal. Ver [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+Sistema con el que tus facturas se envían a Hacienda, según el territorio fiscal de la organización: **SII**, **TicketBAI** o **VERI\*FACTU**. Se activa desde Configuración Fiscal. Ver [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
 
 ## SIF
 
@@ -79,17 +80,17 @@ Dos regímenes especiales de IVA que se reflejan con un **Índice** negativo en 
 
 ## Catálogo de modelos
 
-Panel en **[Finanzas > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}** donde activas los modelos fiscales que vas a gestionar: Modelo 303, Modelo 349 y Modelo 390. Un modelo tiene que estar activo antes de poder crear declaraciones para él. Mientras no tengas ninguno activo, Modelos Fiscales muestra el aviso "No hay modelos activos. Configúralos desde el Catálogo de modelos." Para activar uno: pulsa **Catálogo de modelos** y activa su interruptor (por ejemplo, "Modelo 303 - Autoliquidación IVA"); el cambio se guarda al momento y el botón **+ Nueva declaración** queda disponible para ese modelo.
+Panel en **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}** donde activas los modelos fiscales que vas a gestionar: Modelo 303, Modelo 349 y Modelo 390. Un modelo tiene que estar activo antes de poder crear declaraciones para él. Mientras no tengas ninguno activo, Modelos Fiscales muestra el aviso "No hay modelos activos. Configúralos desde el Catálogo de modelos." Para activar uno: haz clic en **Catálogo de modelos** y activa su interruptor (por ejemplo, "Modelo 303 - Autoliquidación IVA"); el cambio se guarda al momento y el botón **+ Nueva declaración** queda disponible para ese modelo.
 
 Los modelos activos también deciden qué secciones fiscales ves en la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#secciones-fiscales): el 303 y el 390 muestran **Actividades del IAE** y **Certificado digital**, y el 390 añade **Representante legal / Modelo 390**. El 349, en cambio, muestra la opción **Correctiva del 349** en las facturas rectificativas.
 
 ## IAE
 
-*Impuesto sobre Actividades Económicas*: tributo que identifica la actividad económica de una empresa o un autónomo mediante un **epígrafe**. En Etendo se declara en la sección **Actividades del IAE** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#actividades-del-iae), que aparece cuando está activo el [Modelo 303](../modelo-303/modelo-303.md) o el Modelo 390.
+*Impuesto sobre Actividades Económicas*: tributo que identifica la actividad económica de una empresa o un profesional independiente mediante un **epígrafe**. En Etendo se declara en la sección **Actividades del IAE** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#actividades-del-iae), que aparece cuando está activo el [Modelo 303](../modelo-303/modelo-303.md) o el Modelo 390.
 
 ## Declaración
 
-Documento periódico que resume la información fiscal de un período para presentarlo ante Hacienda, por ejemplo el Modelo 303, el Modelo 349 o el Modelo 390. Se crea desde **[Finanzas > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**, una vez activado el modelo correspondiente en el Catálogo de modelos.
+Documento periódico que resume la información fiscal de un período para presentarlo ante Hacienda, por ejemplo el Modelo 303, el Modelo 349 o el Modelo 390. Se crea desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**, una vez activado el modelo correspondiente en el Catálogo de modelos.
 
 ## Período
 

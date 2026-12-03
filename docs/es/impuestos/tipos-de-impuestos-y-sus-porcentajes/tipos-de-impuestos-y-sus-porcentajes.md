@@ -1,5 +1,6 @@
 ---
 title: Tipos de Impuestos y sus Porcentajes
+description: Consulta cómo se organizan los impuestos en Etendo (IVA, IGIC, IPSI), sus porcentajes y los datos de cada impuesto.
 tags:
     - Impuestos
     - Fiscalidad
@@ -9,7 +10,7 @@ tags:
 
 # Tipos de Impuestos y sus Porcentajes
 
-Etendo incluye un catálogo predefinido de impuestos en **[Finanzas > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, clasificados por **Categoría de Impuesto** en **[Finanzas > Categoría de Impuesto](https://app.etendo.ai/tax-category){target="_blank"}**. Este artículo explica cómo se organiza ese catálogo y qué porcentajes aplica cada tipo.
+Etendo incluye un catálogo predefinido de impuestos en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, clasificados por **Categoría de Impuesto** en **[Impuestos > Categoría de Impuesto](https://app.etendo.ai/tax-category){target="_blank"}**. Este artículo explica cómo se organiza ese catálogo y qué porcentajes aplica cada tipo.
 
 ## Tipo de Impuesto (Régimen)
 
@@ -65,7 +66,8 @@ Cada Impuesto define:
 - **Válido desde** — fecha a partir de la cual el impuesto está vigente.
 - **Cálculo del importe de impuestos del documento** — método usado para calcular el importe total de impuestos de un documento (por ejemplo, suma de las bases imponibles de línea).
 - **Base Imponible** — importe sobre el que se calcula el impuesto (por ejemplo, importe neto de línea).
-- **TBAI - Clave de Régimen Especial de IVA** — el código oficial de régimen especial o trascendencia de la AEAT (por ejemplo, *01 — Operación de régimen general* o *07 — Régimen especial del criterio de caja*) que se incluye en los envíos a [TicketBAI](../ticketbai/ticketbai.md).
+- **TBAI - Clave de Régimen Especial de IVA** — el código oficial de régimen especial o trascendencia de la AEAT (por ejemplo, *01 — Operación de régimen general* o *07 — Régimen especial del criterio de caja*) que se incluye en los envíos a [TicketBAI](../ticketbai/ticketbai.md). Solo aparece si tienes TicketBAI activo.
+- **Verifactu - Régimen Especial IVA** — la misma clave, para los envíos a [VERI\*FACTU](../verifactu/verifactu.md#antes-de-facturar-completa-la-clave-de-tus-impuestos). Solo aparece si tienes VERI\*FACTU activo. Si un impuesto que usas en tus ventas no la tiene, la factura no se puede confirmar.
 - **Contabilidad** — cuentas de **Impuesto repercutido** e **Impuesto reclamado** que genera al contabilizar.
 
 ## Campos del Registro Categoría de Impuesto

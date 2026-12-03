@@ -1,5 +1,6 @@
 ---
 title: ¿Qué puedes hacer en Impuestos?
+description: Descubre qué puedes gestionar en la sección Impuestos de Etendo: tus impuestos, tu sistema fiscal, el envío de tus facturas y tus declaraciones.
 tags:
     - Impuestos
     - Fiscalidad
@@ -8,14 +9,14 @@ tags:
 
 # ¿Qué puedes hacer en Impuestos?
 
-**Impuestos** no es una única pantalla en Etendo: es el conjunto de configuraciones y herramientas —repartidas entre **Configuración** y **Finanzas**— con las que defines qué impuestos aplicas, activas el sistema de facturación electrónica que corresponde a tu organización y presentas tus declaraciones periódicas ante Hacienda.
+**Impuestos** no es una única pantalla en Etendo: es el conjunto de configuraciones y herramientas, reunidas en la sección **Impuestos** del menú, con las que defines qué impuestos aplicas, activas el sistema de facturación electrónica que corresponde a tu organización y presentas tus declaraciones periódicas ante Hacienda.
 
 ## Qué puedes gestionar
 
 - **Los impuestos y sus categorías** — consulta y define los tipos impositivos que aplicas en tus documentos de venta y compra (IVA, IGIC, IPSI) y agrúpalos por categoría fiscal. Ver [Tipos de impuestos y sus porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md).
-- **El sistema fiscal de tu organización** — activa el mecanismo de envío telemático de facturación que corresponde según tu territorio: **SII**, **TicketBAI** o **VERI\*FACTU**. Ver [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+- **El sistema fiscal de tu organización** — activa el sistema con el que tus facturas llegan a Hacienda, según tu territorio: **SII**, **TicketBAI** o **VERI\*FACTU**. Ver [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
 - **El seguimiento de tus envíos** — desde el [**Monitor Fiscal**](../monitor-fiscal/monitor-fiscal.md), revisa el estado de las facturas enviadas a Hacienda y sus incidencias.
-- **Tus declaraciones periódicas** — genera y presenta los modelos fiscales que te corresponden, como el [**Modelo 303**](../modelo-303/modelo-303.md) (autoliquidación del IVA) o el [**Modelo 349**](../modelo-349/modelo-349.md) (operaciones intracomunitarias), desde **[Finanzas > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**.
+- **Tus declaraciones periódicas** — genera y presenta los modelos fiscales que te corresponden, como el [**Modelo 303**](../modelo-303/modelo-303.md) (autoliquidación del IVA) o el [**Modelo 349**](../modelo-349/modelo-349.md) (operaciones intracomunitarias), desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**.
 
 ## Dónde lo vas a usar
 
