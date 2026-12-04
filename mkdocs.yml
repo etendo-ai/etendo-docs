@@ -66,7 +66,7 @@ plugins:
                 - ¿Qué es Etendo?: primeros-pasos/que-es-etendo/que-es-etendo.md
                 - Cómo crear tu cuenta: primeros-pasos/como-crear-tu-cuenta/como-crear-tu-cuenta.md
                 - Navegar en Etendo: primeros-pasos/navegar-en-etendo/navegar-en-etendo.md
-                - ¿Qué es ValerIA?: primeros-pasos/que-es-valeria/que-es-valeria.md
+                - Cómo pedir ayuda a ValerIA: primeros-pasos/como-pedir-ayuda-a-valeria/como-pedir-ayuda-a-valeria.md
                 - Personalizar las columnas de una tabla: primeros-pasos/personalizar-columnas/personalizar-columnas.md
             - Comercial:
                 - comercial/index.md
@@ -210,6 +210,9 @@ plugins:
   - social
   - redirects:
       redirect_maps:
+        # Renombrado en ETP-6582: título orientado a la tarea
+        es/primeros-pasos/que-es-valeria/que-es-valeria.md: es/primeros-pasos/como-pedir-ayuda-a-valeria/como-pedir-ayuda-a-valeria.md
+        primeros-pasos/que-es-valeria/que-es-valeria.md: primeros-pasos/como-pedir-ayuda-a-valeria/como-pedir-ayuda-a-valeria.md
         # Renombrados en ETP-6115: la interfaz dice "cobro", no "pago"
         es/comercial/ventas/anadir-pagos-a-tu-factura-de-venta/anadir-pagos-a-tu-factura-de-venta.md: es/comercial/ventas/anadir-cobros-a-tu-factura-de-venta/anadir-cobros-a-tu-factura-de-venta.md
         # Generalizado en ETP-6115: la ventana de envio es la misma en todos los documentos
