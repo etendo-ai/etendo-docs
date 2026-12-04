@@ -1173,3 +1173,34 @@ body:has([data-md-toggle="drawer"]:checked) .etendo-chat__fab { display: none; }
   -webkit-mask-image: var(--md-status--beta);
           mask-image: var(--md-status--beta);
 }
+
+/* Estados de envío a los sistemas fiscales (SII, TicketBAI, VERI*FACTU).
+   Mismos colores que las insignias de estado de Etendo (ETP-6430). */
+.estado-sif {
+    display: inline-block;
+    padding: 0.05rem 0.55rem;
+    border: 1px solid;
+    border-radius: 999px;
+    font-size: 0.85em;
+    font-weight: 500;
+    line-height: 1.6;
+    white-space: nowrap;
+}
+.estado-sif--ok      { color: #22693c; background: #eefbf4; border-color: #96e8ba; }
+.estado-sif--aviso   { color: #8b6202; background: #fff9eb; border-color: #fde3a3; }
+.estado-sif--error   { color: #d61042; background: #fef0f4; border-color: #f26868; }
+.estado-sif--neutral { color: #43444a; background: #f4f4f5; border-color: #e4e4e7; }
+
+/* Captura vertical pequeña (por ejemplo, un panel lateral): a la derecha del texto (ETP-6430) */
+.md-typeset figure.figura-derecha {
+    float: right;
+    width: 15rem;
+    margin: 0 0 1rem 1.5rem;
+}
+.md-typeset figure.figura-derecha img { width: 100%; margin-bottom: 0; }
+.md-typeset figure.figura-derecha figcaption { margin-top: 0.4rem; }
+.md-typeset figure.figura-derecha > br { display: none; }
+.md-typeset figure.figura-derecha ~ :is(h2, h3, figure, table) { clear: both; }
+@media screen and (max-width: 44.9375em) {
+    .md-typeset figure.figura-derecha { float: none; width: 70%; margin: 0 auto 1rem; }
+}

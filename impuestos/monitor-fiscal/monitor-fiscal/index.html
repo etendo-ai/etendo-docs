@@ -3,6 +3,8 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
+        <meta name="description" content="Comprueba en el Monitor Fiscal si Hacienda aceptó tus facturas enviadas por SII, TicketBAI o VERI*FACTU, y qué hacer cuando alguna tiene un problema.">
+      
       
       
         <link rel="canonical" href="https://help.etendo.ai/impuestos/monitor-fiscal/monitor-fiscal/">
@@ -59,6 +61,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="Monitor Fiscal - Etendo Academy">
+<meta property="og:description" content="Comprueba en el Monitor Fiscal si Hacienda aceptó tus facturas enviadas por SII, TicketBAI o VERI*FACTU, y qué hacer cuando alguna tiene un problema.">
 <meta property="og:image" content="https://help.etendo.ai/assets/images/social/impuestos/monitor-fiscal/monitor-fiscal.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -66,6 +69,7 @@
 <meta property="og:url" content="https://help.etendo.ai/impuestos/monitor-fiscal/monitor-fiscal/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="Monitor Fiscal - Etendo Academy">
+<meta property="twitter:description" content="Comprueba en el Monitor Fiscal si Hacienda aceptó tus facturas enviadas por SII, TicketBAI o VERI*FACTU, y qué hacer cuando alguna tiene un problema.">
 <meta property="twitter:image" content="https://help.etendo.ai/assets/images/social/impuestos/monitor-fiscal/monitor-fiscal.png">
 <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -4886,6 +4890,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#verifactu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VERI*FACTU
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#estado-de-envio-en-el-detalle-de-la-factura" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5518,6 +5533,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#verifactu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        VERI*FACTU
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#estado-de-envio-en-el-detalle-de-la-factura" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5648,63 +5674,86 @@
 
 
 <h1 id="monitor-fiscal">Monitor Fiscal<a class="headerlink" href="#monitor-fiscal" title="Permanent link">¶</a></h1>
-<p>El <strong>Monitor Fiscal</strong>, en <strong><a href="https://app.etendo.ai/fiscal-monitor" target="_blank">Finanzas &gt; Monitor Fiscal</a></strong>, es el panel donde revisas el estado del envío de tus facturas al sistema fiscal activo de tu organización (SII, TicketBAI o VERI*FACTU) y sus incidencias.</p>
+<p>El <strong>Monitor Fiscal</strong>, en <strong><a href="https://app.etendo.ai/fiscal-monitor" target="_blank">Impuestos &gt; Monitor Fiscal</a></strong>, es el panel donde compruebas si Hacienda recibió y aceptó tus facturas, y dónde ves qué falló cuando alguna tiene un problema. Funciona con el sistema fiscal activo de tu organización: SII, TicketBAI o VERI*FACTU.</p>
 <h2 id="antes-de-activar-un-sistema-fiscal">Antes de Activar un Sistema Fiscal<a class="headerlink" href="#antes-de-activar-un-sistema-fiscal" title="Permanent link">¶</a></h2>
 <p>Si tu organización todavía no tiene un sistema fiscal configurado, el Monitor Fiscal muestra un estado vacío con acceso directo a la configuración:</p>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-1.jpg" data-desc-position="bottom"><img alt="Estado vacío del Monitor Fiscal sin sistema fiscal configurado" src="../assets/monitor-fiscal-1.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-1.png" data-desc-position="bottom"><img alt="Estado vacío del Monitor Fiscal sin sistema fiscal configurado" src="../assets/monitor-fiscal-1.png"></a>
 <br>
 <figcaption>Sin un sistema fiscal activo, el Monitor Fiscal no puede mostrar el estado de tus facturas.</figcaption>
 </figure>
-<p>Pulsa <strong>Configurar sistema fiscal</strong> para ir a Configuración Fiscal y activar SII, TicketBAI o VERI*FACTU. Ver <a href="../../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario/">Cómo Activar tu Sistema Fiscal</a>.</p>
+<p>Haz clic en <strong>Configurar sistema fiscal</strong> para ir a Configuración Fiscal y activar SII, TicketBAI o VERI*FACTU. Ver <a href="../../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario/">Cómo Activar tu Sistema Fiscal</a>.</p>
 <h2 id="con-un-sistema-fiscal-activo">Con un Sistema Fiscal Activo<a class="headerlink" href="#con-un-sistema-fiscal-activo" title="Permanent link">¶</a></h2>
-<p>Una vez que tu organización tiene un sistema fiscal configurado, el Monitor Fiscal organiza el envío de tus facturas en una pestaña por cada sistema activo. Por ejemplo, una organización con <strong>SII</strong> y <strong>TicketBAI</strong> activos ve ambas pestañas, cada una con su propio contador de facturas:</p>
+<p>Una vez que tu organización tiene un sistema fiscal configurado, el Monitor Fiscal muestra sus facturas enviadas. Si tienes más de un sistema activo, ves una pestaña por cada uno, con el número de facturas al lado. Por ejemplo, una organización con <strong>SII</strong> y <strong>TicketBAI</strong> ve ambas pestañas. Si solo tienes uno, como VERI*FACTU, ves directamente sus facturas:</p>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-2.jpg" data-desc-position="bottom"><img alt="Monitor Fiscal con las pestañas SII y TicketBAI" src="../assets/monitor-fiscal-2.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-2.png" data-desc-position="bottom"><img alt="Monitor Fiscal con las pestañas SII y TicketBAI y la lista de facturas emitidas del SII" src="../assets/monitor-fiscal-2.png"></a>
 <br>
-<figcaption>Pestaña SII: Facturas emitidas y recibidas del período, con su Estado y el CSV de la AEAT una vez enviadas.</figcaption>
+<figcaption>Con SII y TicketBAI activos, cada sistema tiene su pestaña con el número de facturas. En la pestaña SII ves las facturas emitidas y recibidas con su estado.</figcaption>
 </figure>
-<div class="admonition info">
-<p class="admonition-title">Pestaña VERI*FACTU pendiente de documentar</p>
-<p>Este artículo cubre las pestañas <strong>SII</strong> y <strong>TicketBAI</strong>. Se actualizará con la pestaña <strong>VERI*FACTU</strong> una vez validada contra una organización con ese sistema activo.</p>
-</div>
 <h3 id="pestana-sii">Pestaña SII<a class="headerlink" href="#pestana-sii" title="Permanent link">¶</a></h3>
-<p>Se divide en <strong>Facturas emitidas</strong> y <strong>Facturas recibidas</strong>, y un filtro de período (<strong>Período actual</strong> o <strong>Período anterior</strong>). Cada fila muestra la Fecha, el Nº de Factura (enlaza a la factura original), el Cliente o Proveedor, el Tipo, el Total, el <strong>Estado</strong> del envío, una columna <strong>Motivo error</strong> y el <strong>CSV AEAT</strong> (el código de verificación que devuelve Hacienda una vez aceptado el envío). Puedes seleccionar facturas con la casilla de la izquierda y exportar el listado con el botón <strong>Exportar</strong>.</p>
+<p>Se divide en <strong>Facturas emitidas</strong> y <strong>Facturas recibidas</strong>. Cada fila muestra la Fecha, el Nº de Factura (enlaza a la factura original), el Cliente o Proveedor, el Tipo, el Total, el <strong>Estado</strong> del envío, una columna <strong>Motivo error</strong> y el <strong>CSV AEAT</strong> (el código de verificación que devuelve Hacienda una vez aceptado el envío). Puedes seleccionar facturas con la casilla de la izquierda y exportar el listado con el botón <strong>Exportar</strong>. Con <strong>Columnas</strong> eliges qué columnas ver, y con <strong>Guardar vista</strong> guardas esa selección para la próxima vez.</p>
+<p>El <strong>Estado</strong> puede ser, entre otros:</p>
+<ul>
+<li><strong>Aceptado</strong> — Hacienda aceptó la factura. La fila muestra su CSV AEAT.</li>
+<li><strong>Aceptado con errores</strong> — Hacienda la aceptó, pero con un aviso que ves en <strong>Motivo error</strong>.</li>
+<li><strong>Rechazado</strong> — Hacienda no aceptó la factura. <strong>Motivo error</strong> te dice qué corregir.</li>
+<li><strong>Error</strong> — la factura no llegó a Hacienda, por ejemplo por un problema de conexión. Etendo la vuelve a enviar en el próximo envío automático.</li>
+</ul>
+<p>Para ver todos los estados y qué hacer en cada caso, consulta <a href="../../sii/sii/#que-significa-cada-estado">SII</a>.</p>
+<h3 id="pestana-ticketbai">Pestaña TicketBAI<a class="headerlink" href="#pestana-ticketbai" title="Permanent link">¶</a></h3>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-3.png" data-desc-position="bottom"><img alt="Pestaña TicketBAI del Monitor Fiscal con facturas aceptadas y con error, y su motivo" src="../assets/monitor-fiscal-3.png"></a>
+<br>
+<figcaption>Pestaña TicketBAI: cada envío muestra si tiene firma, el estado que devolvió la Hacienda Foral y, si lo hay, el motivo del error o del aviso.</figcaption>
+</figure>
+<p>Se divide en <strong>Enviadas</strong> y <strong>Rechazadas</strong>, cada una con su contador. Cada fila muestra la Fecha, el Nº Factura (enlaza a la factura), la <strong>Emisión</strong>, la Descripción, si tiene <strong>Firma</strong> digital aplicada, el <strong>Estado</strong> y el <strong>Motivo error</strong>. Una factura puede estar <strong>Aceptado</strong> y traer igualmente un aviso en <strong>Motivo error</strong>: ya está registrada, pero conviene leerlo. Para saber qué hacer en cada caso, consulta <a href="../../ticketbai/ticketbai/#que-significa-cada-estado">TicketBAI</a>.</p>
+<h3 id="verifactu">VERI*FACTU<a class="headerlink" href="#verifactu" title="Permanent link">¶</a></h3>
+<figure>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-5.png" data-desc-position="bottom"><img alt="Pestaña Con problemas del Monitor Fiscal con una factura parcialmente aceptada y su motivo" src="../assets/monitor-fiscal-5.png"></a>
+<br>
+<figcaption>Pestaña Con problemas: cada factura muestra su CSV AEAT, su estado y el motivo que devolvió Hacienda.</figcaption>
+</figure>
+<p>Las facturas se dividen en dos pestañas, cada una con su contador:</p>
+<ul>
+<li><strong>Correctas</strong> — los registros que Hacienda aceptó.</li>
+<li><strong>Con problemas</strong> — los que Hacienda rechazó o aceptó con un aviso, y los que Etendo no pudo enviar. Empieza por aquí: son las facturas que tienes que revisar.</li>
+</ul>
+<p>Cada fila muestra el <strong>Nº Factura</strong> (con un enlace para abrirla), el <strong>Tipo de Operación</strong>, el <strong>CSV AEAT</strong>, el <strong>Estado</strong> y el <strong>Motivo error</strong>. Con <strong>Exportar</strong> descargas el listado.</p>
+<p>El <strong>Tipo de Operación</strong> indica qué se envió a Hacienda:</p>
+<ul>
+<li><strong>ALTA</strong> — el registro de una factura nueva.</li>
+<li><strong>BAJA</strong> — la anulación de una factura que ya se había enviado.</li>
+</ul>
 <p>El <strong>Estado</strong> puede ser:</p>
 <ul>
-<li><strong>Pendiente</strong> — la factura todavía no fue enviada, o el envío no obtuvo respuesta.</li>
-<li><strong>Aceptado</strong> — Hacienda validó el envío; la fila muestra su CSV AEAT.</li>
-<li><strong>Error</strong> — el envío se intentó y falló; la columna <strong>Motivo error</strong> detalla la causa (por ejemplo, un problema de conexión con el servicio o un adjunto que no se generó correctamente).</li>
+<li><strong>Aceptado</strong> — Hacienda validó el registro. La fila muestra su CSV AEAT, el código que lo identifica en Hacienda.</li>
+<li><strong>Parcialmente aceptado</strong> — Hacienda aceptó el registro, pero con un aviso. La fila muestra su CSV AEAT y el aviso en <strong>Motivo error</strong>.</li>
+<li><strong>Rechazado</strong> — Hacienda no aceptó el registro. La columna <strong>Motivo error</strong> muestra el código y la explicación que devolvió Hacienda. Por ejemplo, <em>"El NIF no está identificado en el censo de la AEAT"</em> indica que la identificación fiscal del cliente no es correcta. Una factura rechazada no se puede volver a enviar: corrige el dato y emite una <a href="../../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa/">factura rectificativa</a>.</li>
+<li><strong>Inválido</strong> — el registro no llegó a Hacienda: Etendo no pudo enviarlo, por ejemplo porque Hacienda no respondió después de 3 intentos. Cuando corrijas la causa, selecciona la factura con la casilla de la izquierda y haz clic en <strong>Resolver Error</strong> para que Etendo la vuelva a enviar.</li>
 </ul>
-<h3 id="pestana-ticketbai">Pestaña TicketBAI<a class="headerlink" href="#pestana-ticketbai" title="Permanent link">¶</a></h3>
-<p>Se divide en <strong>Enviadas</strong> y <strong>Rechazadas</strong>. Cada fila muestra la Fecha, el Nº de Factura, una Descripción, si tiene <strong>Firma</strong> digital aplicada, y el <strong>Estado</strong> de la respuesta de la Hacienda Foral (por ejemplo <em>Aceptado</em>, en verde):</p>
-<figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-3.jpg" data-desc-position="bottom"><img alt="Pestaña TicketBAI del Monitor Fiscal con facturas aceptadas" src="../assets/monitor-fiscal-3.jpg"></a>
-<br>
-<figcaption>Pestaña TicketBAI: cada envío muestra su Firma y el Estado devuelto por la Hacienda Foral.</figcaption>
-</figure>
+<p>Las facturas que todavía no se enviaron no aparecen aquí: su estado <strong>Pendiente</strong> se ve en la lista de facturas de venta. Ver <a href="../../verifactu/verifactu/#como-se-envian-tus-facturas">VERI*FACTU</a>.</p>
 <h3 id="estado-de-envio-en-el-detalle-de-la-factura">Estado de envío en el detalle de la factura<a class="headerlink" href="#estado-de-envio-en-el-detalle-de-la-factura" title="Permanent link">¶</a></h3>
-<p>El estado de envío también aparece directamente en el detalle de cada factura. La vista rápida (el panel que se abre al pulsar una factura desde el listado) resume su <strong>Estado SII</strong> junto al resto de su información general; si tu organización tiene varios sistemas activos (como SII y TicketBAI), muestra un indicador de estado por cada uno.</p>
-<p>Para el detalle completo, la factura tiene su propia pestaña <strong><a href="../../glosario-de-impuestos/glosario-de-impuestos/#sif">SIF</a></strong>, con un panel por cada sistema fiscal activo (por ejemplo <strong>SII</strong>) que incluye su estado (Pendiente, Aceptado o Error) y los campos operativos del envío: <strong>Fecha operación</strong>, <strong>Tipo factura</strong> (por ejemplo <em>F1 — Factura</em>), <strong>Descripción SII</strong>, <strong>Causa exención</strong> y <strong>Autorización</strong>.</p>
-<figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-4.jpg" data-desc-position="bottom"><img alt="Detalle de una factura con Estado SII y Estado TicketBAI" src="../assets/monitor-fiscal-4.jpg"></a>
+<p>El estado de envío también aparece directamente en el detalle de cada factura. La vista rápida (el panel que se abre al hacer clic en una factura del listado) resume su <strong>Estado SII</strong> junto al resto de su información general; si tu organización tiene varios sistemas activos (como SII y TicketBAI), muestra un indicador de estado por cada uno.</p>
+<p>Para el detalle completo, la factura tiene su propia pestaña <strong><a href="../../glosario-de-impuestos/glosario-de-impuestos/#sif">SIF</a></strong> (Sistema de Información Fiscal), con un panel por cada sistema fiscal activo (por ejemplo <strong>SII</strong>) que incluye su estado y los campos operativos del envío: <strong>Fecha operación</strong>, <strong>Tipo factura</strong> (por ejemplo <em>F1 - Factura</em>), <strong>Descripción SII</strong>, <strong>Causa exención</strong>, <strong>Autorización</strong> y <strong>Modificada error registral</strong>. La casilla <strong>Modificada error registral</strong> sirve para volver a enviar una factura que Hacienda ya aceptó, después de corregirla, y <strong>Autorización</strong> para las facturas emitidas con una autorización especial de facturación (ver <a href="../../sii/sii/#si-necesitas-corregir-una-factura-ya-aceptada">SII</a>).</p>
+<figure class="figura-derecha">
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/monitor-fiscal-4.png" data-desc-position="bottom"><img alt="Vista rápida de una factura con el Estado SII en Error y el Estado TicketBAI en Aceptado" src="../assets/monitor-fiscal-4.png"></a>
 <br>
-<figcaption>El detalle de la factura resume su Estado SII y su Estado TicketBAI de forma independiente.</figcaption>
+<figcaption>La vista rápida muestra el estado de la factura en cada sistema por separado.</figcaption>
 </figure>
-<p>Desde ahí también puedes forzar el envío: el botón <strong>Enviar a SIF</strong> del detalle de la factura reenvía sus registros a todos los sistemas fiscales activos a la vez (por ejemplo, a SII y a TicketBAI si ambos están activos; solo a SII si es el único activo). Es la forma de reintentar una factura en estado Pendiente o Error, por ejemplo tras corregir el problema indicado en Motivo error.</p>
+<p>Si no quieres esperar al envío automático, puedes enviar una factura a mano desde su vista rápida. El botón se llama según tus sistemas activos: <strong>Enviar a SII</strong>, <strong>Enviar a TicketBAI</strong> o <strong>Enviar a SII y TicketBAI</strong>, y solo aparece mientras la factura no se haya enviado. Es la forma de reintentar al momento una factura en estado Pendiente o Error.</p>
 <div class="admonition warning">
 <p class="admonition-title">Sin certificado digital, el envío falla</p>
-<p>Si tu organización todavía no cargó un certificado digital válido en <strong>Configuración Fiscal</strong> (ver <a href="../../sii/sii/">SII</a>), <strong>Enviar a SIF</strong> muestra el error <em>"No se ha encontrado ningún certificado válido. Añada el certificado a la organización legal configurada mediante el proceso 'Añadir Certificado Digital'."</em> y no llega a enviar nada. En una cuenta de demostración este error es permanente: el certificado solo se puede cargar en una cuenta productiva.</p>
+<p>Si tu organización todavía no subió un certificado digital válido en <strong>Configuración Fiscal</strong> (ver <a href="../../sii/sii/">SII</a>), el envío a mano muestra el error <em>"No se ha encontrado ningún certificado válido. Añada el certificado a la organización legal configurada mediante el proceso 'Añadir Certificado Digital'."</em> y no llega a enviar nada. En una cuenta de demostración este error es permanente: el certificado solo se puede subir en una cuenta productiva.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Cada sistema fiscal tiene su propia configuración</p>
-<p>Los campos operativos de cada sistema (autorizaciones especiales AEAT y certificado digital para SII; territorio y envío automático para TicketBAI) se gestionan desde Configuración Fiscal. Ver <a href="../../sii/sii/">SII</a> y <a href="../../ticketbai/ticketbai/">TicketBAI</a>.</p>
+<p>Los campos operativos de cada sistema (por ejemplo, el certificado digital, las autorizaciones especiales AEAT del SII o el envío automático de TicketBAI) se gestionan desde Configuración Fiscal. Ver <a href="../../sii/sii/">SII</a>, <a href="../../ticketbai/ticketbai/">TicketBAI</a> y <a href="../../verifactu/verifactu/">VERI*FACTU</a>.</p>
 </div>
 <h2 id="articulos-relacionados">Artículos Relacionados<a class="headerlink" href="#articulos-relacionados" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario/">Cómo Activar tu Sistema Fiscal</a></li>
 <li><a href="../../sii/sii/">SII</a></li>
-<li><a href="../../ticketbai/ticketbai/">TicketBAI</a></li>
+<li><a href="../../verifactu/verifactu/">VERI*FACTU</a></li>
 </ul>
 <hr>
 <p>Esta obra está bajo la licencia <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m11.89 10.34-1.34.7c-.14-.3-.31-.51-.52-.63s-.41-.18-.58-.18c-.9 0-1.34.59-1.34 1.77 0 .54.11.97.34 1.29.22.32.55.48 1 .48.58 0 .99-.27 1.23-.86l1.23.63c-.26.49-.62.87-1.09 1.15q-.69.42-1.53.42c-.9 0-1.62-.27-2.17-.82C6.58 13.74 6.3 13 6.3 12c0-.95.28-1.7.83-2.26q.84-.84 2.1-.84c1.24-.01 2.13.48 2.66 1.44m5.77 0-1.32.7c-.14-.3-.34-.51-.53-.63q-.315-.18-.6-.18c-.89 0-1.34.59-1.34 1.77 0 .54.13.97.34 1.29.23.32.56.48 1 .48.59 0 1-.27 1.24-.86l1.25.63c-.28.49-.65.87-1.11 1.15-.47.28-.97.42-1.52.42-.9 0-1.63-.27-2.17-.82S12.09 13 12.09 12c0-.95.28-1.7.83-2.26S14.17 8.9 15 8.9c1.26-.01 2.14.48 2.66 1.44M12 3.5a8.5 8.5 0 0 1 8.5 8.5 8.5 8.5 0 0 1-8.5 8.5A8.5 8.5 0 0 1 3.5 12 8.5 8.5 0 0 1 12 3.5M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"></path></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M322.9 194.4v101.4h-28.3v120.5h-77.1V295.9h-28.3V194.4c0-4.4 1.6-8.2 4.6-11.3 3.1-3.1 6.9-4.7 11.3-4.7H307c4.1 0 7.8 1.6 11.1 4.7 3.1 3.2 4.8 6.9 4.8 11.3m-32.5-64.5a34.5 34.5 0 1 1-69 .8 34.5 34.5 0 1 1 69-.8M255.6 8C397.4 8 504 118.1 504 256c0 147.1-118.5 248-248.4 248C121.6 504 8 394.5 8 256 8 123.1 112.7 8 255.6 8m.8 44.7C138.2 52.7 52.7 150.6 52.7 256c0 109.8 91.2 202.8 203.7 202.8 103.2 0 202.8-81.1 202.8-202.8.1-113.8-90.2-203.3-202.8-203.3"></path></svg></span> <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M255.6 8C397.4 8 504 118.1 504 256c0 147.1-118.5 248-248.4 248C121.6 504 8 394.5 8 256 8 123.1 112.7 8 255.6 8m.8 44.7C138.2 52.7 52.7 150.6 52.7 256c0 109.8 91.2 202.8 203.7 202.8 103.2 0 202.8-81.1 202.8-202.8.1-113.8-90.2-203.3-202.8-203.3M145.7 221c13-83.9 80.5-95.7 108.9-95.7 99.8 0 127.5 82.5 127.5 134.2 0 63.6-41 132.9-128.9 132.9-38.9 0-99.1-20-109.4-97h62.5c1.5 30.1 19.6 45.2 54.5 45.2 23.3 0 58-18.2 58-82.8 0-82.5-49.1-80.6-56.7-80.6q-49.65 0-55.8 43.8h18.2l-49.2 49.2-49-49.2z"></path></svg></span> <a href="https://creativecommons.org/licenses/by-sa/2.5/es/" target="_blank">CC BY-SA 2.5 ES</a> de <a href="https://etendo.ai" target="_blank">Futit Services S.L</a>.</p>
@@ -5730,7 +5779,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:41:34 UTC">1 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="4 de diciembre de 2026 12:10:53 UTC">4 de diciembre de 2026</span>
   </span>
 
     
