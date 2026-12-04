@@ -22,7 +22,10 @@ tags:
 
 ## Cómo abrir a ValerIA
 
-<!-- CAPTURA PENDIENTE: pantalla completa (por ejemplo, Factura de Venta) con la ventana de ValerIA abierta abajo, mostrando el chat con su mensaje de bienvenida y el botón para maximizar. -->
+<figure markdown="span">
+  ![Factura de venta nueva con la ventana de ValerIA abierta abajo a la derecha, con el saludo «¡Hola! Soy ValerIA. ¿En qué puedo ayudarte hoy?» y el cuadro Pregunta algo…](assets/que-es-valeria-1.png)
+  <figcaption>ValerIA se abre sobre la pantalla en la que estás.</figcaption>
+</figure>
 
 Tienes tres caminos, y los tres abren la misma ventana:
 
@@ -34,7 +37,7 @@ Tienes tres caminos, y los tres abren la misma ventana:
     - **Panel de Soporte**: abre en una pestaña nueva el portal para informar de un problema directamente al equipo de Etendo.
     - **Documentación**: abre en una pestaña nueva el manual de Etendo.
 
-La ventana aparece abajo a la izquierda. Con el botón de las dos flechas, arriba a la derecha de la ventana, la amplías a toda la pantalla o la vuelves a su tamaño normal.
+La ventana aparece abajo a la derecha. Con el botón de las dos flechas, arriba a la derecha de la ventana, la amplías a toda la pantalla o la vuelves a su tamaño normal.
 
 ## Qué puedes pedirle
 
@@ -54,7 +57,10 @@ Si prefieres que te atienda una persona, díselo a ValerIA en el mismo chat, por
 
 También te pasa con una persona por su cuenta si encuentra un fallo que tú no puedes arreglar.
 
-<!-- CAPTURA PENDIENTE: ventana de ValerIA maximizada con una conversación atendida por una persona: cabecera con los indicadores Soporte, número de caso y Abierto, y una respuesta firmada «· Equipo de Soporte» con el logo de Etendo. -->
+<figure markdown="span">
+  ![Ventana de ValerIA ampliada con la lista de conversaciones a la izquierda y una conversación con los indicadores Soporte, número de caso y Cerrado: ValerIA pasa el caso al equipo, responde Laura Gómez · Equipo de Soporte y al final aparece la encuesta ¿Cómo fue tu experiencia?](assets/que-es-valeria-2.png)
+  <figcaption>Una conversación atendida por el equipo de soporte, ya cerrada y con la encuesta.</figcaption>
+</figure>
 
 Mientras una persona atiende tu consulta:
 
