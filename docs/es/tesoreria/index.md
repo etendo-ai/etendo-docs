@@ -44,6 +44,14 @@ Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y
 
     [:octicons-arrow-right-24: Leer más](como-gestionar-pagos-y-cobros/como-gestionar-pagos-y-cobros.md)
 
+-   :material-file-send-outline:{ .lg .middle } **Crear y enviar una remesa SEPA**
+
+    ---
+
+    Agrupa cobros a clientes o pagos a proveedores en una remesa y genera el fichero SEPA para tu banco. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](como-crear-y-enviar-una-remesa-sepa/como-crear-y-enviar-una-remesa-sepa.md)
+
 </div>
 
 ## Gestión de cuentas

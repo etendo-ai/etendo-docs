@@ -139,6 +139,7 @@ plugins:
                     - "¿Qué son las vistas Cobro y Pago?": tesoreria/que-es-cobros-y-pagos/que-es-cobros-y-pagos.md
                     - Registrar un cobro: tesoreria/como-registrar-un-cobro/como-registrar-un-cobro.md
                     - Registrar un pago: tesoreria/como-registrar-un-pago/como-registrar-un-pago.md
+                    - Crear y enviar una remesa SEPA: tesoreria/como-crear-y-enviar-una-remesa-sepa/como-crear-y-enviar-una-remesa-sepa.md
                 - Cuentas:
                     - Añadir y configurar un banco, tarjeta o caja: tesoreria/como-anadir-y-configurar-un-banco-tarjeta-o-caja/como-anadir-y-configurar-un-banco-tarjeta-o-caja.md
                     - Editar una cuenta: tesoreria/como-editar-una-cuenta/como-editar-una-cuenta.md
