@@ -36,12 +36,12 @@ Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la platafor
 
     [:octicons-arrow-right-24: Leer más](navegar-en-etendo/navegar-en-etendo.md)
 
--   :material-robot-outline:{ .lg .middle } **¿Qué es ValerIA?**
+-   :material-robot-outline:{ .lg .middle } **Tu asistente ValerIA**
 
     ---
 
     Conoce al agente que resuelve tus dudas, hace tareas por ti y te pasa con el equipo de soporte cuando hace falta.
 
-    [:octicons-arrow-right-24: Leer más](que-es-valeria/que-es-valeria.md)
+    [:octicons-arrow-right-24: Leer más](tu-asistente-valeria/tu-asistente-valeria.md)
 
 </div>
