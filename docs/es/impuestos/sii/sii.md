@@ -85,7 +85,7 @@ El panel **Estado** te confirma que el SII está activo y resume el territorio f
 
 Etendo envía tus facturas completadas al SII de dos formas:
 
-- **De forma automática** — dos veces al día, a las 11:00 y a las 23:00 (hora peninsular española), Etendo envía a Hacienda todas las facturas completadas que todavía no se enviaron. No tienes que hacer nada.
+- **De forma automática** — dos veces al día, a las 12:00 y a las 00:00 hora peninsular española (13:00 y 01:00 en horario de verano), Etendo envía a Hacienda todas las facturas completadas que todavía no se enviaron. No tienes que hacer nada.
 - **A mano, cuando la necesites enviada ya** — en la lista de [facturas de venta](../../comercial/ventas/gestionar-tus-facturas-de-venta/gestionar-tus-facturas-de-venta.md), haz clic en la factura para abrir su vista rápida. Haz clic en **Enviar a SII** y después en **Enviar**. El botón solo aparece mientras la factura no se haya enviado.
 
 <figure markdown="span">

@@ -80,12 +80,16 @@ Con un sistema fiscal configurado, la ventana **Organización** muestra además 
 
 ## Cambiar de Sistema Fiscal
 
-<!-- Captura pendiente: como-activar-un-modelo-tributario-cambiar-sif.png, ventana Cambiar sistema de facturación (SIF) -->
-
 Si tu situación cambia (por ejemplo, pasas a estar obligado al SII o trasladas tu domicilio fiscal), puedes elegir otro sistema fiscal:
 
 1. En **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, haz clic en el menú **⋮** junto a **Guardar** y elige **Cambiar SIF**.
 2. Lee la ventana **Cambiar sistema de facturación (SIF)**. Te explica qué pasa con tu sistema actual y te recuerda tus **Obligaciones de permanencia**.
+
+    <figure markdown="span">
+      ![Ventana Cambiar sistema de facturación (SIF) con el aviso de Obligaciones de permanencia y los botones Cancelar y Desactivar y cambiar](assets/como-activar-un-modelo-tributario-5.png)
+      <figcaption>La ventana te recuerda las obligaciones de permanencia del sistema que tienes activo antes de desactivarlo.</figcaption>
+    </figure>
+
 3. Haz clic en **Desactivar y cambiar** para continuar, o en **Cancelar** si prefieres revisarlo antes.
 4. Elige el nuevo sistema con el asistente, igual que la primera vez.
 

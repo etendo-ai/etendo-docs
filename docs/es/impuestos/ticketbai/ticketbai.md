@@ -11,61 +11,147 @@ tags:
 
 # TicketBAI
 
-**TicketBAI** es el sistema de facturación electrónica de los Territorios Históricos del País Vasco. En Etendo se activa desde Configuración Fiscal seleccionando el territorio que corresponda.
+Con **TicketBAI**, cada factura que emites lleva un código TicketBAI y un código QR, y Etendo envía sus datos a la Hacienda Foral de tu territorio. Así tu cliente puede comprobar que la factura está declarada. Es el sistema que te corresponde si tu domicilio fiscal está en **Álava**, **Vizcaya** o **Guipúzcoa**.
 
 !!! tip "¿No sabes qué sistema te corresponde?"
     Este artículo asume que ya sabes que TicketBAI es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md), que te guía según tu territorio.
 
 ## Cuándo Aplica TicketBAI
 
-TicketBAI es **obligatorio** para las empresas y los profesionales independientes con domicilio fiscal en los Territorios Históricos del País Vasco: **Álava**, **Vizcaya** o **Guipúzcoa**. A diferencia del SII o VERI\*FACTU, no depende de tu volumen de facturación ni de si estás inscrita en REDEME o perteneces a un grupo de IVA — solo del territorio.
+TicketBAI es **obligatorio** para las empresas y los profesionales independientes con domicilio fiscal en **Álava**, **Vizcaya** o **Guipúzcoa**. No depende de tu volumen de facturación: solo del territorio.
 
-Dentro de TicketBAI, esos mismos supuestos sí se evalúan para decidir si además debes declarar por SII:
+Lo que sí depende de tu situación es si además tienes que declarar por el [SII](../sii/sii.md):
 
-- **Solo TicketBAI** — caso habitual si no eres Gran Empresa, no estás en REDEME, no perteneces a un grupo de IVA y no te has acogido voluntariamente al SII.
-- **TicketBAI + SII** — aplica normalmente si estás obligada al SII o te has acogido voluntariamente.
+- **Solo TicketBAI** — el caso habitual: no eres Gran Empresa, no estás inscrito en REDEME, no perteneces a un grupo de IVA y no elegiste el SII de forma voluntaria.
+- **TicketBAI + SII** — si estás obligado al SII o lo elegiste de forma voluntaria.
 
 ## Cómo Activarlo
 
 1. Ve a **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**.
-2. Selecciona tu territorio: **Álava**, **Vizcaya** o **Guipúzcoa**.
+2. Selecciona tu territorio, **Álava**, **Vizcaya** o **Guipúzcoa**, y haz clic en **Continuar**.
 
     <figure markdown="span">
-      ![Territorio Vizcaya seleccionado en el asistente](assets/ticketbai-1.jpg)
-      <figcaption>Selección de territorio: Vizcaya, dentro del grupo TicketBAI / SII + TicketBAI.</figcaption>
+      ![Paso Territorio del asistente con Álava seleccionado](assets/ticketbai-1.png)
+      <figcaption>Los tres territorios forales aparecen en el grupo TicketBAI / SII + TicketBAI.</figcaption>
     </figure>
 
-3. El asistente pregunta si además debes declarar por SII (ver arriba):
+3. El asistente pregunta si también debes declarar por SII. Elige **Solo TicketBAI** o **TicketBAI + SII** y haz clic en **Continuar**.
 
     <figure markdown="span">
-      ![Pregunta sobre si además se debe declarar por SII](assets/ticketbai-2.jpg)
-      <figcaption>"Solo TicketBAI" si tu empresa únicamente remite facturas mediante TicketBAI; "TicketBAI + SII" si además debes declarar por SII.</figcaption>
+      ![Pregunta ¿También debes declarar por SII? con las opciones Solo TicketBAI y TicketBAI + SII](assets/ticketbai-2.png)
+      <figcaption>Si no sabes qué elegir, el recuadro azul resume cuándo suele aplicar el SII.</figcaption>
     </figure>
 
 4. Revisa el resumen y haz clic en **Confirmar**.
 
     <figure markdown="span">
-      ![Confirmación con territorio Vizcaya y sistema fiscal SII nacional y TicketBAI](assets/ticketbai-3.jpg)
-      <figcaption>Resumen de confirmación: territorio Vizcaya, TicketBAI · Hacienda Foral de Vizcaya y, en este ejemplo, el sistema fiscal SII nacional y TicketBAI.</figcaption>
+      ![Resumen de confirmación con Álava, TicketBAI · Hacienda Foral de Álava y SII nacional y TicketBAI](assets/ticketbai-3.png)
+      <figcaption>Resumen de confirmación: territorio, Hacienda Foral y sistema fiscal que se va a activar.</figcaption>
     </figure>
+
+5. Se abre la configuración de tu sistema fiscal. Espera unos segundos a que aparezca el certificado digital y haz clic en **Guardar** para terminar de activarlo.
 
 ## Detalles Operativos
 
-Tras confirmar, la pantalla **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** incluye una pestaña **TicketBAI** con sus detalles operativos y el panel **Estado** a la derecha (ver [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo)):
-
 <figure markdown="span">
-  ![Pestaña TicketBAI de Configuración Fiscal con el territorio, el envío automático, el certificado digital y el panel Estado](assets/ticketbai-4.jpg)
-  <figcaption>Pestaña TicketBAI: el territorio confirmado en el asistente, el interruptor de envío automático al completar factura y el certificado digital. A la derecha, el panel Estado.</figcaption>
+  ![Pestaña TicketBAI de Configuración Fiscal con el territorio, el envío automático, el certificado digital y el panel Estado](assets/ticketbai-4.png)
+  <figcaption>Pestaña TicketBAI: el territorio, el envío automático y el certificado digital. A la derecha, el panel Estado.</figcaption>
 </figure>
 
-- **Territorio** — el territorio histórico confirmado en el asistente de activación (Álava, Vizcaya o Guipúzcoa).
-- **Facturación** — interruptor de **envío automático al completar factura**: si está desactivado, tienes que enviar cada factura a Hacienda manualmente con el botón **Enviar a SIF** (SIF: Sistema de Información Fiscal) de su detalle; el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md) es el punto de partida para encontrarla y comprobar si quedó Pendiente.
-- **Certificado digital** — el certificado con el que se autentican los envíos, con su fecha de vigencia y el botón **Reemplazar**. Es el mismo que ves en la pestaña **SII** y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
+Con TicketBAI activo, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** muestra la pestaña **TicketBAI** y, si además tienes el SII, la pestaña **SII**. A la derecha, el panel **Estado** te confirma qué sistemas tienes activos.
 
-Además, cada registro de **Impuesto** que uses en tus facturas tiene su propio campo **TBAI - Clave de Régimen Especial de IVA**, con el código oficial de régimen especial o trascendencia que se incluye en el envío a TicketBAI (ver [Tipos de Impuestos y sus Porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md#campos-del-registro-impuesto)).
+- **Territorio** — el territorio foral que elegiste al activarlo.
+- **Facturación** — el interruptor **Envío automático al completar factura**. Actívalo para que cada factura se envíe a la Hacienda Foral en el momento en que la confirmas. Si lo dejas desactivado, Etendo la envía en el siguiente envío automático o cuando la envíes tú a mano ([ver abajo](#como-se-envian-tus-facturas)).
+- **Certificado digital** — el certificado con el que Etendo firma tus facturas y se identifica ante la Hacienda Foral. Muestra hasta cuándo es válido y un botón **Reemplazar** para cambiarlo cuando venza. Es el mismo que ves en la pestaña **SII** y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
+
+## Antes de Facturar: Completa la Clave de tus Impuestos
+
+<figure markdown="span" class="figura-derecha">
+  ![Ventana Completar configuración SIF del impuesto con el campo TBAI - Clave de Régimen Especial de IVA y sus opciones](assets/ticketbai-5.png)
+  <figcaption>Si a un impuesto le falta su clave, la completas desde la propia factura.</figcaption>
+</figure>
+
+TicketBAI necesita saber cómo se declara cada impuesto que usas en tus facturas. Eso se indica con la **TBAI - Clave de Régimen Especial de IVA** de cada impuesto. Para una venta habitual es *01 - Operación de régimen general*. Si tu asesor te indica otra, usa la que te diga.
+
+Puedes completarla de dos formas:
+
+- **Todos los impuestos a la vez, al activar TicketBAI** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave (ver [Tipos de Impuestos y sus Porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md#campos-del-registro-impuesto)).
+- **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**. La clave se aplica a todas las facturas que usen ese impuesto.
+
+## Cómo se Envían tus Facturas
+
+<figure markdown="span" class="figura-derecha">
+  ![Vista rápida de una factura con el botón Enviar a SII y TicketBAI y los estados SII y TicketBAI](assets/ticketbai-6.png)
+  <figcaption>En la vista rápida ves el estado de la factura en cada sistema y, mientras esté pendiente, el botón para enviarla.</figcaption>
+</figure>
+
+Etendo envía tus facturas completadas a la Hacienda Foral de tres formas:
+
+- **Al confirmar la factura** — si tienes activado **Envío automático al completar factura**.
+- **De forma automática, dos veces al día** — a las 12:00 y a las 00:00 hora peninsular española (13:00 y 01:00 en horario de verano), Etendo envía todas las facturas completadas que todavía no se enviaron.
+- **A mano, si necesitas enviarla antes** — en la lista de [facturas de venta](../../comercial/ventas/gestionar-tus-facturas-de-venta/gestionar-tus-facturas-de-venta.md), haz clic en la factura para abrir su vista rápida. Haz clic en **Enviar a TicketBAI** y después en **Enviar**. Si también tienes el SII, el botón se llama **Enviar a SII y TicketBAI** y envía la factura a los dos sistemas a la vez.
+
+El resultado se ve en el **Estado TicketBAI** de la vista rápida, en la columna **Estado TicketBAI** de la lista de facturas y en el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-ticketbai).
+
+!!! info "Si tienes SII y TicketBAI, cada sistema va por separado"
+    Una factura puede quedar aceptada en TicketBAI y dar error en el SII, o al revés. En ese caso, el botón de la vista rápida solo ofrece volver a enviarla al sistema que falló, por ejemplo **Enviar a SII**.
+
+### Qué Significa Cada Estado
+
+| Estado | Qué significa | Qué tienes que hacer |
+|---|---|---|
+| <span class="estado-sif estado-sif--neutral">Pendiente</span> | La factura todavía no se envió. | Nada: Etendo la envía en el próximo envío automático. Si necesitas enviarla antes, usa **Enviar a TicketBAI**. |
+| <span class="estado-sif estado-sif--ok">Enviada</span> | La factura salió de Etendo, pero todavía no hay respuesta de la Hacienda Foral registrada. | Nada. En cuanto llegue la respuesta, verás Aceptado, Rechazado o Error. |
+| <span class="estado-sif estado-sif--ok">Aceptado</span> | La Hacienda Foral recibió la factura. Puede traer algún aviso en **Motivo error**. | Nada, salvo que el aviso te pida revisar algo ([ver abajo](#avisos-en-facturas-aceptadas)). |
+| <span class="estado-sif estado-sif--error">Rechazado</span> | La Hacienda Foral no recibió la factura porque el envío tenía errores. | Corrige la causa y vuelve a enviarla ([ver abajo](#si-hacienda-rechaza-una-factura-o-da-error)). |
+| <span class="estado-sif estado-sif--error">Error</span> | Etendo no pudo enviar la factura, por ejemplo por un problema del certificado o de los datos del cliente. | Corrige la causa y vuelve a enviarla ([ver abajo](#si-hacienda-rechaza-una-factura-o-da-error)). |
+| <span class="estado-sif estado-sif--neutral">No aplica</span> | La factura no se tiene que enviar a TicketBAI, por ejemplo porque es anterior a la fecha en que activaste el sistema. | Nada. |
+
+### Si Hacienda Rechaza una Factura o Da Error
+
+!!! warning "Una factura enviada a TicketBAI no se puede reactivar"
+    En cuanto una factura se envía a TicketBAI, Etendo ya no te deja reactivarla para cambiarla. Tampoco puedes anularla con una factura de anulación: cualquier corrección se hace con una factura rectificativa.
+
+Una factura rechazada o con error no quedó registrada en la Hacienda Foral, así que puedes volver a enviarla una vez corregida la causa:
+
+1. Revisa el **Motivo error** de la factura en el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-ticketbai) para saber qué tienes que corregir.
+2. Si el problema está en los datos del cliente, por ejemplo que falta el código postal en su dirección, corrígelo en su ficha de [contacto](../../comercial/contactos/gestionar-tus-contactos/gestionar-tus-contactos.md). Si es el certificado, reemplázalo en Configuración Fiscal.
+3. Vuelve a enviar la factura con **Enviar a TicketBAI**, o espera al próximo envío automático.
+
+Si el error está en la factura misma, por ejemplo un importe o un tipo de IVA mal aplicado, corrígela con una factura rectificativa ([ver abajo](#corregir-una-factura-con-una-rectificativa)).
+
+### Avisos en Facturas Aceptadas
+
+Algunas facturas aparecen como **Aceptado** pero con un aviso en **Motivo error**. La factura ya está registrada en la Hacienda Foral, así que no tienes que volver a enviarla. Los avisos más comunes son:
+
+- **Error en verificación de firma** — la Hacienda Foral no pudo verificar la firma de la factura. No la reenvíes. Si se repite en muchas facturas, revisa que tu certificado digital sea válido o consulta con soporte.
+- **Fecha de recepción muy posterior a la fecha de expedición** — la factura llegó a la Hacienda Foral más de 24 horas después de emitirla. Si fue algo puntual, no tienes que hacer nada. Si te pasa a menudo, activa **Envío automático al completar factura** para que cada factura se envíe al confirmarla.
+- **Posible error de encadenamiento** — suele aparecer cuando la factura anterior fue rechazada. Revisa que la factura anterior esté aceptada.
+
+Si necesitas más detalle sobre un aviso o un error, consulta la [guía de corrección de errores de TicketBAI](https://web.araba.eus/documents/d/araba/guia-correcion-de-errores-pdf){target="_blank"} de la Hacienda Foral de Álava. Si no sabes cómo resolverlo, consúltalo con tu asesor o con soporte.
+
+### Corregir una Factura con una Rectificativa
+
+Cuando corriges una factura enviada a TicketBAI, la [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md) tiene que indicar por qué la rectificas. Elige el motivo en el campo **Código de Factura Rectificativa** de su pestaña **SIF**:
+
+| Código | Cuándo se usa |
+|---|---|
+| **R1 - Error fundado en derecho** | Corriges un error de la factura, por ejemplo un tipo de IVA mal aplicado. |
+| **R2 - Art. 80.3 de la Ley del IVA** | Tu cliente está en concurso de acreedores. |
+| **R3 - Art. 80.4 de la Ley del IVA** | Tu cliente no te pagó y la deuda se considera incobrable. |
+| **R4 - Resto** | Cualquier otro caso, por ejemplo una devolución o un descuento posterior. |
+| **R5 - Facturas simplificadas** | La factura que rectificas es una factura simplificada. |
+
+Si tienes dudas sobre qué código usar, consúltalo con tu asesor.
+
+!!! warning "Envía primero la factura original"
+    La Hacienda Foral no acepta una rectificativa si la factura que rectifica todavía no se envió. Si ves el mensaje *"Debe enviar la Factura Rectificada primero"*, envía la factura original y después la rectificativa.
+
+!!! info "Si configuras las secuencias de documentos"
+    Para enviar rectificativas a TicketBAI, el prefijo de la secuencia del documento tiene que tener como máximo 20 caracteres, y solo puede contener letras mayúsculas sin tilde (sin I, O, Y, W ni Ñ), números y guion medio. Si no cumple estas reglas, Etendo muestra un error al confirmar la rectificativa.
 
 !!! tip "Si necesitas cambiar de sistema"
-    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF**. Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF** (SIF: Sistema de Información Fiscal). Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 

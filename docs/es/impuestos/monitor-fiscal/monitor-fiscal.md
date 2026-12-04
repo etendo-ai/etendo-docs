@@ -17,7 +17,7 @@ El **Monitor Fiscal**, en **[Impuestos > Monitor Fiscal](https://app.etendo.ai/f
 Si tu organización todavía no tiene un sistema fiscal configurado, el Monitor Fiscal muestra un estado vacío con acceso directo a la configuración:
 
 <figure markdown="span">
-  ![Estado vacío del Monitor Fiscal sin sistema fiscal configurado](assets/monitor-fiscal-1.jpg)
+  ![Estado vacío del Monitor Fiscal sin sistema fiscal configurado](assets/monitor-fiscal-1.png)
   <figcaption>Sin un sistema fiscal activo, el Monitor Fiscal no puede mostrar el estado de tus facturas.</figcaption>
 </figure>
 
@@ -28,13 +28,13 @@ Haz clic en **Configurar sistema fiscal** para ir a Configuración Fiscal y acti
 Una vez que tu organización tiene un sistema fiscal configurado, el Monitor Fiscal muestra sus facturas enviadas. Si tienes más de un sistema activo, ves una pestaña por cada uno, con el número de facturas al lado. Por ejemplo, una organización con **SII** y **TicketBAI** ve ambas pestañas. Si solo tienes uno, como VERI\*FACTU, ves directamente sus facturas:
 
 <figure markdown="span">
-  ![Monitor Fiscal con las pestañas SII y TicketBAI](assets/monitor-fiscal-2.jpg)
-  <figcaption>Pestaña SII: Facturas emitidas y recibidas del período, con su Estado y el CSV de la AEAT una vez enviadas.</figcaption>
+  ![Monitor Fiscal con las pestañas SII y TicketBAI y la lista de facturas emitidas del SII](assets/monitor-fiscal-2.png)
+  <figcaption>Con SII y TicketBAI activos, cada sistema tiene su pestaña con el número de facturas. En la pestaña SII ves las facturas emitidas y recibidas con su estado.</figcaption>
 </figure>
 
 ### Pestaña SII
 
-Se divide en **Facturas emitidas** y **Facturas recibidas**, y un filtro de período (**Período actual** o **Período anterior**). Cada fila muestra la Fecha, el Nº de Factura (enlaza a la factura original), el Cliente o Proveedor, el Tipo, el Total, el **Estado** del envío, una columna **Motivo error** y el **CSV AEAT** (el código de verificación que devuelve Hacienda una vez aceptado el envío). Puedes seleccionar facturas con la casilla de la izquierda y exportar el listado con el botón **Exportar**. Con **Columnas** eliges qué columnas ver, y con **Guardar vista** guardas esa selección para la próxima vez.
+Se divide en **Facturas emitidas** y **Facturas recibidas**. Cada fila muestra la Fecha, el Nº de Factura (enlaza a la factura original), el Cliente o Proveedor, el Tipo, el Total, el **Estado** del envío, una columna **Motivo error** y el **CSV AEAT** (el código de verificación que devuelve Hacienda una vez aceptado el envío). Puedes seleccionar facturas con la casilla de la izquierda y exportar el listado con el botón **Exportar**. Con **Columnas** eliges qué columnas ver, y con **Guardar vista** guardas esa selección para la próxima vez.
 
 El **Estado** puede ser, entre otros:
 
@@ -47,12 +47,12 @@ Para ver todos los estados y qué hacer en cada caso, consulta [SII](../sii/sii.
 
 ### Pestaña TicketBAI
 
-Se divide en **Enviadas** y **Rechazadas**. Cada fila muestra la Fecha, el Nº de Factura, una Descripción, si tiene **Firma** digital aplicada, y el **Estado** de la respuesta de la Hacienda Foral (por ejemplo *Aceptado*, en verde):
-
 <figure markdown="span">
-  ![Pestaña TicketBAI del Monitor Fiscal con facturas aceptadas](assets/monitor-fiscal-3.jpg)
-  <figcaption>Pestaña TicketBAI: cada envío muestra su Firma y el Estado devuelto por la Hacienda Foral.</figcaption>
+  ![Pestaña TicketBAI del Monitor Fiscal con facturas aceptadas y con error, y su motivo](assets/monitor-fiscal-3.png)
+  <figcaption>Pestaña TicketBAI: cada envío muestra si tiene firma, el estado que devolvió la Hacienda Foral y, si lo hay, el motivo del error o del aviso.</figcaption>
 </figure>
+
+Se divide en **Enviadas** y **Rechazadas**, cada una con su contador. Cada fila muestra la Fecha, el Nº Factura (enlaza a la factura), la **Emisión**, la Descripción, si tiene **Firma** digital aplicada, el **Estado** y el **Motivo error**. Una factura puede estar **Aceptado** y traer igualmente un aviso en **Motivo error**: ya está registrada, pero conviene leerlo. Para saber qué hacer en cada caso, consulta [TicketBAI](../ticketbai/ticketbai.md#que-significa-cada-estado).
 
 ### VERI\*FACTU
 
@@ -88,9 +88,9 @@ El estado de envío también aparece directamente en el detalle de cada factura.
 
 Para el detalle completo, la factura tiene su propia pestaña **[SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif)** (Sistema de Información Fiscal), con un panel por cada sistema fiscal activo (por ejemplo **SII**) que incluye su estado y los campos operativos del envío: **Fecha operación**, **Tipo factura** (por ejemplo *F1 - Factura*), **Descripción SII**, **Causa exención**, **Autorización** y **Modificada error registral**. La casilla **Modificada error registral** sirve para volver a enviar una factura que Hacienda ya aceptó, después de corregirla, y **Autorización** para las facturas emitidas con una autorización especial de facturación (ver [SII](../sii/sii.md#si-necesitas-corregir-una-factura-ya-aceptada)).
 
-<figure markdown="span">
-  ![Detalle de una factura con Estado SII y Estado TicketBAI](assets/monitor-fiscal-4.jpg)
-  <figcaption>El detalle de la factura resume su Estado SII y su Estado TicketBAI de forma independiente.</figcaption>
+<figure markdown="span" class="figura-derecha">
+  ![Vista rápida de una factura con el Estado SII en Error y el Estado TicketBAI en Aceptado](assets/monitor-fiscal-4.png)
+  <figcaption>La vista rápida muestra el estado de la factura en cada sistema por separado.</figcaption>
 </figure>
 
 Si no quieres esperar al envío automático, puedes enviar una factura a mano desde su vista rápida. El botón se llama según tus sistemas activos: **Enviar a SII**, **Enviar a TicketBAI** o **Enviar a SII y TicketBAI**, y solo aparece mientras la factura no se haya enviado. Es la forma de reintentar al momento una factura en estado Pendiente o Error.
