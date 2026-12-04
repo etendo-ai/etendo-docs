@@ -2809,10 +2809,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#agrega-una-tarifa" class="md-nav__link">
+  <a href="#cambia-un-precio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Agrega una tarifa
+        Cambia un precio
       
     </span>
   </a>
@@ -2820,10 +2820,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#edita-o-quita-un-precio-asignado" class="md-nav__link">
+  <a href="#agrega-el-producto-a-otra-tarifa" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Edita o quita un precio asignado
+        Agrega el producto a otra tarifa
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quita-un-precio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quita un precio
       
     </span>
   </a>
@@ -5508,10 +5519,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#agrega-una-tarifa" class="md-nav__link">
+  <a href="#cambia-un-precio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Agrega una tarifa
+        Cambia un precio
       
     </span>
   </a>
@@ -5519,10 +5530,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#edita-o-quita-un-precio-asignado" class="md-nav__link">
+  <a href="#agrega-el-producto-a-otra-tarifa" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Edita o quita un precio asignado
+        Agrega el producto a otra tarifa
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quita-un-precio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quita un precio
       
     </span>
   </a>
@@ -5680,24 +5702,32 @@
 
 
 <h1 id="gestionar-tarifas-de-producto">Gestionar tarifas de producto<a class="headerlink" href="#gestionar-tarifas-de-producto" title="Permanent link">¶</a></h1>
-<p>Este artículo cubre cómo administrar los precios de un producto en las distintas tarifas de venta y compra, sin salir de su ficha.</p>
+<p>Cada producto tiene un precio en cada tarifa: lo que cobras al venderlo y lo que pagas al comprarlo. Esos precios se cambian desde la ficha del producto, sin salir de ella, y se aplican a los presupuestos, pedidos y facturas que hagas con esa tarifa.</p>
+<p>La ventana <strong><a href="https://app.etendo.ai/price-list" target="_blank">Inventario &gt; Tarifa</a></strong> solo muestra los precios que tiene cada producto en una tarifa: desde ahí no se pueden cambiar.</p>
 <h2 id="ve-a-la-pestana-precio">Ve a la pestaña Precio<a class="headerlink" href="#ve-a-la-pestana-precio" title="Permanent link">¶</a></h2>
-<p>Abre el producto desde <strong><a href="https://app.etendo.ai/product" target="_blank">Inventario &gt; Producto</a></strong> y ve a la pestaña <strong>Precio</strong>. Un selector a la izquierda te permite alternar entre <strong>Venta</strong> y <strong>Compra</strong> para ver las tarifas de cada tipo por separado.</p>
+<p>Abre el producto desde <strong><a href="https://app.etendo.ai/product" target="_blank">Inventario &gt; Producto</a></strong> y haz clic en la pestaña <strong>Precio</strong>. A la izquierda, elige <strong>Venta</strong> o <strong>Compra</strong> para ver las tarifas de cada tipo.</p>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-tarifas-de-producto-1.png" data-desc-position="bottom"><img alt="Pestaña Precio, listas de precios de venta" src="../assets/como-gestionar-tarifas-de-producto-1.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-tarifas-de-producto-1.png" data-desc-position="bottom"><img alt="Pestaña Precio de un producto con la tarifa de venta principal y sus precios" src="../assets/como-gestionar-tarifas-de-producto-1.png"></a>
 <br>
-<figcaption>Pestaña Precio con las listas de precios de venta del producto. El mecanismo es el mismo al cambiar el selector a Compra.</figcaption>
+<figcaption>Pestaña Precio con las tarifas de venta del producto. Con Compra, las tarifas de compra se ven y se cambian igual.</figcaption>
 </figure>
-<h2 id="agrega-una-tarifa">Agrega una tarifa<a class="headerlink" href="#agrega-una-tarifa" title="Permanent link">¶</a></h2>
-<p>Haz clic en <strong>+ Añadir nueva tarifa</strong> y, en el desplegable, elige una tarifa existente o selecciona <strong>+ Crear tarifa</strong> para dar de alta una nueva. Después completa:</p>
+<p>Cada fila es una tarifa y tiene dos precios:</p>
 <ul>
-<li><strong>Precio unitario</strong> — el precio que efectivamente se aplica en los documentos (presupuestos, pedidos, facturas). Se completa con los controles <strong>−</strong> / <strong>+</strong> o escribiendo el valor directamente.</li>
-<li><strong>Precio de lista</strong> — un precio de referencia para esa tarifa (por ejemplo, antes de descuentos). Por sí solo no se usa en los documentos.</li>
+<li><strong>Precio unitario</strong> — el precio que se aplica en los presupuestos, pedidos y facturas.</li>
+<li><strong>Precio de lista</strong> — un precio de referencia para esa tarifa, por ejemplo el de antes de descuentos. No se usa en los documentos.</li>
 </ul>
-<p>Cada cambio se guarda automáticamente al perder el foco del campo — no hay un botón "Guardar cambios" aparte.</p>
-<h2 id="edita-o-quita-un-precio-asignado">Edita o quita un precio asignado<a class="headerlink" href="#edita-o-quita-un-precio-asignado" title="Permanent link">¶</a></h2>
-<p>Para editar, modifica el <strong>Precio unitario</strong> o el <strong>Precio de lista</strong> de una fila que ya tiene precio. Para quitarlo, pasa el cursor sobre la fila y haz clic en el icono de papelera que aparece: esto elimina el precio que el producto tiene asignado en esa tarifa, no la tarifa en sí.</p>
-<hr>
+<h2 id="cambia-un-precio">Cambia un precio<a class="headerlink" href="#cambia-un-precio" title="Permanent link">¶</a></h2>
+<p>Escribe el nuevo valor en <strong>Precio unitario</strong> o en <strong>Precio de lista</strong>, o súbelo y bájalo con los botones <strong>+</strong> y <strong>−</strong>.</p>
+<p>El cambio se guarda solo en cuanto sales del campo o haces clic en <strong>+</strong> o <strong>−</strong>, y ves el aviso <strong>Precios actualizados correctamente.</strong> No hace falta hacer clic en <strong>Guardar</strong>.</p>
+<h2 id="agrega-el-producto-a-otra-tarifa">Agrega el producto a otra tarifa<a class="headerlink" href="#agrega-el-producto-a-otra-tarifa" title="Permanent link">¶</a></h2>
+<ol>
+<li>Haz clic en <strong>+ Añadir nueva tarifa</strong>. Aparece una fila nueva al principio de la lista.</li>
+<li>En <strong>Buscar Nombre...</strong>, elige la tarifa. Si el producto ya tiene precio en todas tus tarifas, la lista solo muestra <strong>+ Crear tarifa</strong>: elígela para crear una nueva.</li>
+<li>Escribe el <strong>Precio unitario</strong> y el <strong>Precio de lista</strong>.</li>
+</ol>
+<p>Si te arrepientes antes de completar la fila, haz clic en el icono de papelera que tiene a la derecha.</p>
+<h2 id="quita-un-precio">Quita un precio<a class="headerlink" href="#quita-un-precio" title="Permanent link">¶</a></h2>
+<p>Pasa el cursor sobre la fila y haz clic en el icono de papelera que aparece a la derecha. Se borra el precio del producto en esa tarifa, no la tarifa: la tarifa sigue disponible para tus otros productos.</p>
 <h2 id="articulos-relacionados">Artículos Relacionados<a class="headerlink" href="#articulos-relacionados" title="Permanent link">¶</a></h2>
 <ul>
 <li><a href="../../crear-un-producto/crear-un-producto/">Crear un producto</a></li>
@@ -5728,7 +5758,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:41:34 UTC">1 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="4 de diciembre de 2026 13:48:46 UTC">4 de diciembre de 2026</span>
   </span>
 
     
