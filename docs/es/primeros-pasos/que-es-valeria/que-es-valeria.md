@@ -18,7 +18,7 @@ tags:
 
 --8<-- "overrides/snippets/funcionalidad-beta.md"
 
-**ValerIA** es el agente de Etendo que te ayuda en tu día a día. En una sola ventana resuelve tus dudas, consulta tus datos, hace tareas por ti y, si no logra resolver algo, te pasa con una persona del equipo de soporte. No tienes que decidir dónde preguntar: siempre le escribes a ValerIA.
+**ValerIA** es el agente de Etendo que te ayuda en tu día a día. En una sola ventana resuelve tus dudas, consulta tus datos, hace tareas por ti y te pasa con una persona del equipo de soporte cuando lo necesitas. No tienes que decidir dónde preguntar: siempre le escribes a ValerIA.
 
 ## Cómo abrir a ValerIA
 
@@ -44,12 +44,15 @@ ValerIA sabe en qué pantalla estás, así que puedes preguntarle por lo que tie
 - **Consultas sobre tus datos.** Pídele, por ejemplo, tus últimos pedidos de venta. Solo ve lo que tu usuario puede ver.
 - **Tareas.** Pídele que cree o modifique registros, como dar de alta un cliente.
 - **Problemas.** Si algo no te deja avanzar, por ejemplo completar un pedido, ValerIA revisa el documento y te explica qué falta.
+- **Hablar con soporte.** Si no se resuelve o prefieres que te atienda una persona, ValerIA te pasa con el equipo de soporte (más abajo te explicamos cómo).
 - **Capturas y archivos.** Haz clic en el clip, junto al cuadro donde escribes, y adjunta una captura de pantalla o un PDF para que ValerIA lo lea.
 - **Ideas para mejorar Etendo.** Cuéntale qué echas de menos y ella se lo hace llegar al equipo.
 
-## Cuándo te atiende una persona
+## Hablar con una persona del equipo de soporte
 
-ValerIA intenta resolver tu consulta primero. Te pasa con una persona del equipo de soporte cuando se lo pides o cuando detecta un fallo que tú no puedes arreglar.
+Si prefieres que te atienda una persona, díselo a ValerIA en el mismo chat, por ejemplo: «Quiero hablar con soporte». Si tu consulta es sobre algo que ella puede revisar, primero te cuenta lo que encontró y, si sigue sin resolverse, te pasa con el equipo.
+
+También te pasa con una persona por su cuenta si encuentra un fallo que tú no puedes arreglar.
 
 <!-- CAPTURA PENDIENTE: ventana de ValerIA maximizada con una conversación atendida por una persona: cabecera con los indicadores Soporte, número de caso y Abierto, y una respuesta firmada «· Equipo de Soporte» con el logo de Etendo. -->
 
