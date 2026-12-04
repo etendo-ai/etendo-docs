@@ -1,9 +1,9 @@
 ---
-title: Cómo pedir ayuda a ValerIA
+title: Tu asistente ValerIA
 status: beta
 features: [unified-support-copilot, copilot-native-support, support-ticket-on-escalation-only, support-direct-escalation]
 description: >-
-  Pide ayuda a ValerIA, el agente de Etendo que resuelve tus dudas, hace tareas por
+  Conoce a ValerIA, tu asistente en Etendo: resuelve tus dudas, hace tareas por
   ti y te pasa con el equipo de soporte cuando hace falta, todo desde una sola
   ventana.
 tags:
@@ -14,16 +14,16 @@ tags:
   - Etendo
 ---
 
-# Cómo pedir ayuda a ValerIA
+# Tu asistente ValerIA
 
 --8<-- "overrides/snippets/funcionalidad-beta.md"
 
-**ValerIA** es el agente de Etendo que te ayuda en tu día a día. En una sola ventana resuelve tus dudas, consulta tus datos, hace tareas por ti y te pasa con una persona del equipo de soporte cuando lo necesitas. No tienes que decidir dónde preguntar: siempre le escribes a ValerIA.
+**ValerIA** es tu asistente en Etendo y te ayuda en tu día a día. En una sola ventana resuelve tus dudas, consulta tus datos, hace tareas por ti y te pasa con una persona del equipo de soporte cuando lo necesitas. No tienes que decidir dónde preguntar: siempre le escribes a ValerIA.
 
 ## Cómo abrir a ValerIA
 
 <figure markdown="span">
-  ![Factura de venta nueva con la ventana de ValerIA abierta abajo a la derecha: el usuario pregunta «¿Cómo creo una factura rectificativa?» y ValerIA responde con los pasos](assets/como-pedir-ayuda-a-valeria-1.png)
+  ![Factura de venta nueva con la ventana de ValerIA abierta abajo a la derecha: el usuario pregunta «¿Cómo creo una factura rectificativa?» y ValerIA responde con los pasos](assets/tu-asistente-valeria-1.png)
   <figcaption>ValerIA se abre sobre la pantalla en la que estás y te responde ahí mismo.</figcaption>
 </figure>
 
@@ -58,7 +58,7 @@ Si prefieres que te atienda una persona, díselo a ValerIA en el mismo chat, por
 También te pasa con una persona por su cuenta si encuentra un fallo que tú no puedes arreglar.
 
 <figure markdown="span">
-  ![Ventana de ValerIA ampliada con la lista de conversaciones a la izquierda y una conversación con los indicadores Soporte, número de caso y Cerrado: el usuario pide ayuda a una persona del equipo de soporte, ValerIA le pasa el caso, responde Laura Gómez · Equipo de Soporte y al final aparece la encuesta ¿Cómo fue tu experiencia?](assets/como-pedir-ayuda-a-valeria-2.png)
+  ![Ventana de ValerIA ampliada con la lista de conversaciones a la izquierda y una conversación con los indicadores Soporte, número de caso y Cerrado: el usuario pide ayuda a una persona del equipo de soporte, ValerIA le pasa el caso, responde Laura Gómez · Equipo de Soporte y al final aparece la encuesta ¿Cómo fue tu experiencia?](assets/tu-asistente-valeria-2.png)
   <figcaption>Una conversación atendida por el equipo de soporte, ya cerrada y con la encuesta.</figcaption>
 </figure>
 
