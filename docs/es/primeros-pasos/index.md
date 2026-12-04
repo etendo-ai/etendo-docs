@@ -8,7 +8,7 @@ hide:
 
 # Primeros pasos
 
-Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la plataforma y cómo crear tu cuenta para empezar a usarla.
+Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la plataforma, cómo crear tu cuenta para empezar a usarla y dónde pedir ayuda.
 
 <div class="grid cards" markdown>
 
@@ -35,5 +35,13 @@ Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la platafor
     Reconoce los menús, botones y componentes recurrentes que vas a encontrar en cualquier pantalla de Etendo.
 
     [:octicons-arrow-right-24: Leer más](navegar-en-etendo/navegar-en-etendo.md)
+
+-   :material-robot-outline:{ .lg .middle } **¿Qué es ValerIA?**
+
+    ---
+
+    Conoce al agente que resuelve tus dudas, hace tareas por ti y te pasa con el equipo de soporte cuando hace falta.
+
+    [:octicons-arrow-right-24: Leer más](que-es-valeria/que-es-valeria.md)
 
 </div>
