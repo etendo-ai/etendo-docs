@@ -23,8 +23,8 @@ tags:
 ## Cómo abrir a ValerIA
 
 <figure markdown="span">
-  ![Factura de venta nueva con la ventana de ValerIA abierta abajo a la derecha, con el saludo «¡Hola! Soy ValerIA. ¿En qué puedo ayudarte hoy?» y el cuadro Pregunta algo…](assets/que-es-valeria-1.png)
-  <figcaption>ValerIA se abre sobre la pantalla en la que estás.</figcaption>
+  ![Factura de venta nueva con la ventana de ValerIA abierta abajo a la derecha: el usuario pregunta «¿Cómo creo una factura rectificativa?» y ValerIA responde con los pasos](assets/que-es-valeria-1.png)
+  <figcaption>ValerIA se abre sobre la pantalla en la que estás y te responde ahí mismo.</figcaption>
 </figure>
 
 Tienes tres caminos, y los tres abren la misma ventana:
@@ -58,7 +58,7 @@ Si prefieres que te atienda una persona, díselo a ValerIA en el mismo chat, por
 También te pasa con una persona por su cuenta si encuentra un fallo que tú no puedes arreglar.
 
 <figure markdown="span">
-  ![Ventana de ValerIA ampliada con la lista de conversaciones a la izquierda y una conversación con los indicadores Soporte, número de caso y Cerrado: ValerIA pasa el caso al equipo, responde Laura Gómez · Equipo de Soporte y al final aparece la encuesta ¿Cómo fue tu experiencia?](assets/que-es-valeria-2.png)
+  ![Ventana de ValerIA ampliada con la lista de conversaciones a la izquierda y una conversación con los indicadores Soporte, número de caso y Cerrado: el usuario pide ayuda a una persona del equipo de soporte, ValerIA le pasa el caso, responde Laura Gómez · Equipo de Soporte y al final aparece la encuesta ¿Cómo fue tu experiencia?](assets/que-es-valeria-2.png)
   <figcaption>Una conversación atendida por el equipo de soporte, ya cerrada y con la encuesta.</figcaption>
 </figure>
 
