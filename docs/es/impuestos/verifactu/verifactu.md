@@ -80,10 +80,10 @@ Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revi
 Para enviar tus facturas, VERI\*FACTU necesita saber cómo se declara cada impuesto que usas en ellas. Eso se indica con la clave de régimen especial de cada impuesto, que depende de tu territorio:
 
 - **España / Baleares:** **Verifactu - Régimen Especial IVA**.
-- **Canarias (IGIC):** el campo equivalente de IGIC.
-- **Ceuta / Melilla (IPSI):** el campo equivalente de IPSI.
+- **Canarias (IGIC):** **Verifactu - Régimen Especial IGIC**.
+- **Ceuta / Melilla (IPSI):** **Verifactu - Régimen Especial IPSI**.
 
-Para una venta habitual, la clave es *01 - Operación de régimen general*. Si tu asesor te indica otra, usa la que te diga. Si el impuesto es exento o no sujeto, además tienes que completar **Causa de Exención** o **Causa de No Sujeción**.
+Para una venta habitual, la clave es *01 - Operación de régimen general*. Si tu asesor te indica otra, usa la que te diga. Si el impuesto es exento o no sujeto, además tienes que completar **Verifactu - Causa de Exención** o **Verifactu - Causa No Sujeción**.
 
 Puedes completar la clave de dos formas:
 
