@@ -52,7 +52,7 @@ Si **no estás obligado al SII**, el asistente de Configuración Fiscal te deja 
       <figcaption>Resumen de confirmación: territorio España / Baleares, Hacienda Régimen general · AEAT y sistema de verificación de facturas.</figcaption>
     </figure>
 
-5. Se abre la configuración de VERI\*FACTU. Haz clic en **Guardar** para terminar de activarlo.
+5. Con eso, VERI\*FACTU ya queda activado. Se abre su configuración: completa los detalles y haz clic en **Guardar**. Si haces clic en **Cancelar**, VERI\*FACTU sigue activo y puedes completar los detalles más tarde.
 
 ## Detalles Operativos
 

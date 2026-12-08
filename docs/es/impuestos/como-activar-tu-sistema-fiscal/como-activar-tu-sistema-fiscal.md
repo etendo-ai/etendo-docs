@@ -11,7 +11,7 @@ tags:
 
 # Cómo Activar tu Sistema Fiscal
 
-Antes de poder facturar, cada organización debe activar el **sistema fiscal** que le corresponde según el territorio en el que opera, ya sea **SII**, **TicketBAI** o **VERI\*FACTU**. Etendo incluye un asistente guiado que determina automáticamente qué sistema aplica a partir de tu territorio fiscal y tu volumen de facturación, con una alternativa manual para configurarlo tú mismo.
+El **sistema fiscal** es el que envía tus facturas a Hacienda: **SII**, **TicketBAI** o **VERI\*FACTU**, según el territorio en el que opera tu organización. Actívalo antes de empezar a emitir facturas, para que se envíen desde la primera. Etendo incluye un asistente guiado que determina automáticamente qué sistema aplica a partir de tu territorio fiscal y tu volumen de facturación, con una alternativa manual para configurarlo tú mismo.
 
 ## Cómo Activar el Sistema Fiscal (Asistente Guiado)
 
@@ -20,7 +20,7 @@ Antes de poder facturar, cada organización debe activar el **sistema fiscal** q
 
     <figure markdown="span">
       ![Paso 1 del asistente de Configuración Fiscal, con los territorios agrupados por sistema fiscal](assets/como-activar-tu-sistema-fiscal-1.png)
-      <figcaption>Paso 1: los territorios se agrupan según el sistema fiscal que les corresponde (SII para Navarra; TicketBAI o SII + TicketBAI para Álava, Vizcaya y Guipúzcoa; SII o VERI*FACTU para España / Baleares y Canarias (IGIC); solo VERI*FACTU para Ceuta / Melilla (IPSI)).</figcaption>
+      <figcaption>Paso 1: los territorios se agrupan según el sistema fiscal que les corresponde: SII para Navarra; TicketBAI o SII + TicketBAI para Álava, Vizcaya y Guipúzcoa; SII o VERI\*FACTU para España / Baleares y Canarias (IGIC). Ceuta / Melilla (IPSI) aparece en este último grupo, pero su única opción es VERI\*FACTU.</figcaption>
     </figure>
 
 3. **Paso 2 — Detalles:** el asistente hace preguntas adicionales según el territorio elegido. Para **España / Baleares** y **Canarias (IGIC)**, primero pregunta si estás obligado al SII:
@@ -34,8 +34,10 @@ Antes de poder facturar, cada organización debe activar el **sistema fiscal** q
 
     <figure markdown="span">
       ![Comparación entre VERI*FACTU y SII voluntario](assets/como-activar-tu-sistema-fiscal-3.png)
-      <figcaption>VERI*FACTU: tu software genera y remite automáticamente los registros de facturación. SII voluntario: envías tú los registros a la AEAT en un plazo de 4 días y te exonera de los modelos 347 y 390.</figcaption>
+      <figcaption>VERI\*FACTU: cada factura se registra y se envía a Hacienda al emitirla. SII voluntario: los registros llegan a la AEAT en un plazo de 4 días y te exonera de los modelos 347 y 390.</figcaption>
     </figure>
+
+    Aunque la pantalla diga que con el SII voluntario envías tú los registros, no tienes que enviarlos a mano: Etendo programa un envío automático dos veces al día. Ver [Cómo se envían tus facturas](../sii/sii.md#como-se-envian-tus-facturas).
 
     !!! warning "Son excluyentes"
         Si te acoges al SII, ya sea de forma obligatoria o voluntaria, quedas fuera del ámbito de VERI\*FACTU.
@@ -49,11 +51,14 @@ Antes de poder facturar, cada organización debe activar el **sistema fiscal** q
       <figcaption>Resumen final: territorio, Hacienda y sistema fiscal que se va a activar.</figcaption>
     </figure>
 
-5. Haz clic en **Confirmar**. Se abre la configuración de tu sistema fiscal, donde puedes completar sus detalles operativos (por ejemplo, las autorizaciones AEAT del SII o el envío automático de TicketBAI).
-6. Haz clic en **Guardar** para terminar de activarlo. Ver [SII](../sii/sii.md#detalles-operativos), [TicketBAI](../ticketbai/ticketbai.md#detalles-operativos) y [VERI\*FACTU](../verifactu/verifactu.md#detalles-operativos).
+5. Haz clic en **Confirmar**. En ese momento el sistema fiscal queda activado.
+6. Se abre la configuración de tu sistema fiscal. Completa sus detalles operativos (por ejemplo, las autorizaciones AEAT del SII o el envío automático de TicketBAI) y haz clic en **Guardar**. Si haces clic en **Cancelar**, el sistema sigue activo y puedes completar los detalles más tarde. Ver [SII](../sii/sii.md#detalles-operativos), [TicketBAI](../ticketbai/ticketbai.md#detalles-operativos) y [VERI\*FACTU](../verifactu/verifactu.md#detalles-operativos).
 
 !!! tip "Territorios forales"
     Para **Navarra**, el sistema fiscal es siempre **SII** y el asistente salta directo del paso 1 al paso 3 (confirmar), sin preguntas adicionales. Para **Álava, Vizcaya y Guipúzcoa**, el paso 2 pregunta "¿También debes declarar por SII?", con las opciones **Solo TicketBAI** o **TicketBAI + SII**, y el resultado es **TicketBAI**, combinado o no con SII.
+
+!!! info "Si omites el asistente"
+    El asistente tiene un botón **Omitir**. Puedes usarlo y facturar sin un sistema fiscal activo, pero esas facturas no se envían a Hacienda: los sistemas fiscales solo envían las facturas creadas después de activarlos.
 
 ## Cómo Configurarlo Manualmente
 
@@ -68,10 +73,10 @@ Si prefieres elegir el sistema fiscal tú mismo, sin responder a las preguntas d
 
 Una vez confirmado, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** deja de mostrar el asistente y pasa a mostrar la configuración de tu sistema activo. La pantalla tiene:
 
-- **Una pestaña por sistema** (por ejemplo, **SII** y **TicketBAI**) con sus detalles operativos y el **Certificado digital**. Si solo tienes un sistema, como VERI\*FACTU, ves directamente su sección. Ver [SII](../sii/sii.md#detalles-operativos), [TicketBAI](../ticketbai/ticketbai.md#detalles-operativos) y [VERI\*FACTU](../verifactu/verifactu.md#detalles-operativos).
-- **El panel Estado**, a la derecha: resume el sistema activo y si está en **Producción**, el territorio fiscal, la Hacienda, si la operativa nacional (SII) está activa, la validez del certificado y la fecha de activación.
+- **Los detalles operativos** de tu sistema y el **Certificado digital**. Si tienes **SII + TicketBAI**, aparecen en dos pestañas, **SII** y **TicketBAI**. Con cualquier otro sistema, incluido el SII solo, ves directamente su sección. Ver [SII](../sii/sii.md#detalles-operativos), [TicketBAI](../ticketbai/ticketbai.md#detalles-operativos) y [VERI\*FACTU](../verifactu/verifactu.md#detalles-operativos).
+- **El panel Estado**, a la derecha: resume el sistema activo y si envía en **Producción** o en **Sandbox · pruebas**, el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. En Álava, Vizcaya y Guipúzcoa muestra además la fila **Operativa nacional (SII)**.
 - **Guardar**, que solo se habilita cuando cambias algún dato.
-- **Cambiar SIF** (SIF: Sistema de Información Fiscal), en el menú **⋮** junto a Guardar, para volver a elegir el sistema fiscal (ver [Cambiar de sistema fiscal](#cambiar-de-sistema-fiscal)).
+- **El menú ⋮**, junto a Guardar, con **Cambiar SIF** (SIF: Sistema de Información Fiscal) para volver a elegir el sistema fiscal (ver [Cambiar de sistema fiscal](#cambiar-de-sistema-fiscal)). Si tienes solo TicketBAI, el menú tiene además **Añadir SII** (ver [Añadir el SII a TicketBAI](#anadir-el-sii-a-ticketbai)).
 
 Con un sistema fiscal configurado, la ventana **Organización** muestra además la sección **Certificado digital** (ver [Cómo gestionar tu organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#secciones-fiscales)).
 
@@ -80,7 +85,12 @@ Con un sistema fiscal configurado, la ventana **Organización** muestra además 
 
 ## Cambiar de Sistema Fiscal
 
-Si tu situación cambia (por ejemplo, pasas a estar obligado al SII o trasladas tu domicilio fiscal), puedes elegir otro sistema fiscal:
+Si tu situación cambia (por ejemplo, pasas a estar obligado al SII o trasladas tu domicilio fiscal), puedes elegir otro sistema fiscal.
+
+!!! warning "Si usas TicketBAI y pasas a estar obligado al SII"
+    No uses **Cambiar SIF**: desactivaría TicketBAI, que no puedes dejar mientras dure la obligación foral. Usa **Añadir SII** (ver [Añadir el SII a TicketBAI](#anadir-el-sii-a-ticketbai)).
+
+Para cambiar de sistema:
 
 1. En **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, haz clic en el menú **⋮** junto a **Guardar** y elige **Cambiar SIF**.
 2. Lee la ventana **Cambiar sistema de facturación (SIF)**. Te explica qué pasa con tu sistema actual y te recuerda tus **Obligaciones de permanencia**.
@@ -97,6 +107,15 @@ Al desactivar tu sistema actual, Etendo conserva su configuración como registro
 
 !!! warning "Revisa tus obligaciones de permanencia antes de cambiar"
     Algunos sistemas no se pueden abandonar en cualquier momento. Por ejemplo, si te acogiste al SII de forma voluntaria, tienes que mantenerlo al menos un año natural, y TicketBAI solo se deja cuando termina la obligación foral. Si tienes dudas, consúltalo con tu asesor antes de hacer el cambio.
+
+## Añadir el SII a TicketBAI
+
+Si tu organización está en Álava, Vizcaya o Guipúzcoa, usa TicketBAI y pasa a estar obligada al SII, suma el SII sin dejar TicketBAI:
+
+1. En **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, haz clic en el menú **⋮** junto a **Guardar** y elige **Añadir SII**.
+2. Completa los detalles operativos del SII y haz clic en **Guardar**.
+
+A partir de ahí tienes **SII + TicketBAI**, con una pestaña para cada sistema. Ver [SII](../sii/sii.md#detalles-operativos).
 
 ## Artículos Relacionados
 

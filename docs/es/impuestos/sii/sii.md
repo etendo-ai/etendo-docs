@@ -55,7 +55,7 @@ Si no estás en ninguno de estos supuestos, puedes elegir el SII de forma **volu
       <figcaption>Resumen de confirmación: territorio España / Baleares, Hacienda Régimen general · AEAT y sistema fiscal SII - Suministro Inmediato de Información.</figcaption>
     </figure>
 
-5. Se abre la configuración del SII. Haz clic en **Guardar** para terminar de activarlo.
+5. Con eso, el SII ya queda activado. Se abre su configuración: completa los detalles y haz clic en **Guardar**. Si haces clic en **Cancelar**, el SII sigue activo y puedes completar los detalles más tarde.
 
 ## Detalles Operativos
 

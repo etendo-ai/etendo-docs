@@ -49,7 +49,7 @@ Lo que sí depende de tu situación es si además tienes que declarar por el [SI
       <figcaption>Resumen de confirmación: territorio, Hacienda Foral y sistema fiscal que se va a activar.</figcaption>
     </figure>
 
-5. Se abre la configuración de tu sistema fiscal. Espera unos segundos a que aparezca el certificado digital y haz clic en **Guardar** para terminar de activarlo.
+5. Con eso, TicketBAI ya queda activado. Se abre su configuración: espera unos segundos a que aparezca el certificado digital, completa los detalles y haz clic en **Guardar**. Si haces clic en **Cancelar**, TicketBAI sigue activo y puedes completar los detalles más tarde.
 
 ## Detalles Operativos
 
@@ -151,7 +151,7 @@ Si tienes dudas sobre qué código usar, consúltalo con tu asesor.
     Para enviar rectificativas a TicketBAI, el prefijo de la secuencia del documento tiene que tener como máximo 20 caracteres, y solo puede contener letras mayúsculas sin tilde (sin I, O, Y, W ni Ñ), números y guion medio. Si no cumple estas reglas, Etendo muestra un error al confirmar la rectificativa.
 
 !!! tip "Si necesitas cambiar de sistema"
-    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF** (SIF: Sistema de Información Fiscal). Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF** (SIF: Sistema de Información Fiscal). Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Si lo que pasa es que ahora estás obligado al SII, no cambies de sistema: usa **Añadir SII** en el mismo menú. Ver [Añadir el SII a TicketBAI](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#anadir-el-sii-a-ticketbai).
 
 ## Artículos Relacionados
 
