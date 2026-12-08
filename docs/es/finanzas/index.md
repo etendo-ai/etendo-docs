@@ -133,3 +133,17 @@ Tus cuentas de banco, tarjeta y caja, los cobros, los pagos, la conciliación ba
     [:octicons-arrow-right-24: Leer más](como-crear-y-ejecutar-un-plan-de-amortizacion/como-crear-y-ejecutar-un-plan-de-amortizacion.md)
 
 </div>
+
+## Informes
+
+<div class="grid cards" markdown>
+
+-   :material-chart-box-outline:{ .lg .middle } **Cómo consultar los informes financieros**
+
+    ---
+
+    Consulta pérdidas y ganancias, balances, libro mayor y diario de asientos, filtra al momento y baja hasta el documento de cada importe. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](como-consultar-los-informes-financieros/como-consultar-los-informes-financieros.md)
+
+</div>
