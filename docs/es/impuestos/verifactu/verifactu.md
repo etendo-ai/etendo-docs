@@ -109,7 +109,7 @@ No tienes que enviar nada a mano. Así funciona:
 3. Hacienda responde y la factura cambia de estado. Lo ves en la columna **Estado VERI\*FACTU** de la lista de [facturas de venta](../../comercial/ventas/gestionar-tus-facturas-de-venta/gestionar-tus-facturas-de-venta.md) y en el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu).
 
 !!! warning "Una factura confirmada ya no se puede modificar ni anular"
-    Al confirmarla, la factura ya forma parte de tu registro de facturación. Con VERI\*FACTU no se puede anular. Si detectas un error después, corrígelo con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). Al crearla, en el paso **SIF** tienes que elegir un código de rectificativa, de R1 a R5.
+    Al confirmarla, la factura ya forma parte de tu registro de facturación. Con VERI\*FACTU no se puede anular. Si detectas un error después, corrígelo con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). Al crearla, en el paso **SIF** (Sistema de Información Fiscal) tienes que elegir un código de rectificativa, de R1 a R5.
 
 ### Qué Significa Cada Estado
 

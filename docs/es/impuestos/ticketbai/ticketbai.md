@@ -134,7 +134,7 @@ Si necesitas más detalle sobre un aviso o un error, consulta la [guía de corre
 
 ### Corregir una Factura con una Rectificativa
 
-Cuando corriges una factura enviada a TicketBAI, la [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md) tiene que indicar por qué la rectificas. Elige el motivo en el campo **Código de Factura Rectificativa** de su pestaña **SIF**. Al crear la rectificativa, lo eliges en el paso **Datos fiscales**. Sin este código, la rectificativa no se puede confirmar:
+Cuando corriges una factura enviada a TicketBAI, la [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md) tiene que indicar por qué la rectificas. Elige el motivo en el campo **Código de Factura Rectificativa** de su pestaña **SIF**. Al crear la rectificativa, lo eliges en el paso **SIF** (Sistema de Información Fiscal). Sin este código, la rectificativa no se puede confirmar:
 
 | Código | Cuándo se usa |
 |---|---|
