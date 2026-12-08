@@ -14,7 +14,7 @@ tags:
 Con **TicketBAI**, cada factura que emites lleva un código TicketBAI y un código QR, y Etendo envía sus datos a la Hacienda Foral de tu territorio. Así tu cliente puede comprobar que la factura está declarada. Es el sistema que te corresponde si tu domicilio fiscal está en **Álava**, **Vizcaya** o **Guipúzcoa**.
 
 !!! tip "¿No sabes qué sistema te corresponde?"
-    Este artículo asume que ya sabes que TicketBAI es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md), que te guía según tu territorio.
+    Este artículo asume que ya sabes que TicketBAI es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md), que te guía según tu territorio.
 
 ## Cuándo Aplica TicketBAI
 
@@ -151,11 +151,11 @@ Si tienes dudas sobre qué código usar, consúltalo con tu asesor.
     Para enviar rectificativas a TicketBAI, el prefijo de la secuencia del documento tiene que tener como máximo 20 caracteres, y solo puede contener letras mayúsculas sin tilde (sin I, O, Y, W ni Ñ), números y guion medio. Si no cumple estas reglas, Etendo muestra un error al confirmar la rectificativa.
 
 !!! tip "Si necesitas cambiar de sistema"
-    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF** (SIF: Sistema de Información Fiscal). Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF** (SIF: Sistema de Información Fiscal). Ten en cuenta que TicketBAI solo se puede dejar cuando termina la obligación foral. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 
-- [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+- [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 - [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)
 - [SII](../sii/sii.md)
 

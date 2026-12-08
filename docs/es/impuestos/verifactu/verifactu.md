@@ -11,10 +11,10 @@ tags:
 
 # VERI\*FACTU
 
-Con **VERI\*FACTU**, cada factura que emites en Etendo queda registrada y llega a Hacienda sola, sin que tengas que enviarla tú. Es la alternativa al SII si no estás obligado a él y tu domicilio fiscal está en **España / Baleares** o **Canarias (IGIC)**. Si tu domicilio fiscal está en **Ceuta / Melilla (IPSI)**, es la única opción: [te explicamos por qué](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+Con **VERI\*FACTU**, cada factura que emites en Etendo queda registrada y llega a Hacienda sola, sin que tengas que enviarla tú. Es la alternativa al SII si no estás obligado a él y tu domicilio fiscal está en **España / Baleares** o **Canarias (IGIC)**. Si tu domicilio fiscal está en **Ceuta / Melilla (IPSI)**, es la única opción: [te explicamos por qué](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 !!! tip "¿No sabes qué sistema te corresponde?"
-    Este artículo asume que ya sabes que VERI\*FACTU es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md), que te guía según tu territorio.
+    Este artículo asume que ya sabes que VERI\*FACTU es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md), que te guía según tu territorio.
 
 !!! info "Para tu asesor"
     VERI\*FACTU es el sistema de verificación de facturas de la AEAT. Por cada factura, Etendo genera un registro de alta, o de anulación si la anulas, con su huella (*hash*) y un código QR. Después remite esos registros a la AEAT de forma automática y continuada.
@@ -36,7 +36,7 @@ Si **no estás obligado al SII**, el asistente de Configuración Fiscal te deja 
     - Ya no tienes que presentar el modelo 347, la declaración anual de tus operaciones con clientes y proveedores, ni el modelo 390, el resumen anual del IVA.
 
 !!! warning "Son excluyentes"
-    Si te acoges al SII, ya sea de forma obligatoria o voluntaria, quedas fuera del ámbito de VERI\*FACTU: son [excluyentes](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+    Si te acoges al SII, ya sea de forma obligatoria o voluntaria, quedas fuera del ámbito de VERI\*FACTU: son [excluyentes](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 ## Cómo Activarlo
 
@@ -68,7 +68,7 @@ Con VERI\*FACTU activo, **[Impuestos > Configuración Fiscal](https://app.etendo
 
 El panel **Estado** te confirma que VERI\*FACTU está activo y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación.
 
-Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu). Si quieres conocer el resto de la pantalla, consulta [Después de activarlo](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#despues-de-activarlo).
+Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu). Si quieres conocer el resto de la pantalla, consulta [Después de activarlo](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#despues-de-activarlo).
 
 ## Antes de Facturar: Completa la Clave de tus Impuestos
 
@@ -126,11 +126,11 @@ Para que Etendo la vuelva a enviar:
 **Resolver Error** solo sirve para las facturas en estado **Inválido**. Una factura en estado **Rechazado** ya llegó a Hacienda y no se puede volver a enviar: la única forma de corregirla es con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md).
 
 !!! tip "Si necesitas cambiar de sistema"
-    Si más adelante pasas a estar obligado al SII, puedes cambiar de sistema desde el menú **⋮** de Configuración Fiscal. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
+    Si más adelante pasas a estar obligado al SII, puedes cambiar de sistema desde el menú **⋮** de Configuración Fiscal. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 
-- [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+- [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 - [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)
 - [Glosario de Impuestos](../glosario-de-impuestos/glosario-de-impuestos.md)
 

@@ -21,7 +21,7 @@ Si tu organización todavía no tiene un sistema fiscal configurado, el Monitor 
   <figcaption>Sin un sistema fiscal activo, el Monitor Fiscal no puede mostrar el estado de tus facturas.</figcaption>
 </figure>
 
-Haz clic en **Configurar sistema fiscal** para ir a Configuración Fiscal y activar SII, TicketBAI o VERI\*FACTU. Ver [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+Haz clic en **Configurar sistema fiscal** para ir a Configuración Fiscal y activar SII, TicketBAI o VERI\*FACTU. Ver [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 ## Con un Sistema Fiscal Activo
 
@@ -103,7 +103,7 @@ Si no quieres esperar al envío automático, puedes enviar una factura a mano de
 
 ## Artículos Relacionados
 
-- [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+- [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 - [SII](../sii/sii.md)
 - [VERI\*FACTU](../verifactu/verifactu.md)
 

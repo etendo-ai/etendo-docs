@@ -19,21 +19,21 @@ Antes de poder facturar, cada organización debe activar el **sistema fiscal** q
 2. **Paso 1 — Territorio:** selecciona el territorio fiscal en el que opera tu organización.
 
     <figure markdown="span">
-      ![Paso 1 del asistente de Configuración Fiscal, con los territorios agrupados por sistema fiscal](assets/como-activar-un-modelo-tributario-1.png)
+      ![Paso 1 del asistente de Configuración Fiscal, con los territorios agrupados por sistema fiscal](assets/como-activar-tu-sistema-fiscal-1.png)
       <figcaption>Paso 1: los territorios se agrupan según el sistema fiscal que les corresponde (SII para Navarra; TicketBAI o SII + TicketBAI para Álava, Vizcaya y Guipúzcoa; SII o VERI*FACTU para España / Baleares y Canarias (IGIC); solo VERI*FACTU para Ceuta / Melilla (IPSI)).</figcaption>
     </figure>
 
 3. **Paso 2 — Detalles:** el asistente hace preguntas adicionales según el territorio elegido. Para **España / Baleares** y **Canarias (IGIC)**, primero pregunta si estás obligado al SII:
 
     <figure markdown="span">
-      ![Pregunta sobre la obligatoriedad del SII](assets/como-activar-un-modelo-tributario-2.png)
+      ![Pregunta sobre la obligatoriedad del SII](assets/como-activar-tu-sistema-fiscal-2.png)
       <figcaption>El SII es obligatorio para Grandes Empresas (más de 6.010.121,04 € de volumen de operaciones en el año anterior), grupos de IVA e inscritos en REDEME.</figcaption>
     </figure>
 
     Si no estás obligado, el asistente te deja elegir entre **VERI\*FACTU** y **SII voluntario**:
 
     <figure markdown="span">
-      ![Comparación entre VERI*FACTU y SII voluntario](assets/como-activar-un-modelo-tributario-3.png)
+      ![Comparación entre VERI*FACTU y SII voluntario](assets/como-activar-tu-sistema-fiscal-3.png)
       <figcaption>VERI*FACTU: tu software genera y remite automáticamente los registros de facturación. SII voluntario: envías tú los registros a la AEAT en un plazo de 4 días y te exonera de los modelos 347 y 390.</figcaption>
     </figure>
 
@@ -45,7 +45,7 @@ Antes de poder facturar, cada organización debe activar el **sistema fiscal** q
 4. **Paso 3 — Confirmar:** revisa el territorio, la Hacienda y el sistema fiscal resultante antes de continuar.
 
     <figure markdown="span">
-      ![Paso 3 de confirmación con el resumen de la configuración](assets/como-activar-un-modelo-tributario-4.png)
+      ![Paso 3 de confirmación con el resumen de la configuración](assets/como-activar-tu-sistema-fiscal-4.png)
       <figcaption>Resumen final: territorio, Hacienda y sistema fiscal que se va a activar.</figcaption>
     </figure>
 
@@ -86,7 +86,7 @@ Si tu situación cambia (por ejemplo, pasas a estar obligado al SII o trasladas 
 2. Lee la ventana **Cambiar sistema de facturación (SIF)**. Te explica qué pasa con tu sistema actual y te recuerda tus **Obligaciones de permanencia**.
 
     <figure markdown="span">
-      ![Ventana Cambiar sistema de facturación (SIF) con el aviso de Obligaciones de permanencia y los botones Cancelar y Desactivar y cambiar](assets/como-activar-un-modelo-tributario-5.png)
+      ![Ventana Cambiar sistema de facturación (SIF) con el aviso de Obligaciones de permanencia y los botones Cancelar y Desactivar y cambiar](assets/como-activar-tu-sistema-fiscal-5.png)
       <figcaption>La ventana te recuerda las obligaciones de permanencia del sistema que tienes activo antes de desactivarlo.</figcaption>
     </figure>
 

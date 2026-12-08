@@ -179,7 +179,7 @@ plugins:
                 - impuestos/index.md
                 - ¿Qué puedes hacer en Impuestos?: impuestos/que-puedes-hacer-en-impuestos/que-puedes-hacer-en-impuestos.md
                 - Glosario de Impuestos: impuestos/glosario-de-impuestos/glosario-de-impuestos.md
-                - Cómo Activar tu Sistema Fiscal: impuestos/como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md
+                - Cómo Activar tu Sistema Fiscal: impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md
                 - Tipos de Impuestos y sus Porcentajes: impuestos/tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md
                 - SII: impuestos/sii/sii.md
                 - TicketBAI: impuestos/ticketbai/ticketbai.md
@@ -214,6 +214,8 @@ plugins:
   - social
   - redirects:
       redirect_maps:
+        # Renombrado en ETP-6430: el artículo explica el sistema fiscal, no un modelo tributario
+        impuestos/como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md: https://help.etendo.ai/impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal/
         # Renombrado en ETP-6582: título «Tu asistente ValerIA»
         es/primeros-pasos/que-es-valeria/que-es-valeria.md: es/primeros-pasos/tu-asistente-valeria/tu-asistente-valeria.md
         primeros-pasos/que-es-valeria/que-es-valeria.md: primeros-pasos/tu-asistente-valeria/tu-asistente-valeria.md

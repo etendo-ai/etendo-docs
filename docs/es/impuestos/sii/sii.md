@@ -11,10 +11,10 @@ tags:
 
 # SII
 
-Con el **SII** (Suministro Inmediato de Información), Etendo envía los datos de tus facturas a Hacienda poco después de emitirlas o recibirlas, para que la administración tributaria los tenga casi al momento. Es el sistema obligatorio para las empresas grandes y una opción voluntaria para el resto. Si tu domicilio fiscal está en **Navarra**, es el sistema que te corresponde siempre, con la Hacienda Foral de Navarra. Si está en **Ceuta / Melilla (IPSI)**, no puedes elegirlo: [te explicamos por qué](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+Con el **SII** (Suministro Inmediato de Información), Etendo envía los datos de tus facturas a Hacienda poco después de emitirlas o recibirlas, para que la administración tributaria los tenga casi al momento. Es el sistema obligatorio para las empresas grandes y una opción voluntaria para el resto. Si tu domicilio fiscal está en **Navarra**, es el sistema que te corresponde siempre, con la Hacienda Foral de Navarra. Si está en **Ceuta / Melilla (IPSI)**, no puedes elegirlo: [te explicamos por qué](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 !!! tip "¿No sabes qué sistema te corresponde?"
-    Este artículo asume que ya sabes que el SII es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md), que te guía según tu territorio.
+    Este artículo asume que ya sabes que el SII es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md), que te guía según tu territorio.
 
 ## Cuándo Aplica el SII
 
@@ -32,7 +32,7 @@ El SII es **obligatorio** si cumples alguno de estos supuestos:
 Si no estás en ninguno de estos supuestos, puedes elegir el SII de forma **voluntaria**, como alternativa a [VERI\*FACTU](../verifactu/verifactu.md). Si tu domicilio fiscal está en **Navarra**, el SII es siempre tu sistema, sin importar estos supuestos.
 
 !!! warning "Excluye VERI\*FACTU"
-    Acogerte al SII, ya sea de forma obligatoria o voluntaria, te deja fuera del ámbito de VERI\*FACTU: son [excluyentes](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+    Acogerte al SII, ya sea de forma obligatoria o voluntaria, te deja fuera del ámbito de VERI\*FACTU: son [excluyentes](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 ## Cómo Activarlo
 
@@ -157,11 +157,11 @@ Si marcas **Autorización** sin haber configurado el número, Etendo te muestra 
     Antes de enviar la primera factura emitida con la autorización, hay que presentar a Hacienda una copia de la autorización. Cada autorización tiene su propio número de registro, y Etendo guarda uno solo por organización.
 
 !!! tip "Si necesitas cambiar de sistema"
-    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF**. Si te acogiste al SII de forma voluntaria, recuerda que tienes que mantenerlo al menos un año natural. Ver [Cambiar de sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md#cambiar-de-sistema-fiscal).
+    El menú **⋮** de Configuración Fiscal tiene la opción **Cambiar SIF**. Si te acogiste al SII de forma voluntaria, recuerda que tienes que mantenerlo al menos un año natural. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 
-- [Cómo Activar tu Sistema Fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+- [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 - [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)
 - [Modelo 303](../modelo-303/modelo-303.md)
 

@@ -42,7 +42,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     Activa el sistema fiscal (SII, TicketBAI o VERI*FACTU) que corresponde a tu organización.
 
-    [:octicons-arrow-right-24: Leer más](como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+    [:octicons-arrow-right-24: Leer más](como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 
 -   :material-percent-outline:{ .lg .middle } **Tipos de Impuestos y sus Porcentajes**
 

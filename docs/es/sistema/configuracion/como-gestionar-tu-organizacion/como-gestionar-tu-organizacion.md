@@ -152,7 +152,7 @@ Apenas modificas uno de estos últimos campos, aparece al pie de la pantalla una
 
 - [Cómo crear tu cuenta](../../../primeros-pasos/como-crear-tu-cuenta/como-crear-tu-cuenta.md) — el registro inicial en el que completas por primera vez estos mismos datos.
 - [Modelo 303](../../../impuestos/modelo-303/modelo-303.md) — el modelo que hace aparecer las secciones Certificado digital y Actividades del IAE.
-- [Cómo Activar tu Sistema Fiscal](../../../impuestos/como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md) — configura el sistema fiscal (SII, TicketBAI o VERI\*FACTU) que hace aparecer la sección Certificado digital.
+- [Cómo Activar tu Sistema Fiscal](../../../impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md) — configura el sistema fiscal (SII, TicketBAI o VERI\*FACTU) que hace aparecer la sección Certificado digital.
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.
