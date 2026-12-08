@@ -17,7 +17,7 @@ Con **VERI\*FACTU**, cada factura que emites en Etendo queda registrada y llega 
     Este artículo asume que ya sabes que VERI\*FACTU es tu sistema fiscal. Si todavía no lo activaste, empieza por [Cómo Activar tu Sistema Fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md), que te guía según tu territorio.
 
 !!! info "Para tu asesor"
-    VERI\*FACTU es el sistema de verificación de facturas de la AEAT. Por cada factura, Etendo genera un registro de alta, o de anulación si la anulas, con su huella (*hash*) y un código QR. Después remite esos registros a la AEAT de forma automática y continuada.
+    VERI\*FACTU es el sistema de verificación de facturas de la AEAT. Por cada factura, Etendo genera un registro de alta con su huella (*hash*) y un código QR. Después remite esos registros a la AEAT de forma automática y continuada.
 
 ## Cuándo Elegir VERI\*FACTU
 
@@ -61,10 +61,10 @@ Si **no estás obligado al SII**, el asistente de Configuración Fiscal te deja 
   <figcaption>Con VERI*FACTU activo, ves el impuesto de aplicación y el certificado digital. A la derecha, el panel Estado confirma que el sistema está activo.</figcaption>
 </figure>
 
-Con VERI\*FACTU activo, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** muestra la sección **VERI\*FACTU** y, a la derecha, el panel **Estado**. Aquí no tienes que completar nada más. Antes de tu primera factura, revisa la clave de tus impuestos ([ver abajo](#antes-de-facturar-completa-la-clave-de-tus-impuestos)):
+Con VERI\*FACTU activo, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** muestra la sección **VERI\*FACTU** y, a la derecha, el panel **Estado**. Si ya subiste el certificado digital, aquí no tienes que completar nada más. Antes de tu primera factura, revisa la clave de tus impuestos ([ver abajo](#antes-de-facturar-completa-la-clave-de-tus-impuestos)):
 
 - **Impuesto de aplicación** — el impuesto que se aplica a tus facturas, por ejemplo `IVA`. Se completa solo al confirmar el sistema y no se puede cambiar desde aquí.
-- **Certificado digital** — el certificado con el que Etendo se identifica ante Hacienda al enviar tus registros. Muestra hasta cuándo es válido y un botón **Reemplazar** para cambiarlo cuando venza. Es el mismo que ves en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
+- **Certificado digital** — el certificado con el que Etendo se identifica ante Hacienda al enviar tus registros. Muestra hasta cuándo es válido y un botón **Reemplazar** para cambiarlo cuando venza. Sin certificado, ningún envío llega a Hacienda: cada factura termina en estado **Inválido** después de 3 intentos. Es el mismo que ves en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital).
 
 El panel **Estado** te confirma que VERI\*FACTU está activo y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación.
 
@@ -77,15 +77,21 @@ Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revi
   <figcaption>Si a un impuesto le falta su clave, la completas desde la propia factura. Se aplica a todas las facturas que usen ese impuesto.</figcaption>
 </figure>
 
-Para enviar tus facturas, VERI\*FACTU necesita saber cómo se declara cada impuesto que usas en ellas. Eso se indica con la clave **Verifactu - Régimen Especial IVA** de cada impuesto. Para una venta habitual es *01 - Operación de régimen general*. Si tu asesor te indica otra, usa la que te diga.
+Para enviar tus facturas, VERI\*FACTU necesita saber cómo se declara cada impuesto que usas en ellas. Eso se indica con la clave de régimen especial de cada impuesto, que depende de tu territorio:
+
+- **España / Baleares:** **Verifactu - Régimen Especial IVA**.
+- **Canarias (IGIC):** el campo equivalente de IGIC.
+- **Ceuta / Melilla (IPSI):** el campo equivalente de IPSI.
+
+Para una venta habitual, la clave es *01 - Operación de régimen general*. Si tu asesor te indica otra, usa la que te diga. Si el impuesto es exento o no sujeto, además tienes que completar **Causa de Exención** o **Causa de No Sujeción**.
 
 Puedes completar la clave de dos formas:
 
-- **Todos los impuestos a la vez, al activar VERI\*FACTU** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave en **Verifactu - Régimen Especial IVA**. Así no te encuentras ningún aviso al facturar.
+- **Todos los impuestos a la vez, al activar VERI\*FACTU** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave. Así no te encuentras ningún aviso al facturar.
 - **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**.
 
 !!! warning "Sin la clave, la factura no se puede confirmar"
-    Si confirmas una factura con un impuesto sin clave, Etendo muestra el mensaje *"Complete el campo de Clave Régimen Especial IVA para el impuesto…"* y la factura se queda en borrador hasta que completes la clave.
+    Si confirmas una factura con un impuesto sin clave, Etendo muestra un mensaje que te pide completarla (con IVA, *"Complete el campo de Clave Régimen Especial IVA para el impuesto…"*). La factura vuelve a borrador y aparece como **Inválido** en la lista de facturas y en el Monitor Fiscal hasta que completes la clave y la confirmes. Los pedidos de venta también validan estas claves.
 
 ## Cómo se Envían tus Facturas
 
@@ -94,39 +100,45 @@ Puedes completar la clave de dos formas:
   <figcaption>En la lista de facturas de venta, la columna Estado VERI*FACTU te dice en qué punto está cada factura.</figcaption>
 </figure>
 
+Etendo envía las facturas de venta que confirmas después de activar VERI\*FACTU. Las anteriores no se envían y en la columna **Estado VERI\*FACTU** muestran un guion (—). Las facturas de compra y las emitidas con otro sistema de facturación no se envían nunca.
+
 No tienes que enviar nada a mano. Así funciona:
 
 1. Cuando confirmas una factura de venta, Etendo genera su registro de facturación, el resumen de la factura que exige Hacienda, y la deja pendiente de envío.
-2. Etendo envía a Hacienda las facturas pendientes de forma automática, en ciclos de 60 segundos como máximo.
+2. Etendo envía a Hacienda las facturas pendientes de forma automática, en ciclos. Normalmente cada ciclo dura 60 segundos, pero Hacienda puede pedir en cada respuesta que se espere más. Si acabas de activar VERI\*FACTU, la primera factura puede tardar hasta 5 minutos en enviarse.
 3. Hacienda responde y la factura cambia de estado. Lo ves en la columna **Estado VERI\*FACTU** de la lista de [facturas de venta](../../comercial/ventas/gestionar-tus-facturas-de-venta/gestionar-tus-facturas-de-venta.md) y en el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu).
 
-!!! warning "Una factura confirmada ya no se puede modificar"
-    Al confirmarla, la factura ya forma parte de tu registro de facturación. Si detectas un error después, corrígelo con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md).
+!!! warning "Una factura confirmada ya no se puede modificar ni anular"
+    Al confirmarla, la factura ya forma parte de tu registro de facturación. Con VERI\*FACTU no se puede anular. Si detectas un error después, corrígelo con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). Al crearla, en el paso **SIF** tienes que elegir un código de rectificativa, de R1 a R5.
 
 ### Qué Significa Cada Estado
 
 | Estado | Qué significa | Qué tienes que hacer |
 |---|---|---|
-| <span class="estado-sif estado-sif--neutral">Pendiente</span> | La factura todavía no se envió. | Nada: Etendo la envía en el próximo ciclo. |
+| <span class="estado-sif estado-sif--neutral">Pendiente</span> | La factura todavía no se envió. Los borradores también aparecen como Pendiente, pero no se envían hasta que los confirmes. | Nada: Etendo la envía en el próximo ciclo. Las pendientes no aparecen en el Monitor Fiscal, solo en la columna **Estado VERI\*FACTU** de la lista de facturas. |
 | <span class="estado-sif estado-sif--ok">Aceptado</span> | Hacienda aceptó la factura. | Nada. |
-| <span class="estado-sif estado-sif--aviso">Parcialmente aceptado</span> | Hacienda aceptó la factura, pero con un aviso. | Revisa el aviso en el Monitor Fiscal. Si no lo entiendes, consúltalo con tu asesor. |
+| <span class="estado-sif estado-sif--aviso">Parcialmente aceptado</span> | Hacienda aceptó la factura, pero con un aviso. | Revisa el aviso en el Monitor Fiscal. Cuando lo corrijas, márcala como subsanación para que Etendo la vuelva a enviar ([ver abajo](#si-hay-un-problema-con-el-envio)). Si no entiendes el aviso, consúltalo con tu asesor. |
 | <span class="estado-sif estado-sif--error">Rechazado</span> | La factura llegó a Hacienda, pero Hacienda no la aceptó. | Revisa el motivo en el Monitor Fiscal y corrige la factura con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md). |
-| <span class="estado-sif estado-sif--error">Inválido</span> | La factura no llegó a Hacienda: Etendo no pudo enviarla, por ejemplo porque Hacienda no respondió después de 3 intentos. | Cuando el problema esté resuelto, vuelve a enviarla desde el Monitor Fiscal ([ver abajo](#si-hay-un-problema-con-el-envio)). |
+| <span class="estado-sif estado-sif--error">Inválido</span> | La factura no llegó a Hacienda: Etendo no pudo generar su registro (por ejemplo, porque falta una clave) o no pudo enviarla después de 3 intentos. | Cuando el problema esté resuelto, vuelve a enviarla desde el Monitor Fiscal ([ver abajo](#si-hay-un-problema-con-el-envio)). |
 
 ### Si Hay un Problema con el Envío
 
-Si Etendo no consigue enviar una factura, por ejemplo porque Hacienda no responde, lo vuelve a intentar por su cuenta, hasta 3 veces. Si después de esos intentos sigue sin poder enviarla, la pasa al estado **Inválido** y la deja en la pestaña **Con problemas** del [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu).
+Si Etendo no consigue enviar una factura, por ejemplo porque Hacienda no responde, lo intenta hasta 3 veces en total. Si sigue sin poder enviarla, la pasa al estado **Inválido**. Si no puede generar el registro de la factura, por ejemplo porque falta una clave, la pasa a **Inválido** de inmediato, sin reintentos. En los dos casos, la deja en la pestaña **Con problemas** del [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#verifactu).
 
-Para que Etendo la vuelva a enviar:
+Para que Etendo vuelva a enviar una factura **Inválido** o **Parcialmente aceptado**:
 
 1. Revisa el **Motivo error** de la factura en el Monitor Fiscal. Si la causa está en tus datos, corrígela. Si fue un problema de conexión, espera a que se resuelva.
 2. Selecciona la factura con la casilla de la izquierda.
-3. Haz clic en **Resolver Error**. Etendo la vuelve a enviar en el siguiente ciclo.
+3. Haz clic en **Resolver Error** y elige la opción que corresponde:
+    - Para una factura **Inválido**, **Corregir factura**.
+    - Para una factura **Parcialmente aceptado**, **Marcar como subsanación**.
 
-**Resolver Error** solo sirve para las facturas en estado **Inválido**. Una factura en estado **Rechazado** ya llegó a Hacienda y no se puede volver a enviar: la única forma de corregirla es con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md).
+    Etendo la vuelve a enviar en el siguiente ciclo.
+
+Selecciona facturas de un solo tipo a la vez: si mezclas **Inválido** con **Parcialmente aceptado**, o incluyes alguna **Rechazado**, el botón se desactiva. Con una factura **Rechazado**, **Resolver Error** solo muestra información: ya llegó a Hacienda y no se puede volver a enviar. La única forma de corregirla es con una [factura rectificativa](../../comercial/ventas/crear-una-factura-rectificativa/crear-una-factura-rectificativa.md).
 
 !!! tip "Si necesitas cambiar de sistema"
-    Si más adelante pasas a estar obligado al SII, puedes cambiar de sistema desde el menú **⋮** de Configuración Fiscal. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
+    Si más adelante pasas a estar obligado al SII, puedes cambiar de sistema desde el menú **⋮** de Configuración Fiscal. Etendo no te deja cambiar mientras tengas facturas confirmadas pendientes de envío. Ten en cuenta también que, cuando VERI\*FACTU sea obligatorio, tendrás que mantenerlo hasta el 31 de diciembre del año en curso. Ver [Cambiar de sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md#cambiar-de-sistema-fiscal).
 
 ## Artículos Relacionados
 
