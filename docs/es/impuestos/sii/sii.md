@@ -70,11 +70,11 @@ Con el SII activo, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/f
 - **Certificado digital** — el certificado con el que Etendo se identifica ante Hacienda al enviar tus facturas. Muestra hasta cuándo es válido y un botón **Reemplazar** para cambiarlo cuando venza. Es el mismo certificado que ves en la pestaña **TicketBAI**, si la tienes, y en la sección **Certificado digital** de la ventana [Organización](../../sistema/configuracion/como-gestionar-tu-organizacion/como-gestionar-tu-organizacion.md#certificado-digital), y el que usa Etendo cuando presentas el [Modelo 303](../modelo-303/modelo-303.md) directamente desde Etendo.
 
 !!! info "Sin certificado no se envía nada"
-    Si no subiste un certificado digital, los envíos al [SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif) (Sistema de Información Fiscal) no se pueden completar (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)). Si tu cuenta está configurada para trabajar solo en modo prueba, puedes subir el certificado, pero Etendo no te deja activar el SII ni guardar su configuración.
+    Si no subiste un certificado digital, los envíos al [SIF](../glosario-de-impuestos/glosario-de-impuestos.md#sif) (Sistema de Información Fiscal) no se pueden completar (ver [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md)).
 
 Si a un cliente le emites normalmente un tipo de factura distinto, por ejemplo facturas simplificadas, puedes indicarlo en su ficha: dentro de **Valores por Defecto SIF**, activa **Clave por Defecto** y elige el tipo en **Clave tipo factura**. Así no tienes que cambiarlo en cada factura (ver [Gestionar tus contactos](../../comercial/contactos/gestionar-tus-contactos/gestionar-tus-contactos.md)).
 
-El panel **Estado** te confirma que el SII está activo, si envía en **Producción** o en **Sandbox · pruebas**, y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-sii).
+El panel **Estado** te confirma que el SII está activo en **Producción** y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-sii).
 
 ## Cómo se Envían tus Facturas
 

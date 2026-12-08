@@ -74,7 +74,7 @@ Si prefieres elegir el sistema fiscal tú mismo, sin responder a las preguntas d
 Una vez confirmado, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}** deja de mostrar el asistente y pasa a mostrar la configuración de tu sistema activo. La pantalla tiene:
 
 - **Los detalles operativos** de tu sistema y el **Certificado digital**. Si tienes **SII + TicketBAI**, aparecen en dos pestañas, **SII** y **TicketBAI**. Con cualquier otro sistema, incluido el SII solo, ves directamente su sección. Ver [SII](../sii/sii.md#detalles-operativos), [TicketBAI](../ticketbai/ticketbai.md#detalles-operativos) y [VERI\*FACTU](../verifactu/verifactu.md#detalles-operativos).
-- **El panel Estado**, a la derecha: resume el sistema activo y si envía en **Producción** o en **Sandbox · pruebas**, el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. En Álava, Vizcaya y Guipúzcoa muestra además la fila **Operativa nacional (SII)**.
+- **El panel Estado**, a la derecha: resume el sistema activo en **Producción**, el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. En Álava, Vizcaya y Guipúzcoa muestra además la fila **Operativa nacional (SII)**.
 - **Guardar**, que solo se habilita cuando cambias algún dato.
 - **El menú ⋮**, junto a Guardar, con **Cambiar SIF** (SIF: Sistema de Información Fiscal) para volver a elegir el sistema fiscal (ver [Cambiar de sistema fiscal](#cambiar-de-sistema-fiscal)). Si tienes solo TicketBAI, el menú tiene además **Añadir SII** (ver [Añadir el SII a TicketBAI](#anadir-el-sii-a-ticketbai)).
 
