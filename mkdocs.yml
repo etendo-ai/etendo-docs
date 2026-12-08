@@ -173,6 +173,8 @@ plugins:
                     - Apuntar un activo: finanzas/como-apuntar-un-activo/como-apuntar-un-activo.md
                     - "Activos: referencia de campos": finanzas/referencia-de-campos-de-activo/referencia-de-campos-de-activo.md
                     - Crear y ejecutar un plan de amortización: finanzas/como-crear-y-ejecutar-un-plan-de-amortizacion/como-crear-y-ejecutar-un-plan-de-amortizacion.md
+                - Informes:
+                    - Cómo consultar los informes financieros: finanzas/como-consultar-los-informes-financieros/como-consultar-los-informes-financieros.md
             - Impuestos:
                 - impuestos/index.md
                 - ¿Qué puedes hacer en Impuestos?: impuestos/que-puedes-hacer-en-impuestos/que-puedes-hacer-en-impuestos.md
