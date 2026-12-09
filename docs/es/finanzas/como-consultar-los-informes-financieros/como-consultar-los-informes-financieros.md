@@ -14,7 +14,7 @@ tags:
     - Diario de asientos
     - Finanzas
     - Etendo
-features: [dynamic-reports]
+features: [dynamic-reports, dynamic-balance-reports]
 ---
 
 # Cómo consultar los informes financieros
