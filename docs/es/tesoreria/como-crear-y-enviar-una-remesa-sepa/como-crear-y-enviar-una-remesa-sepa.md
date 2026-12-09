@@ -9,6 +9,7 @@ tags:
     - Remesas
     - SEPA
     - Etendo
+features: [sepa-remittances]
 ---
 
 # Cómo crear y enviar una remesa SEPA
