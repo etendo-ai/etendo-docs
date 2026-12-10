@@ -30,6 +30,14 @@ Todo lo que necesitas para configurar y mantener al día los datos generales de 
 
     [:octicons-arrow-right-24: Leer más](configuracion/como-configurar-las-categorias-de-contacto/como-configurar-las-categorias-de-contacto.md)
 
+-   :material-numeric:{ .lg .middle } **Cómo configurar las secuencias de documentos**
+
+    ---
+
+    Elige el prefijo y el número con el que empiezan tus facturas, pedidos y presupuestos.
+
+    [:octicons-arrow-right-24: Leer más](configuracion/secuencias-de-documentos/secuencias-de-documentos.md)
+
 -   :material-cog-sync-outline:{ .lg .middle } **Cómo revisar el proceso contable**
 
     ---
