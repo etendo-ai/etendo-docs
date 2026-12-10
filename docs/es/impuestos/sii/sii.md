@@ -74,6 +74,8 @@ Con el SII activo, **[Impuestos > Configuración Fiscal](https://app.etendo.ai/f
 
 Si a un cliente le emites normalmente un tipo de factura distinto, por ejemplo facturas simplificadas, puedes indicarlo en su ficha con **Clave por Defecto**, dentro de **Valores por Defecto SIF**. Así no tienes que cambiarlo en cada factura (ver [Gestionar tus contactos](../../comercial/contactos/gestionar-tus-contactos/gestionar-tus-contactos.md)).
 
+Si importas mercancía de fuera de la UE, el DUA y la factura del transitario se envían al SII con tipos propios (F5 y F1). Consulta [Registrar una factura de importación con DUA](../../operaciones/compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
+
 El panel **Estado** te confirma que el SII está activo y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-sii).
 
 ## Cómo se Envían tus Facturas

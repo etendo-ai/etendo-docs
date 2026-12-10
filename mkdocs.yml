@@ -105,6 +105,7 @@ plugins:
                         - Enviar documentos por email: comercial/ventas/enviar-documentos-por-email/enviar-documentos-por-email.md
                         - Crear y gestionar albaranes de compra: operaciones/compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md
                         - Registrar una factura de compra: operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md
+                        - Registrar una factura de importación con DUA: operaciones/compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md
                         - Escanear facturas de compra con Copilot: operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md
                         - Añadir pagos a tu factura de compra: operaciones/compras/anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md
                         - Gestionar tus facturas de compra: operaciones/compras/gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md

@@ -55,6 +55,35 @@ Corrígelo antes de confirmar. Copilot te muestra lo que ha leído para que lo r
 
 Sí, cuando el pedido está confirmado. Ábrelo y haz clic en **Enviar**: el destinatario y el asunto ya vienen completados con los datos del proveedor, y si no tiene un email registrado, escríbelo tú antes de enviar. Cada envío queda en el historial de la sección **EMAILS** del pedido. Consulta [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#vista-detalle).
 
+## Importaciones con DUA (beta)
+
+!!! experimental "Funcionalidad en beta"
+    El registro de importaciones con DUA está en beta: puede que todavía no lo veas en tu cuenta.
+
+### ¿Qué registro del SII lleva cada documento de una importación?
+
+El DUA va como **F5 – Importación (DUA)**, con su número y su fecha, y es el que te permite deducir el IVA de importación. La factura del proveedor extranjero no es obligatoria si ya registraste el DUA; si la envías, va como **F6** con clave 13, en euros y sin IVA. La factura del transitario va como **F1**, solo con sus servicios sujetos y no exentos. Consulta [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md#que-documentos-genera-una-importacion).
+
+### ¿Por qué la factura del transitario suma el IVA de importación al total?
+
+Porque el transitario pagó ese IVA en la Aduana por ti y te lo cobra en su factura. Solo suma la cuota: la base del DUA no forma parte del total. En el panel de totales lo ves por separado, en **Impuestos de importación (DUA)**.
+
+### ¿Qué líneas de la factura del transitario van al SII en el F1?
+
+Solo sus servicios sujetos a IVA y no exentos. El transporte, el seguro y los demás gastos exentos hasta el primer destino ya están en la base del DUA, y los suplidos no se declaran. Si la factura solo tiene líneas exentas o suplidos, Etendo envía solo el F5.
+
+### ¿Cómo corrijo un DUA que ya envié al SII?
+
+No con una factura rectificativa. Si te equivocaste al registrarlo, marca **Modificada error registral** en la pestaña **SIF** (Sistema de Información Fiscal), reactiva la factura, corrígela y confírmala. Si la Aduana rectificó el DUA o te reclama más IVA, registra una factura nueva. Consulta [Si tienes que corregir un DUA ya enviado](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md#si-tienes-que-corregir-un-dua-ya-enviado).
+
+### ¿Por qué no me aparece Añadir línea compensatoria?
+
+Solo aparece si el proveedor de la factura es de fuera de la UE, o de Canarias, Ceuta o Melilla: con un transitario de la península no se ofrece. Úsala solo si tu empresa eligió el IVA diferido, y recuerda escribir a mano la casilla 77 del modelo 303. Consulta [Si aplicas el IVA de importación diferido](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md#si-aplicas-el-iva-de-importacion-diferido).
+
+### ¿Puedo registrar importaciones si no estoy acogido al SII?
+
+Sí. **Importación con DUA** y sus bloques funcionan igual, y el **DUA** y la **Fecha DUA** no son obligatorios. Solo no tienes la pestaña **SIF** ni el envío.
+
 ## Artículos Relacionados
 
 - [¿Qué es la sección Compras?](../que-es-la-seccion-compras/que-es-la-seccion-compras.md)
