@@ -8,7 +8,7 @@ tags:
     - Tesorería
     - Bancos
     - Etendo
-features: [psd2-statement-import-settings]
+features: [psd2-statement-import-settings, psd2-sync-refresh]
 ---
 
 # Conectar, desconectar, archivar, desarchivar o eliminar una cuenta
