@@ -553,6 +553,12 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/configuracion/que-es-roles-y-usuarios/que-es-roles-y-usuarios/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/sistema/configuracion/secuencias-de-documentos/secuencias-de-documentos/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/configuracion/secuencias-de-documentos/secuencias-de-documentos/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/tesoreria/</loc>
         <lastmod>2026-12-10</lastmod>
         <changefreq>daily</changefreq>
