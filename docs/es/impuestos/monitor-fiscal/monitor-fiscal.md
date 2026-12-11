@@ -10,7 +10,7 @@ tags:
 
 # Monitor Fiscal
 
-El **Monitor Fiscal**, en **[Impuestos > Monitor Fiscal](https://app.etendo.ai/fiscal-monitor){target="_blank"}**, es el panel donde compruebas si Hacienda recibió y aceptó tus facturas, y dónde ves qué falló cuando alguna tiene un problema. Funciona con el sistema fiscal activo de tu organización: SII, TicketBAI o VERI\*FACTU. Las facturas anteriores a la activación de cada sistema no aparecen nunca. Con el botón **Actualizar** recargas los datos.
+El **Monitor Fiscal**, en **[Impuestos > Monitor Fiscal](https://app.etendo.ai/fiscal-monitor){target="_blank"}**, es el panel donde compruebas si Hacienda recibió y aceptó tus facturas, y dónde ves qué falló cuando alguna tiene un problema. Funciona con el sistema fiscal activo de tu organización: SII, TicketBAI o VERI\*FACTU. Las facturas anteriores a la activación de cada sistema no aparecen nunca.
 
 Si tu rol no tiene permiso para el Monitor Fiscal, ves una pantalla de acceso denegado. Pide acceso a quien administra Etendo en tu organización.
 
@@ -76,12 +76,7 @@ Las facturas se dividen en dos pestañas, cada una con su contador:
 - **Correctas** — los registros que Hacienda aceptó sin avisos.
 - **Con problemas** — los que Hacienda rechazó o aceptó con un aviso, y los que Etendo no pudo enviar. Empieza por aquí: son las facturas que tienes que revisar.
 
-Cada fila muestra el **Nº Factura** (abre la vista rápida de la factura), el **Tipo de Operación**, el **CSV AEAT**, el **Estado** y el **Motivo error**. Con **Exportar** descargas en CSV todas las facturas de la pestaña activa. El Monitor muestra solo el último registro de cada factura, no su historial.
-
-El **Tipo de Operación** indica qué se envió a Hacienda:
-
-- **ALTA** — el registro de una factura nueva.
-- **BAJA** — la anulación de una factura que ya se había enviado.
+Cada fila muestra el **Nº Factura** (abre la vista rápida de la factura), el **Tipo de Operación** (**ALTA**, el registro de la factura), el **CSV AEAT**, el **Estado** y el **Motivo error**. Con **Exportar** descargas en CSV todas las facturas de la pestaña activa. El Monitor muestra solo el último registro de cada factura, no su historial.
 
 El **Estado** puede ser:
 
