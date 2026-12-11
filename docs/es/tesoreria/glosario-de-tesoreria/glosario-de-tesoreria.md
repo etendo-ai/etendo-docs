@@ -12,6 +12,10 @@ tags:
 !!! info
     Los términos de contabilidad, activos y amortización están en el [Glosario de Finanzas](../../finanzas/glosario-de-finanzas/glosario-de-finanzas.md).
 
+## Antigüedad
+
+Tiempo que lleva vencido el importe pendiente de una factura, contado desde su vencimiento hasta la fecha del informe. Los informes **Antigüedad de Cobros** y **Antigüedad de Pagos** reparten lo pendiente de cada contacto en tramos según esos días: **Actual** (aún no vencido), **1-30**, **30-60**, **60-90**, **90-120** y **>120** (función en beta). Ver [Consultar la antigüedad de cobros y pagos](../como-consultar-la-antiguedad-de-cobros-y-pagos/como-consultar-la-antiguedad-de-cobros-y-pagos.md).
+
 ## Archivar
 
 Acción que deja de mostrar una cuenta en el listado de **Todas las cuentas** sin borrar su saldo ni su historial: la cuenta pasa al filtro **Inactivas**. Su opuesto es **Desarchivar**. No debe confundirse con **Eliminar cuenta**, una acción independiente que borra la cuenta de forma permanente y no se puede deshacer — a diferencia de Archivar, que es reversible. Ver [Conectar, desconectar, archivar, desarchivar o eliminar una cuenta](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md).
