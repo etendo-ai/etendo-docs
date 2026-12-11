@@ -40,7 +40,7 @@ La Hacienda ante la que tributa una organización según su domicilio fiscal: r�
 
 ## Sistema fiscal
 
-Sistema con el que tus facturas se envían a Hacienda, según el territorio fiscal de la organización: **SII**, **TicketBAI** o **VERI\*FACTU**. Se activa desde Configuración Fiscal. Ver [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md).
+Sistema con el que tus facturas se envían a Hacienda, según el territorio fiscal de la organización: **SII**, **TicketBAI** o **VERI\*FACTU**. Se activa desde Configuración Fiscal. Ver [Cómo activar tu sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 
 ## SIF
 
@@ -99,7 +99,7 @@ Tramo de tiempo que cubre una declaración. Tanto el Modelo 303 como el Modelo 3
 ## Artículos Relacionados
 
 - [¿Qué puedes hacer en Impuestos?](../que-puedes-hacer-en-impuestos/que-puedes-hacer-en-impuestos.md)
-- [Cómo activar tu sistema fiscal](../como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md)
+- [Cómo activar tu sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md)
 - [Modelo 303](../modelo-303/modelo-303.md)
 
 ---

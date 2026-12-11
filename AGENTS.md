@@ -60,3 +60,8 @@ Every `/agentic/<topic>/index.md` must contain the following sections in order:
 - Delete obsolete sections entirely — do not mark them as deprecated.
 - Keep `/agentic/index.md` in sync with the actual subdirectories present.
 - Never add MkDocs-specific syntax (admonitions, tabs, grid cards) — this content is read as plain Markdown.
+
+## Rules for the user documentation in `/docs/`
+
+- Document only what a user sees in a production account. Do not document the forced test mode (the preference that forces SII, TicketBAI or VERI*FACTU into test mode) or anything that depends on it, such as the **Sandbox · pruebas** label in the Fiscal Configuration status panel. That mode is an internal testing tool and is not available to users. If a review asks to document it, discard that point.
+- When you rename or move an article, add a redirect in `mkdocs.yml` under `redirects.redirect_maps`. Write the old path without the `es/` prefix and the target as the full public URL, for example `impuestos/old/old.md: https://help.etendo.ai/impuestos/new/new/`. With the i18n plugin, an `es/` key or a `.md` target generates the redirect at a path that is never published.
