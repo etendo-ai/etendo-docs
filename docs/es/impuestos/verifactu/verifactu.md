@@ -88,10 +88,10 @@ Para una venta habitual, la clave es *01 - Operación de régimen general*. Si t
 Puedes completar la clave de dos formas:
 
 - **Todos los impuestos a la vez, al activar VERI\*FACTU** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave. Así no te encuentras ningún aviso al facturar.
-- **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**.
+- **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**. Si el impuesto es exento, la misma ventana te pide también la causa de exención. Lo que guardes se aplica a todas las facturas que usan ese impuesto.
 
 !!! warning "Sin la clave, la factura no se puede confirmar"
-    Si confirmas una factura con un impuesto sin clave, Etendo muestra un mensaje que te pide completarla (con IVA, *"Complete el campo de Clave Régimen Especial IVA para el impuesto…"*). La factura vuelve a borrador y aparece como **Inválido** en la lista de facturas y en el Monitor Fiscal hasta que completes la clave y la confirmes. Los pedidos de venta también validan estas claves.
+    Si confirmas una factura con un impuesto sin clave, Etendo muestra un mensaje que te pide completarla (con IVA, *"Complete el campo de Clave Régimen Especial IVA para el impuesto…"*). La factura se queda en borrador y aparece como **Inválido** en la lista de facturas y en el Monitor Fiscal. Completa la clave desde el aviso ⚠ de la línea y vuelve a confirmar la factura: Etendo la envía en el siguiente ciclo. Los pedidos de venta también validan estas claves.
 
 ## Cómo se Envían tus Facturas
 
