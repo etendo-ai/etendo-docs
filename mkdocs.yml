@@ -185,8 +185,10 @@ plugins:
                 - TicketBAI: impuestos/ticketbai/ticketbai.md
                 - VERI*FACTU: impuestos/verifactu/verifactu.md
                 - Monitor Fiscal: impuestos/monitor-fiscal/monitor-fiscal.md
+                - Modelos Fiscales: impuestos/modelos-fiscales/modelos-fiscales.md
                 - Modelo 303: impuestos/modelo-303/modelo-303.md
                 - Modelo 349: impuestos/modelo-349/modelo-349.md
+                - Modelo 390: impuestos/modelo-390/modelo-390.md
             - Sistema:
                 - sistema/index.md
                 - Configuración:

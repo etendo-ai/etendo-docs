@@ -98,6 +98,20 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
 </div>
 
+## Declaraciones
+
+<div class="grid cards" markdown>
+
+-   :material-file-cabinet:{ .lg .middle } **Modelos Fiscales**
+
+    ---
+
+    Activa tus modelos, crea tus declaraciones y sigue cuáles tienes pendientes o con incidencias.
+
+    [:octicons-arrow-right-24: Leer más](modelos-fiscales/modelos-fiscales.md)
+
+</div>
+
 ## IVA
 
 <div class="grid cards" markdown>
@@ -109,6 +123,14 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
     Genera y presenta tu autoliquidación del IVA, trimestral o mensual.
 
     [:octicons-arrow-right-24: Leer más](modelo-303/modelo-303.md)
+
+-   :material-calendar-check-outline:{ .lg .middle } **Modelo 390**
+
+    ---
+
+    Prepara el resumen anual del IVA y comprueba que cuadra con tus Modelos 303.
+
+    [:octicons-arrow-right-24: Leer más](modelo-390/modelo-390.md)
 
 </div>
 
