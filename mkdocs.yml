@@ -156,6 +156,8 @@ plugins:
                     - Cómo descartar los rechazos bancarios: tesoreria/como-descartar-rechazos-bancarios/como-descartar-rechazos-bancarios.md
                 - Condiciones de pago:
                     - Cómo configurar las condiciones de pago: tesoreria/como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md
+                - Informes:
+                    - Consultar la antigüedad de cobros y pagos: tesoreria/como-consultar-la-antiguedad-de-cobros-y-pagos/como-consultar-la-antiguedad-de-cobros-y-pagos.md
             - Finanzas:
                 - finanzas/index.md
                 - ¿Qué es la sección Finanzas?: finanzas/que-es-finanzas/que-es-finanzas.md
