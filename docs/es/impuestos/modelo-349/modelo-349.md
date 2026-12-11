@@ -100,7 +100,10 @@ En el ejemplo, la declaración tiene **3** operadores, el proveedor francés, el
 
 Lista cada contacto con operaciones intracomunitarias en el período, con su **NIF-IVA**, el nombre del **Operador**, la **Clave** de la operación, la **Base imponible**, el estado de validación **VIES** y el **Origen**, que resume cuántas facturas componen ese total, por ejemplo *"1 factura compra"*. Un mismo operador aparece en una fila por cada clave. Las líneas que rectifican un período anterior llevan junto al operador una etiqueta como *Rectificativa 04 2026*.
 
-La columna **VIES** indica qué respondió el servicio VIES sobre el NIF-IVA del operador: *Válido* si lo reconoce como operador intracomunitario, *Inválido* si no lo reconoce o *Pendiente* si todavía no se consultó. Un NIF-IVA *Inválido* no impide generar el fichero, pero conviene que lo compruebes con tu cliente o proveedor: si no está dado de alta como operador intracomunitario, la operación podría no quedar exenta.
+La columna **VIES** indica qué respondió el servicio VIES sobre el NIF-IVA del operador: *Válido* si lo reconoce como operador intracomunitario, *Inválido* si no lo reconoce o *Pendiente* si todavía no se consultó.
+
+!!! warning "NIF-IVA Inválido"
+    Un NIF-IVA *Inválido* no impide generar el fichero, pero conviene que lo compruebes con tu cliente o proveedor: si no está dado de alta como operador intracomunitario, la operación podría no quedar exenta.
 
 Con el filtro **Todas las claves** acotas la lista a una clave, y con el buscador **Buscar operador o NIF-IVA** encuentras un operador concreto. A la izquierda, **Totales por clave** suma la base de cada clave del período, y **Bases rectificadas por clave** muestra el mismo desglose para las operaciones que rectifican períodos anteriores.
 
@@ -152,11 +155,11 @@ Haz clic en **Generar fichero 349** y completa la ventana:
 - **Nombre del fichero** — la ventana muestra como referencia un nombre con el período, por ejemplo `349_T2_2026`.
 - **Persona de contacto** y **Teléfono de contacto** — la persona con la que la AEAT puede hablar sobre la declaración.
 - **NIF del representante legal** — si tu organización es una sociedad.
-- **Navarra** o **Guipuzcoa** — márcalas solo si tributas en alguno de esos regímenes forales.
+- **Navarra** y **Guipuzcoa** — déjalas sin marcar: Etendo solo prepara el 349 de la AEAT y no admite los modelos forales.
 
 Haz clic en **Generar**. Si falta algún dato obligatorio, Etendo no genera el fichero y te lo indica. Después presentas el fichero en la Sede electrónica de la AEAT.
 
-En el ejemplo, la distribuidora usa el nombre de referencia, `349_T2_2026`, completa la persona y el teléfono de contacto y el NIF de su representante legal, y no marca ninguna casilla foral.
+En el ejemplo, la distribuidora usa el nombre de referencia, `349_T2_2026`, completa la persona y el teléfono de contacto y el NIF de su representante legal, y deja sin marcar **Navarra** y **Guipuzcoa**.
 
 ## Registrar la Presentación
 
@@ -211,7 +214,7 @@ Cuando una factura rectificativa corrige operaciones intracomunitarias que ya de
 
 La columna **Modelo 349** y la casilla **Correctiva del 349** solo se muestran mientras el Modelo 349 está activo en el Catálogo de modelos.
 
-Por ejemplo, si en julio la distribuidora hace un abono a Bergmann Haustechnik GmbH por parte del queso de mayo, marca la rectificativa como **Correctiva del 349** y comprueba que **Año** y **Periodo** sean los del 349 en que declaró esa venta. La corrección aparece en la pestaña **Rectificaciones** del 349 del T3.
+Por ejemplo, si en julio la distribuidora emite a Bergmann Haustechnik GmbH una factura rectificativa por la devolución de parte del queso de mayo, marca esa rectificativa como **Correctiva del 349** y comprueba que **Año** y **Periodo** sean los del 349 en que declaró esa venta. La corrección aparece en la pestaña **Rectificaciones** del 349 del T3.
 
 ## Artículos Relacionados
 

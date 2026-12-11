@@ -11,13 +11,16 @@ tags:
 
 # Modelos Fiscales
 
-En **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}** preparas las declaraciones de impuestos que presentas a la Agencia Tributaria: Etendo calcula sus casillas con tus facturas, te avisa de lo que falta y guarda el justificante de cada presentación. Este artículo explica lo que tienen en común todos los modelos: cómo activarlos, cómo crear una declaración y cómo leer el listado. Lo propio de cada modelo está en su artículo:
+En **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}** preparas las declaraciones de impuestos que presentas a la Agencia Tributaria (AEAT): Etendo calcula sus casillas con tus facturas, te avisa de lo que falta y guarda el justificante de cada presentación. Este artículo explica lo que tienen en común todos los modelos: cómo activarlos, cómo crear una declaración y cómo leer el listado. Lo propio de cada modelo está en su artículo:
 
 | Modelo | Para qué sirve | Periodicidad |
 | --- | --- | --- |
 | [Modelo 303](../modelo-303/modelo-303.md) | Autoliquidación del IVA: lo que pagas o te devuelven en cada período | Mensual o trimestral |
 | [Modelo 349](../modelo-349/modelo-349.md) | Declaración informativa de tus operaciones con empresas de otros países de la Unión Europea | Mensual o trimestral |
 | [Modelo 390](../modelo-390/modelo-390.md) | Resumen anual de todas tus autoliquidaciones de IVA del ejercicio | Anual |
+
+!!! info "Solo modelos de la AEAT"
+    Modelos Fiscales prepara los modelos de la AEAT, que corresponden al territorio común. Los modelos de las Haciendas Forales de Navarra, Álava, Vizcaya y Guipúzcoa no están disponibles: si presentas tus declaraciones ante una Hacienda Foral, tienes que prepararlas fuera de Etendo.
 
 Los tres artículos siguen el mismo caso, una distribuidora de productos lácteos, desde que crea la declaración hasta que la presenta: el 303 del cuarto trimestre de 2026, el 349 del segundo trimestre y el 390 del ejercicio. Las capturas de este artículo son de esa misma empresa.
 

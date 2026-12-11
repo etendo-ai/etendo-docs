@@ -112,7 +112,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
 </div>
 
-## IVA
+### IVA
 
 <div class="grid cards" markdown>
 
@@ -134,7 +134,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
 </div>
 
-## Declaraciones Informativas
+### Declaraciones Informativas
 
 <div class="grid cards" markdown>
 
@@ -142,7 +142,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Declara tus operaciones intracomunitarias.
+    Declara tus operaciones con empresas de otros países de la Unión Europea y valida sus NIF-IVA en VIES.
 
     [:octicons-arrow-right-24: Leer más](modelo-349/modelo-349.md)
 

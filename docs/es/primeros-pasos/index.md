@@ -44,4 +44,12 @@ Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la platafor
 
     [:octicons-arrow-right-24: Leer más](tu-asistente-valeria/tu-asistente-valeria.md)
 
+-   :material-table-cog:{ .lg .middle } **Personalizar las columnas de una tabla**
+
+    ---
+
+    Elige qué columnas ver, en qué orden y con qué ancho, y guarda tus vistas para encontrar antes los datos que necesitas.
+
+    [:octicons-arrow-right-24: Leer más](personalizar-columnas/personalizar-columnas.md)
+
 </div>
