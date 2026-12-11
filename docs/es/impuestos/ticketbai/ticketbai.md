@@ -78,6 +78,9 @@ Puedes completarla de dos formas:
 - **Todos los impuestos a la vez, al activar TicketBAI** — en **[Impuestos > Impuesto](https://app.etendo.ai/tax){target="_blank"}**, abre cada impuesto que usas en tus ventas y elige su clave (ver [Tipos de Impuestos y sus Porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md#campos-del-registro-impuesto)).
 - **A medida que los usas** — si una línea de la factura tiene un impuesto sin clave, ves un aviso ⚠ junto al impuesto. Haz clic en el aviso, elige la clave en la ventana **Completar configuración SIF del impuesto** (SIF: Sistema de Información Fiscal) y haz clic en **Guardar**. La clave se aplica a todas las facturas que usen ese impuesto.
 
+!!! warning "Con TicketBAI, el aviso ⚠ no impide confirmar la factura"
+    Si confirmas una factura con un impuesto al que le falta la clave o la causa de exención, Etendo la confirma igual, pero la Hacienda Foral la rechaza al recibirla (por ejemplo, con un error de esquema XSD en **Motivo error**). Completa el aviso ⚠ antes de confirmar. Si ya se rechazó, sigue los pasos de [Si Hacienda rechaza una factura o da error](#si-hacienda-rechaza-una-factura-o-da-error).
+
 ## Cómo se Envían tus Facturas
 
 <figure markdown="span" class="figura-derecha">
@@ -118,7 +121,7 @@ Una factura rechazada o con error no quedó registrada en la Hacienda Foral, as�
 
 1. Revisa el **Motivo error** de la factura en el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-ticketbai) para saber qué tienes que corregir.
 2. Si el problema está en la factura, ábrela y, en el menú **⋮**, elige **Reactivar**. Corrige el dato y haz clic en **Confirmar**. Si el problema está en los datos del cliente, corrígelo en su ficha de [contacto](../../comercial/contactos/gestionar-tus-contactos/gestionar-tus-contactos.md). Si es el certificado, reemplázalo en Configuración Fiscal.
-3. Vuelve a enviar la factura con **Enviar a TicketBAI**, o espera al próximo envío automático.
+3. Vuelve a enviar la factura con **Enviar a TicketBAI** desde su vista rápida en la lista de facturas, o espera al próximo envío automático.
 
 La rectificativa no sirve para estas facturas: es solo para corregir facturas que la Hacienda Foral ya aceptó.
 
