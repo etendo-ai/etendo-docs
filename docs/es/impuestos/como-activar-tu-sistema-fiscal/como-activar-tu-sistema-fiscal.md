@@ -112,10 +112,10 @@ Al desactivar tu sistema actual, Etendo conserva su configuración como registro
 
 Si tu organización está en Álava, Vizcaya o Guipúzcoa, usa TicketBAI y pasa a estar obligada al SII, suma el SII sin dejar TicketBAI:
 
-1. En **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, haz clic en el menú **⋮** junto a **Guardar** y elige **Añadir SII**.
-2. Completa los detalles operativos del SII y haz clic en **Guardar**.
+1. En **[Impuestos > Configuración Fiscal](https://app.etendo.ai/fiscal-config){target="_blank"}**, haz clic en el menú **⋮** junto a **Guardar** y elige **Añadir SII**. Etendo activa el SII en ese momento, sin pasar por el asistente.
+2. Se abre la pestaña **SII**. Si Hacienda te concedió una autorización especial de facturación, escribe su número en **Autorizaciones especiales AEAT** y haz clic en **Guardar**. Si no, no tienes que hacer nada más.
 
-A partir de ahí tienes **SII + TicketBAI**, con una pestaña para cada sistema. Ver [SII](../sii/sii.md#detalles-operativos).
+A partir de ahí tienes **SII + TicketBAI**, con una pestaña para cada sistema. El panel Estado muestra **SII + TicketBAI activo** y la fila **Operativa nacional (SII)** pasa a **Activa**. **Añadir SII** desaparece del menú ⋮. Ver [SII](../sii/sii.md#detalles-operativos).
 
 ## Artículos Relacionados
 
