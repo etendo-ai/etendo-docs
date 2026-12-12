@@ -90,11 +90,19 @@ Los modelos activos también deciden qué secciones fiscales ves en la ventana [
 
 ## Declaración
 
-Documento periódico que resume la información fiscal de un período para presentarlo ante Hacienda, por ejemplo el Modelo 303, el Modelo 349 o el Modelo 390. Se crea desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**, una vez activado el modelo correspondiente en el Catálogo de modelos.
+Documento que resume la información fiscal de un período para presentarlo ante Hacienda, por ejemplo el [Modelo 303](../modelo-303/modelo-303.md), el [Modelo 349](../modelo-349/modelo-349.md) o el [Modelo 390](../modelo-390/modelo-390.md). Se crea desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**, una vez activado el modelo correspondiente en el Catálogo de modelos. Ver [Modelos Fiscales](../modelos-fiscales/modelos-fiscales.md).
+
+## Declaración rectificativa / Declaración sustitutiva
+
+Dos formas de corregir una declaración ya presentada. La **autoliquidación rectificativa** corrige un [Modelo 303](../modelo-303/modelo-303.md#como-crear-una-autoliquidacion-rectificativa): es una declaración nueva del mismo período, que llega con **Autoliquidación rectificativa** marcada. La **declaración sustitutiva** reemplaza por completo un [Modelo 349](../modelo-349/modelo-349.md#presentar-una-declaracion-sustitutiva) o un [Modelo 390](../modelo-390/modelo-390.md#presentar-una-declaracion-sustitutiva): en el 349 es la declaración nueva que creas para un período ya presentado, y en el 390 se crea con **Crear declaración sustitutiva** desde el 390 presentado. En los dos casos indica el identificador de 13 dígitos de la declaración que sustituye.
 
 ## Período
 
-Tramo de tiempo que cubre una declaración. Tanto el Modelo 303 como el Modelo 349 admiten periodicidad **trimestral** (T1 a T4) o **mensual**, según el volumen de operaciones de tu organización.
+Tramo de tiempo que cubre una declaración. Tanto el Modelo 303 como el Modelo 349 admiten periodicidad **trimestral** (T1 a T4) o **mensual**, según el volumen de operaciones de tu organización. El Modelo 390 es **anual**: declara el ejercicio completo.
+
+## Presentación directa
+
+Forma de presentar una declaración en la que Etendo la envía directamente a la AEAT con el certificado digital de tu organización y guarda el acuse. Está disponible en el [Modelo 303](../modelo-303/modelo-303.md#presentar-la-declaracion) y el [Modelo 390](../modelo-390/modelo-390.md). La otra forma es registrar en Etendo una presentación que hiciste en el portal de la AEAT, con o sin acuse de recibo.
 
 ## Artículos Relacionados
 

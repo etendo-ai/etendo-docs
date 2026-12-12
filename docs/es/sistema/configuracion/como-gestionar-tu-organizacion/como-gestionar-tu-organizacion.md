@@ -1,5 +1,6 @@
 ---
 title: Cómo gestionar tu organización
+description: Completa los datos de tu organización en Etendo, su identidad, sus direcciones y las secciones fiscales que necesitan tus modelos y tu sistema fiscal.
 tags:
     - Primeros pasos
     - Organización
@@ -85,9 +86,9 @@ Por ejemplo, si solo tienes activo el [Modelo 349](../../../impuestos/modelo-349
 
 ### Certificado Digital
 
-![Sección Certificado digital con un certificado cargado y el botón Reemplazar](assets/como-gestionar-tu-organizacion-7.png)
+![Sección Certificado digital con un certificado subido y el botón Reemplazar](assets/como-gestionar-tu-organizacion-7.png)
 
-Muestra si hay un certificado cargado y hasta qué fecha es válido. Con **Reemplazar** subes uno nuevo. Es el mismo certificado que ves en las pestañas **SII** y **TicketBAI** de Configuración Fiscal, y el que usa la presentación telemática del [Modelo 303](../../../impuestos/modelo-303/modelo-303.md#el-detalle-de-una-declaracion).
+Muestra si hay un certificado subido y hasta qué fecha es válido. Con **Reemplazar** subes uno nuevo. Es el mismo certificado que ves en las pestañas **SII** y **TicketBAI** de Configuración Fiscal, y el que usa la presentación directa a la AEAT del [Modelo 303](../../../impuestos/modelo-303/modelo-303.md#presentar-la-declaracion) y del [Modelo 390](../../../impuestos/modelo-390/modelo-390.md).
 
 ### Actividades del IAE
 
@@ -98,7 +99,7 @@ Recoge las actividades del **Impuesto sobre Actividades Económicas (IAE)** que 
 1. Haz clic en **+ Añadir actividad del IAE**.
 2. Elige el **Epígrafe IAE**. Si no lo conoces, haz clic en **Buscar epígrafe**, junto al título de la columna: abre el buscador de epígrafes de la Agencia Tributaria en una pestaña nueva.
 3. Elige el **Código**, la clave de actividad que pide la AEAT (por ejemplo, *A03 - Resto de actividades empresariales…*), y marca **Principal** si es tu actividad principal.
-4. Haz clic en el ícono ✓ para guardar la fila (o en ✕ para descartarla). La actividad se guarda en ese momento: no hace falta pulsar **Guardar cambios**.
+4. Haz clic en el ícono ✓ para guardar la fila (o en ✕ para descartarla). La actividad se guarda en ese momento: no hace falta hacer clic en **Guardar cambios**.
 
 Para quitar una actividad, haz clic en el ícono de papelera de su fila. Se borra al instante, sin pedir confirmación.
 
@@ -127,7 +128,7 @@ Con el lápiz de cada fila editas un representante y con la papelera lo eliminas
 ![Interruptor de persona física activado, con los bloques Datos del titular y Representante (opcional)](assets/como-gestionar-tu-organizacion-11.png)
 
 - **Datos del titular** — el **NIF** se toma de los datos fiscales de la organización y no se edita aquí. Completa **Nombre** y **Primer apellido** (obligatorios) y el **Segundo apellido** si lo tienes: la administración tributaria pide el nombre y los apellidos por separado.
-- **Representante (opcional)** — solo si presentas por medio de un representante: **NIF del representante** y **Nombre o razón social del representante**. Completa los dos o ninguno: si solo rellenas uno, al guardar aparece el error *"Debe rellenar ambos, el NIF y el nombre (o razón social) del representante legal, o dejar los dos vacíos"*.
+- **Representante (opcional)** — solo si presentas por medio de un representante: **NIF del representante** y **Nombre o razón social del representante**. Completa los dos o ninguno: si solo completas uno, al guardar aparece el error *"Debe rellenar ambos, el NIF y el nombre (o razón social) del representante legal, o dejar los dos vacíos"*.
 
 A diferencia de la lista de representantes, el interruptor y estos datos se guardan con **Guardar cambios**, en la barra inferior.
 

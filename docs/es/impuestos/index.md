@@ -96,9 +96,31 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     [:octicons-arrow-right-24: Leer más](monitor-fiscal/monitor-fiscal.md)
 
+-   :material-file-chart-outline:{ .lg .middle } **Informe de Impuestos**
+
+    ---
+
+    Consulta el IVA repercutido y soportado de un período y las facturas de cada importe. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](informe-de-impuestos/informe-de-impuestos.md)
+
 </div>
 
-## IVA
+## Declaraciones
+
+<div class="grid cards" markdown>
+
+-   :material-file-cabinet:{ .lg .middle } **Modelos Fiscales**
+
+    ---
+
+    Activa tus modelos, crea tus declaraciones y sigue cuáles tienes pendientes o con incidencias.
+
+    [:octicons-arrow-right-24: Leer más](modelos-fiscales/modelos-fiscales.md)
+
+</div>
+
+### IVA
 
 <div class="grid cards" markdown>
 
@@ -110,9 +132,17 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     [:octicons-arrow-right-24: Leer más](modelo-303/modelo-303.md)
 
+-   :material-calendar-check-outline:{ .lg .middle } **Modelo 390**
+
+    ---
+
+    Prepara el resumen anual del IVA y comprueba que cuadra con tus Modelos 303. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](modelo-390/modelo-390.md)
+
 </div>
 
-## Declaraciones Informativas
+### Declaraciones Informativas
 
 <div class="grid cards" markdown>
 
@@ -120,7 +150,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Declara tus operaciones intracomunitarias.
+    Declara tus operaciones con empresas de otros países de la Unión Europea y valida sus NIF-IVA en VIES.
 
     [:octicons-arrow-right-24: Leer más](modelo-349/modelo-349.md)
 
