@@ -96,6 +96,14 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     [:octicons-arrow-right-24: Leer más](monitor-fiscal/monitor-fiscal.md)
 
+-   :material-file-chart-outline:{ .lg .middle } **Informe de Impuestos**
+
+    ---
+
+    Consulta el IVA repercutido y soportado de un período y las facturas de cada importe. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](informe-de-impuestos/informe-de-impuestos.md)
+
 </div>
 
 ## Declaraciones
@@ -128,7 +136,7 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     ---
 
-    Prepara el resumen anual del IVA y comprueba que cuadra con tus Modelos 303.
+    Prepara el resumen anual del IVA y comprueba que cuadra con tus Modelos 303. Funcionalidad en beta.
 
     [:octicons-arrow-right-24: Leer más](modelo-390/modelo-390.md)
 

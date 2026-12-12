@@ -17,7 +17,7 @@ En **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target=
 | --- | --- | --- |
 | [Modelo 303](../modelo-303/modelo-303.md) | Autoliquidación del IVA: lo que pagas o te devuelven en cada período | Mensual o trimestral |
 | [Modelo 349](../modelo-349/modelo-349.md) | Declaración informativa de tus operaciones con empresas de otros países de la Unión Europea | Mensual o trimestral |
-| [Modelo 390](../modelo-390/modelo-390.md) | Resumen anual de todas tus autoliquidaciones de IVA del ejercicio | Anual |
+| [Modelo 390](../modelo-390/modelo-390.md) *(beta)* | Resumen anual de todas tus autoliquidaciones de IVA del ejercicio | Anual |
 
 !!! info "Solo modelos de la AEAT"
     Modelos Fiscales prepara los modelos de la AEAT, que corresponden al territorio común. Los modelos de las Haciendas Forales de Navarra, Álava, Vizcaya y Guipúzcoa no están disponibles: si presentas tus declaraciones ante una Hacienda Foral, tienes que prepararlas fuera de Etendo.

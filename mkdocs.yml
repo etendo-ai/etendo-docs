@@ -185,6 +185,7 @@ plugins:
                 - TicketBAI: impuestos/ticketbai/ticketbai.md
                 - VERI*FACTU: impuestos/verifactu/verifactu.md
                 - Monitor Fiscal: impuestos/monitor-fiscal/monitor-fiscal.md
+                - Informe de Impuestos: impuestos/informe-de-impuestos/informe-de-impuestos.md
                 - Declaraciones:
                     - Modelos Fiscales: impuestos/modelos-fiscales/modelos-fiscales.md
                     - IVA:

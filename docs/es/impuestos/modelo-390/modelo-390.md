@@ -1,5 +1,6 @@
 ---
 title: Modelo 390
+status: beta
 description: Prepara el resumen anual del IVA con tus facturas contabilizadas del ejercicio, comprueba que cuadra con tus Modelos 303 y preséntalo a la AEAT.
 tags:
     - Impuestos
@@ -11,6 +12,8 @@ tags:
 ---
 
 # Modelo 390
+
+--8<-- "overrides/snippets/funcionalidad-beta.md"
 
 El **Modelo 390** es la declaración-resumen anual del IVA: recoge en una sola declaración todo lo que declaraste en los [Modelos 303](../modelo-303/modelo-303.md) del ejercicio. No supone un pago nuevo. Sirve para que la Agencia Tributaria compruebe que tus autoliquidaciones del año cuadran entre sí y con tu volumen de operaciones.
 

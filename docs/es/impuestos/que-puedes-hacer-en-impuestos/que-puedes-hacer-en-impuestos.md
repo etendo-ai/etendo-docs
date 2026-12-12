@@ -11,14 +11,15 @@ tags:
 
 **Impuestos** no es una única pantalla en Etendo: es el conjunto de configuraciones y herramientas, reunidas en la sección **Impuestos** del menú, con las que defines qué impuestos aplicas, activas el sistema de facturación electrónica que corresponde a tu organización y presentas tus declaraciones periódicas ante Hacienda.
 
-La sección **Impuestos** está en el grupo **Finanzas** del menú, justo debajo de **Finanzas**, y reúne estas ventanas: **Impuesto**, **Categoría de Impuesto**, **Monitor Fiscal**, **Informes** (con el **Informe de Impuestos**), **Configuración Fiscal** y **Modelos Fiscales**.
+La sección **Impuestos** está en el grupo **Finanzas** del menú, justo debajo de **Finanzas**, y reúne estas ventanas: **Impuesto**, **Categoría de Impuesto**, **Monitor Fiscal**, **Informes** (con el [**Informe de Impuestos**](../informe-de-impuestos/informe-de-impuestos.md) *(beta)*), **Configuración Fiscal** y **Modelos Fiscales**.
 
 ## Qué puedes gestionar
 
 - **Los impuestos y sus categorías** — consulta y define los tipos impositivos que aplicas en tus documentos de venta y compra (IVA, IGIC, IPSI) y agrúpalos por categoría fiscal. Ver [Tipos de impuestos y sus porcentajes](../tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md).
 - **El sistema fiscal de tu organización** — activa el sistema con el que tus facturas llegan a Hacienda, según tu territorio: **SII**, **TicketBAI** o **VERI\*FACTU**. Ver [Cómo activar tu sistema fiscal](../como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md).
 - **El seguimiento de tus envíos** — desde el [**Monitor Fiscal**](../monitor-fiscal/monitor-fiscal.md), revisa el estado de las facturas enviadas a Hacienda y sus incidencias.
-- **Tus declaraciones** — prepara y presenta los modelos fiscales que te corresponden desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**: el [**Modelo 303**](../modelo-303/modelo-303.md) (autoliquidación del IVA), el [**Modelo 349**](../modelo-349/modelo-349.md) (operaciones intracomunitarias) y el [**Modelo 390**](../modelo-390/modelo-390.md) (resumen anual del IVA). Son los modelos de la AEAT: los de las Haciendas Forales no están disponibles. Ver [Modelos Fiscales](../modelos-fiscales/modelos-fiscales.md).
+- **Tus cifras de IVA** — en el [**Informe de Impuestos**](../informe-de-impuestos/informe-de-impuestos.md) *(beta)*, consulta el IVA repercutido y soportado de un período y las facturas de cada importe.
+- **Tus declaraciones** — prepara y presenta los modelos fiscales que te corresponden desde **[Impuestos > Modelos Fiscales](https://app.etendo.ai/fiscal-models){target="_blank"}**: el [**Modelo 303**](../modelo-303/modelo-303.md) (autoliquidación del IVA), el [**Modelo 349**](../modelo-349/modelo-349.md) (operaciones intracomunitarias) y el [**Modelo 390**](../modelo-390/modelo-390.md) (resumen anual del IVA) *(beta)*. Son los modelos de la AEAT: los de las Haciendas Forales no están disponibles. Ver [Modelos Fiscales](../modelos-fiscales/modelos-fiscales.md).
 
 ## Dónde lo vas a usar
 
