@@ -1,5 +1,8 @@
 ---
 title: ¿Qué es la sección Compras?
+description: >-
+  Descubre qué gestiona la sección Compras de Etendo y cómo se relacionan
+  pedidos, albaranes, facturas, devoluciones y facturas rectificativas.
 tags:
   - Compras
   - Operaciones
@@ -39,6 +42,7 @@ Además de estos documentos, la sección incluye una ventana de consulta:
 
 - **Al pedir mercancía o un servicio a un proveedor** — creas un pedido de compra, que después puedes confirmar para generar el albarán de recepción y la factura correspondiente. Ver [Crear un pedido de compra](../crear-un-pedido-de-compra/crear-un-pedido-de-compra.md).
 - **Al recibir la factura del proveedor** — subes el PDF y Copilot, el agente de IA integrado en la interfaz de Etendo (un agente dentro de la propia plataforma que te ayuda a consultar información y a ejecutar acciones sin salir del sistema), lee sus datos y completa la factura por ti (ver [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md)). También puedes registrarla a mano o generarla desde el pedido. Después haces seguimiento del pago hasta saldarla.
+- **Al importar mercancía de fuera de la Unión Europea** — registras la factura del proveedor extranjero y la del transitario con los datos del DUA, y Etendo las envía al SII con el tipo que corresponde. Ver [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
 - **Al devolver mercancía** — registras una devolución de compra. Ver [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md).
 - **Al corregir un importe ya facturado** — registras la Factura Rectificativa que te envía el proveedor. Ver [Registrar una factura rectificativa](../registrar-una-factura-rectificativa/registrar-una-factura-rectificativa.md).
 - **Al comprobar que lo facturado coincide con lo recibido** — revisas qué línea de factura se emparejó con cada línea de albarán. Ver [Relación albarán-factura](../relacion-albaran-factura/relacion-albaran-factura.md).
@@ -50,6 +54,7 @@ No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía
 - [Crear un pedido de compra](../crear-un-pedido-de-compra/crear-un-pedido-de-compra.md)
 - [Crear y gestionar albaranes de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md)
 - [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*
 - [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md)
 - [Gestionar tus facturas de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
 - [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)

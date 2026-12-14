@@ -82,7 +82,7 @@ Solo aparece si el proveedor de la factura es de fuera de la UE, o de Canarias, 
 
 ### ¿Puedo registrar importaciones si no estoy acogido al SII?
 
-Sí. **Importación con DUA** y sus bloques funcionan igual, y el **DUA** y la **Fecha DUA** no son obligatorios. Solo no tienes la pestaña **SIF** ni el envío.
+Sí. **Importación con DUA** y sus bloques funcionan igual, y el **Número DUA** y la **Fecha DUA** no son obligatorios. Solo no tienes la pestaña **SIF** ni el envío.
 
 ## Artículos Relacionados
 
