@@ -26,7 +26,7 @@ Sigue esta guía cuando necesites dar de alta algo que compras o vendes, ya sea 
     - **Tipo** *(obligatorio)* — viene en **Artículo**. Puedes elegir **Artículo**, **Servicio**, **Recurso** o **Gasto** (consulta [Qué tipo elegir](#que-tipo-elegir)).
     - **Categoría** *(obligatorio)* — viene con la categoría marcada como predeterminada. Las categorías te sirven para agrupar productos parecidos. Consulta [Crear y configurar una categoría de producto](../crear-una-categoria-de-producto/crear-una-categoria-de-producto.md).
     - **Unidad** *(obligatorio)* — viene en **Unidad**. Cámbiala si lo compras o lo vendes por peso o volumen, por ejemplo **Kilogramo**.
-    - **Grupo de impuesto** *(obligatorio)* — el impuesto que se aplica al producto en tus compras y ventas. Viene en **IVA Normal**.
+    - **Grupo de impuesto** *(obligatorio)* — el impuesto que se aplica al producto en tus compras y ventas. Viene en **IVA Normal**. Ver [Categorías de Impuesto](../../../../impuestos/categorias-de-impuesto/categorias-de-impuesto.md).
     - **Almacenable** — márcala si guardas el producto en tu almacén y quieres saber cuánto te queda. Viene marcada.
     - **Retornable** — márcala si el producto se puede devolver, a tu proveedor o de tu cliente. Viene marcada.
     - **Activo** — mientras esté marcada, el producto aparece para usarlo en documentos nuevos. Viene marcada.
