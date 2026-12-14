@@ -9,6 +9,7 @@ tags:
     - Modelo 390
     - Etendo
     - Cómo hacer
+features: [fiscal-model-390]
 ---
 
 # Modelo 390
