@@ -76,6 +76,8 @@ Si a un cliente le emites normalmente un tipo de factura distinto, por ejemplo f
 
 Si una factura lleva un impuesto exento, Etendo te avisa con el mensaje *"Debería indicarse una causa de exención"*. Abre la pestaña **SIF** de la factura y, en la sección **SII**, elige la **Causa exención** (por ejemplo, *E2 - Exenta por el artículo 21 de la Ley del IVA*) antes de confirmarla.
 
+Si importas mercancía de fuera de la UE, el DUA y la factura del transitario se envían al SII con tipos propios (F5 y F1). Consulta [Registrar una factura de importación con DUA](../../operaciones/compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
+
 El panel **Estado** te confirma que el SII está activo en **Producción** y resume el territorio fiscal, la Hacienda, la validez del certificado y la fecha de activación. Para saber qué facturas aceptó Hacienda y cuáles tienen algún problema, revisa el [Monitor Fiscal](../monitor-fiscal/monitor-fiscal.md#pestana-sii).
 
 ## Cómo se Envían tus Facturas

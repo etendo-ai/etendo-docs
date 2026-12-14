@@ -1,5 +1,13 @@
 ---
 title: Operaciones
+description: >-
+    Gestiona en Etendo tus compras a proveedores y el control de stock:
+    pedidos, albaranes, facturas de compra, productos y almacenes.
+tags:
+    - Operaciones
+    - Compras
+    - Inventario
+    - Etendo
 hide:
     - navigation
     - toc
@@ -53,6 +61,14 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
     Registra lo que le debes al proveedor, de forma directa o desde un pedido o un albarán de compra.
 
     [:octicons-arrow-right-24: Leer más](compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+
+-   :material-earth:{ .lg .middle } **Registrar una factura de importación con DUA**
+
+    ---
+
+    Registra la factura del proveedor extranjero y la del transitario con el DUA, y envíalas al SII con el tipo correcto. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md)
 
 -   :material-cash-plus:{ .lg .middle } **Añadir pagos a tu factura de compra**
 
@@ -202,7 +218,7 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     ---
 
-    Registra salidas de stock que no son una venta, como mercadería dañada o uso interno.
+    Registra salidas de stock que no son una venta, como mercancía dañada o uso interno.
 
     [:octicons-arrow-right-24: Leer más](inventario/consumo-interno/consumo-interno.md)
 

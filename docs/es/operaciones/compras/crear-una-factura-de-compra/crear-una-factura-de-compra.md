@@ -18,6 +18,8 @@ Puedes registrarla de tres formas: subiendo el PDF para que Copilot la complete 
 
 No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, puedes crearlo mientras registras la factura, tanto a mano como con Copilot.
 
+Si la factura es de una importación de fuera de la UE con DUA, por ejemplo la del transitario, consulta [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
+
 ```mermaid
 flowchart LR
   S[Subir PDF] -->|Copilot| F[Factura en Borrador]
