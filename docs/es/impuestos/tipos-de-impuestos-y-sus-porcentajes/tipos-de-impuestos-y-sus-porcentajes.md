@@ -81,6 +81,8 @@ Cada Categoría de Impuesto define:
 - **Tipo de tasa** — Cero, Exento, General, Incrementado 1, Incrementado 2, No sujeto, Normal, Reducido o Super reducido.
 - **Declarable SII** — si las operaciones con esta categoría deben declararse al [SII](../sii/sii.md).
 
+Para saber qué categoría elegir en cada producto, consulta [Categorías de Impuesto](../categorias-de-impuesto/categorias-de-impuesto.md).
+
 ## Artículos Relacionados
 
 - [SII](../sii/sii.md)

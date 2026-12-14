@@ -52,6 +52,14 @@ Todo lo que necesitas para gestionar la fiscalidad de tu organización en Etendo
 
     [:octicons-arrow-right-24: Leer más](tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md)
 
+-   :material-shape-outline:{ .lg .middle } **Categorías de Impuesto**
+
+    ---
+
+    Consulta qué categoría de impuesto elegir en cada producto y cuál viene por defecto.
+
+    [:octicons-arrow-right-24: Leer más](categorias-de-impuesto/categorias-de-impuesto.md)
+
 </div>
 
 ## Sistemas de Información Fiscal

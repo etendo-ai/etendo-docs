@@ -32,7 +32,7 @@ Nivel dentro de un régimen fiscal: **General**/**Normal**, **Reducido**, **Supe
 
 ## Categoría de Impuesto
 
-Agrupa impuestos según su naturaleza fiscal, combinando un **Tipo de impuesto**, un tipo de operación y un **Tipo de tarifa**. Se usa para clasificar y filtrar impuestos, y para marcar si son declarables ante el SII.
+Agrupa impuestos según su naturaleza fiscal, combinando un **Tipo de impuesto**, un tipo de operación y un **Tipo de tarifa**. Se usa para clasificar y filtrar impuestos, y para marcar si son declarables ante el SII. Ver [Categorías de Impuesto](../categorias-de-impuesto/categorias-de-impuesto.md).
 
 ## Territorio fiscal
 

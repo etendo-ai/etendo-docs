@@ -184,6 +184,7 @@ plugins:
                 - Glosario de Impuestos: impuestos/glosario-de-impuestos/glosario-de-impuestos.md
                 - Cómo Activar tu Sistema Fiscal: impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal.md
                 - Tipos de Impuestos y sus Porcentajes: impuestos/tipos-de-impuestos-y-sus-porcentajes/tipos-de-impuestos-y-sus-porcentajes.md
+                - Categorías de Impuesto: impuestos/categorias-de-impuesto/categorias-de-impuesto.md
                 - SII: impuestos/sii/sii.md
                 - TicketBAI: impuestos/ticketbai/ticketbai.md
                 - VERI*FACTU: impuestos/verifactu/verifactu.md
