@@ -7,6 +7,7 @@ tags:
     - Modelos Fiscales
     - Etendo
     - Gestión
+features: [fiscal-model-390]
 ---
 
 # Modelos Fiscales
