@@ -36,10 +36,19 @@ El **esquema contable** reúne las reglas con las que Etendo lleva tu contabilid
 </figure>
 
 - **Valores por defecto** — las cuentas que Etendo usa por defecto, agrupadas en **Banco**, **Diario**, **Contactos**, **Impuestos**, **Producto**, **Activos**, **Proyecto**, **Almacén** y **Otras cuentas**. Por ejemplo, en **Contactos** está la **Cuenta a cobrar** de tus clientes y en **Impuestos**, el **IVA repercutido** y el **IVA soportado**.
-- **Dimensiones** — las dimensiones contables **Proyecto** y **Centro de coste**. Cada una se activa o desactiva con su interruptor.
+- **Dimensiones** — las dimensiones contables **Proyecto** y **Centro de coste**. Ver [Activar las dimensiones Centro de coste y Proyecto](#activar-las-dimensiones-centro-de-coste-y-proyecto).
 - **Cuentas generales** — las cuentas de **Cuentas de suspenso**, **Balanceo de moneda** y **Cierre de ejercicio**.
 
 Para cambiar una cuenta, haz clic en el campo y búscala por su número o su nombre. El botón **Guardar cambios**, arriba a la derecha, guarda lo que hayas cambiado.
+
+## Activar las dimensiones Centro de coste y Proyecto
+
+Las dimensiones **Centro de coste** y **Proyecto** vienen **desactivadas** por defecto. Mientras estén desactivadas, no puedes indicar un centro de costos ni un proyecto en tus documentos, aunque ya los hayas creado.
+
+1. En la pestaña **Dimensiones**, activa el interruptor de la dimensión que vas a usar.
+2. Haz clic en **Guardar cambios**.
+
+Con la dimensión activa, los campos **Centro de costos** y **Proyecto** aparecen en tus documentos. Por ejemplo, en una factura de venta, al hacer clic en **Mostrar más datos**.
 
 !!! info "Para tu asesor"
     - Las cuentas de **Valores por defecto** son las que Etendo asigna por defecto. Por ejemplo, la sección **Activos** (682 y 282) da las cuentas de **Amortización** y **Amortización acumulada** de cada categoría de activo nueva.
