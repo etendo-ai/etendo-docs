@@ -8,6 +8,7 @@ tags:
     - Operaciones
     - Proveedores
     - Etendo
+features: [sii-import-dua]
 ---
 
 # Documentos de compra: preguntas frecuentes
