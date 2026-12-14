@@ -8,7 +8,7 @@ hide:
 
 # Tesorería
 
-Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y pagos, cuentas, extractos bancarios, conciliación y condiciones de pago.
+Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y pagos, cuentas, extractos bancarios, conciliación, condiciones de pago e informes.
 
 ## Introducción
 
@@ -18,7 +18,7 @@ Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y
 
     ---
 
-    Descubre qué gestiona la sección Tesorería: cobros y pagos, cuentas, extractos, conciliación y condiciones de pago.
+    Descubre qué gestiona la sección Tesorería: cobros y pagos, cuentas, extractos, conciliación, condiciones de pago e informes.
 
     [:octicons-arrow-right-24: Leer más](que-es-tesoreria/que-es-tesoreria.md)
 
@@ -155,5 +155,19 @@ Todo lo que necesitas para gestionar el dinero de tu empresa en Etendo: cobros y
     Consulta los plazos que trae Etendo y crea los tuyos para que cada factura calcule sola su vencimiento.
 
     [:octicons-arrow-right-24: Leer más](como-configurar-las-condiciones-de-pago/como-configurar-las-condiciones-de-pago.md)
+
+</div>
+
+## Informes
+
+<div class="grid cards" markdown>
+
+-   :material-chart-timeline-variant:{ .lg .middle } **Consultar la antigüedad de cobros y pagos**
+
+    ---
+
+    Mira cuánto te deben tus clientes y cuánto debes a tus proveedores, separado por días de retraso. Funcionalidad en beta.
+
+    [:octicons-arrow-right-24: Leer más](como-consultar-la-antiguedad-de-cobros-y-pagos/como-consultar-la-antiguedad-de-cobros-y-pagos.md)
 
 </div>

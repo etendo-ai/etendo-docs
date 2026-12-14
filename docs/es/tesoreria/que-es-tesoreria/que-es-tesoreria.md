@@ -8,7 +8,7 @@ tags:
 
 # ¿Qué es la sección Tesorería?
 
-La sección **Tesorería** es donde Etendo centraliza el dinero de tu empresa: tus cuentas de banco, tarjeta y caja, todo lo que entra y sale de ellas, la conciliación contra tu banco, el seguimiento global de cobros y pagos, y las condiciones de pago con las que se calcula el vencimiento de cada factura.
+La sección **Tesorería** es donde Etendo centraliza el dinero de tu empresa: tus cuentas de banco, tarjeta y caja, todo lo que entra y sale de ellas, la conciliación contra tu banco, el seguimiento global de cobros y pagos, las condiciones de pago con las que se calcula el vencimiento de cada factura y los informes de antigüedad.
 
 ```mermaid
 flowchart LR
@@ -23,10 +23,12 @@ Cada cuenta mantiene su propio saldo y su propio historial. Cuando conectas un b
 ## Qué incluye esta sección
 
 - **Cobro** y **Pago** — el listado global de cobros a clientes y pagos a proveedores de todas tus cuentas, más allá de una cuenta en particular.
+- **Remesas** — agrupa cobros a clientes o pagos a proveedores en un fichero SEPA para enviarlo a tu banco. Ver [Crear y enviar una remesa SEPA](../como-crear-y-enviar-una-remesa-sepa/como-crear-y-enviar-una-remesa-sepa.md).
 - **Cuentas** — el listado de todas tus cuentas (bancos, tarjetas y cajas), con su saldo, su moneda y sus pendientes de conciliar. Desde aquí das de alta cuentas nuevas y accedes al detalle de cada una.
 - **Extracto bancario** — los archivos de extracto que importas para una cuenta, línea por línea, o que descargas para tu propio registro.
 - **Conciliación bancaria** — el cruce entre las líneas del extracto y tus movimientos, pagos y cobros, con sugerencias automáticas (**Automatch**), reglas de matcheo para casos recurrentes, y conciliación manual.
 - **Condiciones de pago** — los plazos que das a tus clientes o que te dan tus proveedores, con los que Etendo calcula cuándo vence cada factura.
+- **Informes** — la antigüedad de cobros y de pagos: lo que te deben y lo que debes, separado por días de retraso. Ver [Consultar la antigüedad de cobros y pagos](../como-consultar-la-antiguedad-de-cobros-y-pagos/como-consultar-la-antiguedad-de-cobros-y-pagos.md).
 
 ## Recursos y próximos pasos
 

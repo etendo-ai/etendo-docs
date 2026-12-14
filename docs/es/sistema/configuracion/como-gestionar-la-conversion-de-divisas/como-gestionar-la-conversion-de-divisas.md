@@ -17,6 +17,10 @@ tags:
 
 En **Conversión de divisas** ves a cuánto se cambia cada moneda con la de tu empresa. Si trabajas con una moneda que Etendo no actualiza solo, registras tú su tasa para poder emitir y recibir documentos en ella.
 
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1em 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/fCZFBftq3Gc" title="Cómo gestionar la conversión de divisas en Etendo" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+</div>
+
 <!-- TODO: confirmar qué roles pueden crear, modificar y eliminar tasas, y añadir el enlace a Acceso por rol como en Cómo configurar las condiciones de pago. -->
 
 ## Consultar tus divisas y sus tasas
