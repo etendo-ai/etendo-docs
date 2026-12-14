@@ -16,6 +16,9 @@ Un **centro de costos** es un área de tu negocio de la que quieres conocer sus 
 
 Es opcional: Etendo funciona sin centros de costos, y la lista está vacía hasta que creas los tuyos. Crea uno solo para cada área que quieras seguir por su cuenta.
 
+!!! warning "Activa primero la dimensión Centro de coste"
+    Para poder elegir un centro de costos en tus documentos, la dimensión **Centro de coste** tiene que estar activa en **[Esquema contable](https://app.etendo.ai/general-ledger-configuration){target="_blank"}**, pestaña **Dimensiones**. Viene desactivada por defecto. Con la dimensión activa, en una factura el campo **Centro de costos** aparece al hacer clic en **Mostrar más datos**. Consulta [Cómo revisar el esquema contable](../como-revisar-el-esquema-contable/como-revisar-el-esquema-contable.md#activar-las-dimensiones-centro-de-coste-y-proyecto).
+
 - Solo el rol **Administrador** ve esta ventana. Consulta [Acceso por rol](../../sistema/configuracion/glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md#acceso-por-rol).
 
 ## Consultar tus centros de costos
@@ -68,6 +71,7 @@ En la ficha también tienes el botón **Eliminar** (el icono de la papelera).
 
 ## Artículos Relacionados
 
+- [Cómo revisar el esquema contable](../como-revisar-el-esquema-contable/como-revisar-el-esquema-contable.md) — donde activas la dimensión Centro de coste.
 - [Gestionar tu plan de cuentas](../gestionar-tu-plan-de-cuentas/gestionar-tu-plan-de-cuentas.md)
 - [Glosario de Finanzas](../glosario-de-finanzas/glosario-de-finanzas.md)
 
