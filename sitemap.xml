@@ -229,6 +229,12 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/impuestos/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/impuestos/categorias-de-impuesto/categorias-de-impuesto/</loc>
+        <lastmod>2026-12-14</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/impuestos/categorias-de-impuesto/categorias-de-impuesto/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal/</loc>
         <lastmod>2026-12-14</lastmod>
         <changefreq>daily</changefreq>
