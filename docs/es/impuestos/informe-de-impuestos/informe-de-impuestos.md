@@ -8,6 +8,7 @@ tags:
     - IVA
     - Informe de Impuestos
     - Etendo
+features: [dynamic-tax-report]
 ---
 
 # Cómo consultar el Informe de Impuestos
