@@ -105,7 +105,7 @@ Si necesitas más espacio para el formulario, contrae el panel con el botón que
 
 Si el producto todavía no tiene movimientos, el panel muestra «Sin movimientos de stock» y dos accesos directos:
 
-- **Ajustar stock** — abre un [inventario físico](../inventario-fisico/inventario-fisico.md) nuevo para registrar lo que tienes en el almacén.
+- **Ajustar stock** — abre un [inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) nuevo para registrar lo que tienes en el almacén.
 - **Reponer stock** — abre un [pedido de compra](../../compras/crear-un-pedido-de-compra/crear-un-pedido-de-compra.md) nuevo para pedírselo a tu proveedor.
 
 ## Acciones disponibles

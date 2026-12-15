@@ -55,7 +55,7 @@ Un almacén recién creado muestra la valoración en 0,00 € y las pestañas va
 | **Editar** | Fila de la lista, o abriendo el almacén | Abre la ficha para cambiar sus datos. Guarda con **Guardar**. |
 | **Eliminar** | Fila de la lista, o icono de papelera en la ficha | Borra el almacén, tras confirmar en la ventana **Eliminar registro**. Si el almacén ya tiene movimientos, Etendo no deja eliminarlo. |
 
-Para registrar lo que tienes en un almacén, usa un [inventario físico](../inventario-fisico/inventario-fisico.md). Para pasar mercancía de un almacén a otro, usa un [movimiento entre almacenes](../movimiento-de-almacenes/movimiento-de-almacenes.md).
+Para registrar lo que tienes en un almacén, usa un [inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md). Para pasar mercancía de un almacén a otro, usa un [movimiento entre almacenes](../crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md).
 
 ## Artículos Relacionados
 

@@ -53,7 +53,7 @@ Cuando termines de completar el formulario, haz clic en **Guardar**.
   <figcaption>Ficha de un almacén recién guardado, todavía sin movimientos de stock.</figcaption>
 </figure>
 
-Al guardar, el almacén queda disponible para registrar su stock. Puedes hacerlo de dos formas: con un recuento desde la ventana [Inventario físico](../../inventario-fisico/inventario-fisico.md), o registrando lo que te llega de tus proveedores, porque el stock se suma al confirmar el [albarán de compra](../../../compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md).
+Al guardar, el almacén queda disponible para registrar su stock. Puedes hacerlo de dos formas: con un recuento desde la ventana [Inventario físico](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md), o registrando lo que te llega de tus proveedores, porque el stock se suma al confirmar el [albarán de compra](../../../compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md).
 
 ## Editar o eliminar un almacén
 
