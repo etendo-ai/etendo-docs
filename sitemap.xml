@@ -415,22 +415,22 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/almacenes/crear-un-almacen/crear-un-almacen/"/>
     </url>
     <url>
-        <loc>https://help.etendo.ai/operaciones/inventario/consumo-interno/consumo-interno/</loc>
+        <loc>https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos/</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/consumo-interno/consumo-interno/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos/"/>
     </url>
     <url>
-        <loc>https://help.etendo.ai/operaciones/inventario/inventario-fisico/inventario-fisico/</loc>
+        <loc>https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos/</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/inventario-fisico/inventario-fisico/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos/"/>
     </url>
     <url>
-        <loc>https://help.etendo.ai/operaciones/inventario/movimiento-de-almacenes/movimiento-de-almacenes/</loc>
+        <loc>https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes/</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/movimiento-de-almacenes/movimiento-de-almacenes/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes/"/>
     </url>
     <url>
         <loc>https://help.etendo.ai/operaciones/inventario/productos/</loc>
