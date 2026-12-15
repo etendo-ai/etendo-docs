@@ -17,34 +17,31 @@ tags:
 
 En **Conversión de divisas** ves a cuánto se cambia cada moneda con la de tu empresa. Si trabajas con una moneda que Etendo no actualiza solo, registras tú su tasa para poder emitir y recibir documentos en ella.
 
-<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1em 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/fCZFBftq3Gc" title="Cómo gestionar la conversión de divisas en Etendo" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-</div>
-
 <!-- TODO: confirmar qué roles pueden crear, modificar y eliminar tasas, y añadir el enlace a Acceso por rol como en Cómo configurar las condiciones de pago. -->
 
 ## Consultar tus divisas y sus tasas
 
 <figure markdown="span">
-  ![Ventana Conversión de divisas con una fila por divisa: ARS, JPY y PEN con la etiqueta Manual, GBP y USD con la etiqueta Automática, y PEN abierta con una tasa Vigente y otra Histórico](assets/como-gestionar-la-conversion-de-divisas-1.png)
+  ![Ventana Conversión de divisas con las columnas Divisa, Tipo de cambio, Vigente desde y Acciones: ARS, JPY y PEN con la etiqueta Manual y el botón Nueva tasa, GBP y USD con la etiqueta Automática, y PEN abierta con una tasa Vigente y otra Histórico](assets/como-gestionar-la-conversion-de-divisas-1.png)
   <figcaption>Cada divisa ocupa una fila; al abrirla ves todas sus tasas.</figcaption>
 </figure>
 
 1. En el menú lateral, dentro de **Configuración**, haz clic en **[Conversión de divisas](https://app.etendo.ai/conversion-rates){target="_blank"}**.
-2. Revisa la lista. Cada divisa ocupa una fila, y en ella ves:
-    - El símbolo, el código y el nombre de la divisa.
-    - Una etiqueta con su origen: **Automática** o **Manual** (lo explicamos debajo).
-    - A la derecha, la tasa que rige ahora, por ejemplo `1 EUR = 3,9500 S/.`, y desde cuándo rige.
-3. Haz clic en una divisa para abrirla y ver todas sus tasas. Cada fila es un periodo, con estas columnas:
+2. Revisa la lista. Cada divisa ocupa una fila, con estas columnas:
+    - **Divisa** — el código y el nombre de la divisa, con una etiqueta que indica su origen: **Automática** o **Manual** (lo explicamos debajo).
+    - **Tipo de cambio** — la tasa que rige ahora, por ejemplo `3,9500 PEN` por 1 EUR.
+    - **Vigente desde** — la fecha y la hora desde las que rige esa tasa.
+    - **Acciones** — el botón **+ Nueva tasa**, solo en las divisas manuales.
+3. Haz clic en la flecha de una divisa para abrirla y ver todas sus tasas. Cada fila es un periodo, con estas columnas:
     - **Válido desde** y **Válido hasta** — la fecha y la hora en que empieza y termina la tasa. Si la tasa no tiene fin, verás `—`.
-    - **1 EUR =** — cuántas unidades de la divisa equivalen a una de tu moneda.
-    - **1 [divisa] = EUR** — la conversión al revés, en la misma fila.
     - **Estado** — **Vigente** si es la tasa que rige ahora, o **Histórico** si ya no rige.
+    - **1 EUR =** — cuántas unidades de la divisa equivalen a una de tu moneda.
+    - **1 [divisa] =** — la conversión al revés, en euros, en la misma fila.
 
-Para encontrar una tasa concreta, usa los filtros de la barra superior: **Divisa**, **Periodo** (por defecto, las tasas que empezaron en los últimos 30 días) y **Estado**.
+Para encontrar una tasa concreta, usa los filtros de la barra superior: **Divisa**, **Estado** y **Periodo** (por defecto, las tasas que empezaron en los últimos 30 días).
 
 !!! info "Fechas y horas en tu zona horaria"
-    Las fechas y horas se muestran en la zona horaria de tu ordenador, que aparece con su nombre junto a ellas.
+    Las fechas y horas se muestran en la zona horaria de tu navegador. La ves en la cabecera de la columna **Vigente desde** y en el campo **Zona horaria** de cada ventana.
 
 ### Divisas automáticas y manuales
 
@@ -56,17 +53,17 @@ Para encontrar una tasa concreta, usa los filtros de la barra superior: **Divisa
 ## Añadir una divisa nueva
 
 <figure markdown="span">
-  ![Ventana Nueva divisa con la Moneda origen EUR, la Moneda destino ARS, la Tasa 1580, el Válido desde de ahora y el resumen de la tasa que se crea](assets/como-gestionar-la-conversion-de-divisas-2.png){ width=420 }
-  <figcaption>Ventana Nueva divisa, completada para empezar a trabajar en ARS.</figcaption>
+  ![Ventana Nueva divisa con el Origen EUR, la Moneda destino MXN, el Tipo de cambio 21,5, el Válido desde de ahora, la Zona horaria y el resumen de la tasa que se crea](assets/como-gestionar-la-conversion-de-divisas-2.png)
+  <figcaption>Ventana Nueva divisa, completada para empezar a trabajar en MXN.</figcaption>
 </figure>
 
 Si un cliente o un proveedor trabaja contigo en una moneda que todavía no tiene tasa, añádela aquí con su primera tasa:
 
 1. Haz clic en **+ Nueva divisa**.
-2. **Moneda origen** ya viene con la moneda de tu empresa y no se puede cambiar.
+2. **Origen** ya viene con la moneda de tu empresa y no se puede cambiar.
 3. Elige la **Moneda destino**. Solo aparecen las divisas que todavía no tienen tasas. USD y GBP no aparecen porque Etendo las descarga solo.
-4. Completa **Tasa** *(obligatorio)*: cuántas unidades de la moneda destino equivalen a una de tu moneda. Por ejemplo, `1580` si 1 EUR vale 1.580 ARS.
-5. Revisa **Válido desde** *(obligatorio)*: viene con la fecha y la hora actuales. Como es la primera tasa de la divisa, puedes cambiarlo a un momento anterior, pero no a uno futuro.
+4. Completa **Tipo de cambio** *(obligatorio)*: cuántas unidades de la moneda destino equivalen a una de tu moneda. Por ejemplo, `21,5` si 1 EUR vale 21,50 MXN.
+5. Revisa **Válido desde** *(obligatorio)*: viene con la fecha y la hora actuales. Como es la primera tasa de la divisa, puedes cambiarlo a un momento anterior, pero no a uno futuro. A su lado, **Zona horaria** muestra la de tu navegador y no se cambia.
 6. Revisa el resumen con la tasa que se crea. Etendo la guarda en los dos sentidos, de tu moneda a la divisa y de la divisa a tu moneda.
 7. Haz clic en **Crear divisa**.
 
@@ -75,15 +72,15 @@ La divisa aparece en la lista con la etiqueta **Manual**, y ya puedes elegirla e
 ## Registrar una tasa nueva
 
 <figure markdown="span">
-  ![Ventana Nueva tasa de PEN con la tasa vigente de 3,95 debajo de las monedas, la Tasa nueva 3,98 y el resumen que indica hasta cuándo rige la tasa anterior](assets/como-gestionar-la-conversion-de-divisas-3.png){ width=420 }
+  ![Ventana Nueva tasa de PEN con la tasa vigente de 3,95 junto a las monedas, el Tipo de cambio nuevo 3,98 y el resumen que indica hasta cuándo rige la tasa anterior](assets/como-gestionar-la-conversion-de-divisas-3.png)
   <figcaption>Al registrar una tasa nueva, el resumen te muestra hasta cuándo rige la anterior.</figcaption>
 </figure>
 
 Cuando cambie el tipo de cambio de una divisa manual, registra la tasa nueva. La anterior se cierra sola.
 
-1. En la fila de la divisa, haz clic en **+ Nueva tasa**. Este enlace solo aparece en las divisas manuales.
-2. Las monedas ya vienen completadas. Debajo ves la tasa que rige ahora.
-3. Completa **Tasa** *(obligatorio)*.
+1. En la fila de la divisa, haz clic en **+ Nueva tasa**, en la columna **Acciones**. Este botón solo aparece en las divisas manuales.
+2. Las monedas ya vienen completadas. A su derecha ves la tasa que rige ahora y desde cuándo.
+3. Completa **Tipo de cambio** *(obligatorio)*.
 4. Revisa **Válido desde** *(obligatorio)*: viene con la fecha y la hora actuales.
 5. Revisa el resumen: verás la tasa que se crea y hasta cuándo queda la tasa anterior.
 6. Haz clic en **Crear tasa**.
@@ -112,7 +109,7 @@ Por ejemplo, con PEN:
 ## Modificar o eliminar una tasa
 
 <figure markdown="span">
-  ![Divisa PEN abierta con la tasa vigente resaltada y, a su derecha, los iconos de lápiz y papelera](assets/como-gestionar-la-conversion-de-divisas-4.png)
+  ![Divisa PEN abierta con la tasa vigente resaltada y, al final de su fila, los iconos de lápiz y papelera](assets/como-gestionar-la-conversion-de-divisas-4.png)
   <figcaption>Iconos para modificar y eliminar una tasa manual.</figcaption>
 </figure>
 
@@ -121,17 +118,17 @@ Pasa el cursor por una tasa manual, vigente o histórica, y verás el lápiz par
 ### Modificar el valor de una tasa
 
 <figure markdown="span">
-  ![Ventana Modificar tasa de PEN con la Tasa 3,96, las fechas Válido desde y Válido hasta bloqueadas y el resumen del cambio de 3,9500 a 3,9600](assets/como-gestionar-la-conversion-de-divisas-5.png){ width=420 }
-  <figcaption>En Modificar tasa solo puedes cambiar la tasa; las fechas no se tocan.</figcaption>
+  ![Ventana Modificar tasa de PEN con el Tipo de cambio 3,96, las fechas Válido desde y Válido hasta bloqueadas, el resumen del cambio de 3,9500 a 3,9600 y el aviso de que se pedirá confirmación](assets/como-gestionar-la-conversion-de-divisas-5.png)
+  <figcaption>En Modificar tasa solo puedes cambiar el tipo de cambio; las fechas no se tocan.</figcaption>
 </figure>
 
-1. Haz clic en el lápiz. Se abre la ventana **Modificar tasa** con las fechas a la vista: solo puedes cambiar la **Tasa**.
+1. Haz clic en el lápiz. Se abre la ventana **Modificar tasa** con las fechas a la vista: solo puedes cambiar el **Tipo de cambio**.
 2. Escribe la tasa nueva. El resumen te muestra el cambio, por ejemplo `EUR → PEN · 3,9500 → 3,9600`.
 3. Haz clic en **Guardar cambios**.
 4. En **¿Confirma el cambio de tasa?**, revisa el cambio y el periodo, y haz clic en **Confirmar cambio**. Si prefieres revisarlo otra vez, haz clic en **Volver**: no se guarda nada.
 
 <figure markdown="span">
-  ![Diálogo ¿Confirma el cambio de tasa? con el cambio de 3,9500 a 3,9600, el periodo y el aviso sobre los documentos ya creados, y los botones Volver y Confirmar cambio](assets/como-gestionar-la-conversion-de-divisas-6.png){ width=420 }
+  ![Diálogo ¿Confirma el cambio de tasa? con el cambio de 3,9500 a 3,9600, el periodo y el aviso sobre los documentos ya creados, y los botones Volver y Confirmar cambio](assets/como-gestionar-la-conversion-de-divisas-6.png)
   <figcaption>Etendo te pide confirmar antes de guardar el cambio.</figcaption>
 </figure>
 
