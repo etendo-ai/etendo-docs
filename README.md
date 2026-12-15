@@ -14,7 +14,7 @@ version-specific documentation straight into your LLM / coding assistant. This
 repository is published as a Context7 library so any MCP-capable agent can pull
 the Etendo agentic docs on demand.
 
-- **Library ID:** `/etendosoftware/etendo-docs`
+- **Library ID:** `/etendo-ai/etendo-docs`
 - **Indexed content:** the `agentic/` folder only (configured in
   [`context7.json`](./context7.json)).
 - **Auto-refresh:** every push to `main` triggers a re-index via the
@@ -57,7 +57,7 @@ Once the MCP server is connected, reference this library in any prompt. Two ways
 
    ```text
    How do I configure the MCP treasury tools in Etendo?
-   use library /etendosoftware/etendo-docs
+   use library /etendo-ai/etendo-docs
    ```
 
 2. **Let Context7 resolve it** — mention "Etendo" and add `use context7`:
