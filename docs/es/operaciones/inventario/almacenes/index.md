@@ -42,7 +42,7 @@ Al abrir un almacén ves:
     - **Valoración total** — cuánto vale lo que tienes en ese almacén: el stock de cada producto por su costo actual, sumado.
     - **Productos con stock** — cuántos productos tienen existencias en ese almacén.
 - **Pestaña Productos** — el stock de cada producto en el almacén, con su **Unidad**, **Stock**, **Coste** y **Valoración**.
-- **Pestaña Transacciones** — el historial de entradas y salidas: **Fecha**, **Tipo** (por ejemplo **Movimiento entrada**, **Movimiento salida**, **Inventario entrante** o **Consumo interno**), el **Documento** que lo originó, el **Producto** y la **Cantidad**. Haz clic en el documento para abrirlo.
+- **Pestaña Transacciones** — el historial de entradas y salidas: **Fecha**, **Tipo** (por ejemplo **Movimiento entrada**, **Movimiento salida**, **Inventario entrante**, **Consumo interno** o **Envío a cliente**), el **Documento** que lo originó, el **Producto** y la **Cantidad**. Haz clic en el documento para abrirlo.
 - **Pestaña Contabilidad** — la cuenta contable de **Diferencias de almacén** asociada a ese almacén.
 - **Pestaña Adjuntos** — archivos asociados al almacén.
 

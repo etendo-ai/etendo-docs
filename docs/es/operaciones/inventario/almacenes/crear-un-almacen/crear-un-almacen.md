@@ -60,6 +60,8 @@ Al guardar, el almacén queda disponible para registrar su stock. Puedes hacerlo
 - **Editar** — abre el almacén desde la lista, o pasa el cursor sobre su fila y haz clic en **Editar**. Cambia lo que necesites y haz clic en **Guardar**.
 - **Eliminar** — pasa el cursor sobre su fila y haz clic en **Eliminar**, o usa el icono de papelera dentro del almacén, y confirma en la ventana **Eliminar registro**. Si el almacén ya tiene movimientos de stock, Etendo no deja eliminarlo.
 
+Un almacén no se puede desactivar: si deja de usarse pero ya tiene movimientos, se queda en la lista.
+
 ---
 
 ## Artículos Relacionados

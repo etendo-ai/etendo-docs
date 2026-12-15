@@ -34,13 +34,13 @@ El stock se gestiona **por almacén**: cada almacén mantiene su propio stock de
   <figcaption>Menú de Inventario expandido en la barra lateral, con todas sus ventanas.</figcaption>
 </figure>
 
-- **Producto** — el maestro central de todo lo que vendes o compras: su tipo (con o sin stock), su categoría, su unidad de medida y sus tarifas de precio.
-- **Categoría del producto** — agrupa tus productos parecidos, por ejemplo «Cuerdas» o «Mochilas y accesorios».
-- **Tarifa** — tus listas de precios de venta y de compra, con el precio de cada producto en cada una.
-- **Almacén** — tus ubicaciones físicas de stock, cada una con su propia valoración y su historial de movimientos.
-- **Inventario físico** — concilia el stock que el sistema tiene registrado con el que cuentas realmente en un almacén.
-- **Consumo interno** — registra salidas de stock que no son una venta, como mercancía dañada o uso interno.
-- **Movimiento entre almacenes** — transfiere stock de un almacén a otro sin que sea una venta ni una compra.
+- **[Producto](../productos/index.md)** — el maestro central de todo lo que vendes o compras: su tipo (con o sin stock), su categoría, su unidad de medida y sus tarifas de precio.
+- **[Categoría del producto](../productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md)** — agrupa tus productos parecidos, por ejemplo «Cuerdas» o «Mochilas y accesorios».
+- **[Tarifa](../productos/gestionar-tarifas-de-producto/gestionar-tarifas-de-producto.md)** — tus listas de precios de venta y de compra, con el precio de cada producto en cada una.
+- **[Almacén](../almacenes/index.md)** — tus ubicaciones físicas de stock, cada una con su propia valoración y su historial de movimientos.
+- **[Inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md)** — concilia el stock que el sistema tiene registrado con el que cuentas realmente en un almacén.
+- **[Consumo interno](../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md)** — registra salidas de stock que no son una venta, como mercancía dañada o uso interno.
+- **[Movimiento entre almacenes](../crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md)** — transfiere stock de un almacén a otro sin que sea una venta ni una compra.
 - **Informes** — el informe de stock, para consultar y exportar lo que tienes en cada almacén.
 
 ## Acceso y roles
@@ -49,7 +49,7 @@ El acceso a las ventanas de Inventario depende del rol de cada usuario: por ejem
 
 ## Recursos y próximos pasos
 
-Para empezar a operar, define primero tus [categorías de producto](../productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md), después da de alta tus [productos](../productos/crear-un-producto/crear-un-producto.md) y por último tus [almacenes](../almacenes/crear-un-almacen/crear-un-almacen.md). Con esos tres elementos configurados, ya puedes empezar a registrar stock desde un [pedido de compra](../../compras/crear-un-pedido-de-compra/crear-un-pedido-de-compra.md), desde [Compras](../../compras/que-es-la-seccion-compras/que-es-la-seccion-compras.md) o desde un ajuste de inventario.
+Para empezar a operar, define primero tus [categorías de producto](../productos/crear-una-categoria-de-producto/crear-una-categoria-de-producto.md), después da de alta tus [productos](../productos/crear-un-producto/crear-un-producto.md) y por último tus [almacenes](../almacenes/crear-un-almacen/crear-un-almacen.md). Con esos tres elementos configurados, ya puedes empezar a registrar stock desde un [pedido de compra](../../compras/crear-un-pedido-de-compra/crear-un-pedido-de-compra.md), desde [Compras](../../compras/que-es-la-seccion-compras/que-es-la-seccion-compras.md) o desde un [inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md).
 
 ---
 
