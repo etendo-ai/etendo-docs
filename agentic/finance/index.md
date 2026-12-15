@@ -5,6 +5,7 @@
 This topic covers the Etendo GO finance domain as exposed through the MCP server. It maps the finance specs, actions and report tools available to an MCP-only agent, and links to focused sub-guides for the operational scenarios:
 
 - **[Treasury](./treasury.md)** — collect sales invoices and pay purchase invoices through the invoice payment actions (`registerPayment`, `confirmPayment`, `deletePayment` and their read helpers), manage the resulting payments, maintain financial accounts, and what is not available to agents.
+- **[Bank connection](./bank-connection.md)** — the PSD2 link between a financial account and its bank: connection states and codes, `bankConnectionGuide`, `syncBank`, `bankSyncStatus`, `disconnectBank`, `deleteBankConnection`, and what to tell a user who asks to connect an account or pay by bank (an agent never does either).
 - **[Bank reconciliation](./bank-reconciliation.md)** — load, process and edit bank statements with the `bank-statements` actions, and reconcile their lines with the `bank-reconciliation` actions.
 - **[Void or correct an issued invoice](./invoices.md)** — an issued invoice is never voided, edited or deleted: issue a credit note (factura rectificativa) with the corrective document type and `importOriginInvoiceLines`. Reactivating (`RE`) does not void it.
 
@@ -32,7 +33,7 @@ No additional configuration is needed beyond the base MCP server. The finance sp
 | `sales-invoice`, `purchase-invoice` | `header`, `paymentPlan`, `paymentDetails` | The invoice header carries the payment actions (`invoiceAccounts`, `invoicePaymentMethods`, `invoiceCreditSources`, `invoicePayments`, `currencyOptions`, `registerPayment`, `confirmPayment`, `deletePayment`). `paymentPlan` and `paymentDetails` are read-only | [Treasury](./treasury.md) |
 | `payment-in` | `finPayment`, `finPaymentScheduleDetail` | No create or edit. Buttons on `finPayment`: `aPRMProcessPayment` (Confirmar), `etprReactivatePayment` (Reactivar), `eTPRRemovePayment` (Eliminar: any status but `RPVOID` / `pisLocked`, reactivates a processed payment first, gives back no consumed credit). The invoice's `deletePayment` deletes a draft and gives its credit back | [Treasury](./treasury.md) |
 | `payment-out` | `header`, `lines`, `bankPayments` | No create or edit. Buttons on `header`: same as `payment-in`. Bank-initiated (PIS) payments are not available: bank and fiscal integrations stay limited for agents | [Treasury](./treasury.md) |
-| `financial-account` | `account`, `transaction`, `importedBankStatements`, `bankStatementLines`, `reconciliations`, `clearedItems` | `account` is writable (no invokable buttons); the other entities are read-only | [Treasury](./treasury.md) · [Bank reconciliation](./bank-reconciliation.md) |
+| `financial-account` | `account`, `transaction`, `importedBankStatements`, `bankStatementLines`, `reconciliations`, `clearedItems` | `account` is writable (no invokable buttons; bank connection actions: `bankConnectionGuide`, `syncBank`, `bankSyncStatus`, `disconnectBank`, `deleteBankConnection`); the other entities are read-only | [Treasury](./treasury.md) · [Bank connection](./bank-connection.md) · [Bank reconciliation](./bank-reconciliation.md) |
 | `payment-term` | `header` | Writable | [Treasury](./treasury.md) |
 | `conversion-rates` | `conversionRate` | Read-only | [Treasury](./treasury.md) |
 
