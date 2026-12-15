@@ -51,7 +51,7 @@ Para el resto de la cabecera, consulta [Crear una factura de venta](../crear-una
 ### Si los pedidos tienen descuento global
 
 !!! info "También en las facturas de compra"
-    El descuento global, los avisos y la regla de las facturas en borrador funcionan igual al importar un pedido de compra en una factura de compra (ver [Registrar una factura de compra](../../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md#si-el-pedido-tiene-descuento-global)).
+    El descuento global, los avisos y la regla de las facturas en borrador funcionan igual al importar un pedido de compra en una factura de compra (ver [Registrar una factura de compra](../../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md#si-el-pedido-tiene-descuento-global)).
 
 Si en el pedido le hiciste al cliente un **Descuento total**, puedes llevarlo a la factura sin volver a escribirlo. En la ventana, ese pedido aparece con la etiqueta **% Dto. global**, por ejemplo **% Dto. global 10%**.
 

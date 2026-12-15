@@ -67,7 +67,7 @@ En Etendo, el DUA no es una factura aparte: lo registras **dentro de la factura 
 
 Este paso es opcional para el SII: si prefieres no enviarla, regístrala igual para tener la deuda con el proveedor y pasa al paso 2.
 
-1. Crea la factura en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** como cualquier otra, con el proveedor extranjero como **Contacto** (en el ejemplo, Bayline Machinery Corp.) y su número de factura en **Nº documento** (`BMC-INV-20418`). Consulta [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md).
+1. Crea la factura en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** como cualquier otra, con el proveedor extranjero como **Contacto** (en el ejemplo, Bayline Machinery Corp.) y su número de factura en **Nº documento** (`BMC-INV-20418`). Consulta [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
 2. En **Moneda**, elige la moneda en la que te factura el proveedor: en el ejemplo, USD.
 3. Añade las líneas con la mercancía. Para un proveedor de fuera de la UE, Etendo propone un impuesto de importación al 0 %, por ejemplo *Importaciones 21%=0%*, así que la factura no lleva IVA español: el IVA de la importación va en el DUA.
 4. No marques **Importación con DUA**: el DUA va en la factura del transitario. Solo si aplicas el IVA diferido lo registras en esta factura; consulta [Si aplicas el IVA de importación diferido](#si-aplicas-el-iva-de-importacion-diferido).
@@ -221,7 +221,7 @@ Etendo no permite dar de baja un registro en el SII.
 
 ## Artículos Relacionados
 
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [SII](../../../impuestos/sii/sii.md)
 - [Monitor Fiscal](../../../impuestos/monitor-fiscal/monitor-fiscal.md)
 

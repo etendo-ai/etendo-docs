@@ -60,7 +60,7 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     Registra lo que le debes al proveedor, de forma directa o desde un pedido o un albarán de compra.
 
-    [:octicons-arrow-right-24: Leer más](compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+    [:octicons-arrow-right-24: Leer más](compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 
 -   :material-earth:{ .lg .middle } **Registrar una factura de importación con DUA**
 

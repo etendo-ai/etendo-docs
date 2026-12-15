@@ -14,7 +14,7 @@ tags:
 
 ## Descripción general
 
-El **albarán de compra** registra la recepción física de mercancía de un proveedor. Puede generarse desde un [pedido de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes) confirmado — marcando la opción **Crear albarán de proveedor** en la ventana de confirmación, o más adelante con el botón **Gestionar recepción y factura** del pedido —, desde una [factura de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md) confirmada con el botón **Gestionar recepción**, o crearse directamente desde la ventana **[Compras > Albarán](https://app.etendo.ai/goods-receipt){target="_blank"}** con **+ Nuevo albarán**. Una vez completado, habilita la generación de la [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) o de una devolución.
+El **albarán de compra** registra la recepción física de mercancía de un proveedor. Puede generarse desde un [pedido de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes) confirmado — marcando la opción **Crear albarán de proveedor** en la ventana de confirmación, o más adelante con el botón **Gestionar recepción y factura** del pedido —, desde una [factura de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md) confirmada con el botón **Gestionar recepción**, o crearse directamente desde la ventana **[Compras > Albarán](https://app.etendo.ai/goods-receipt){target="_blank"}** con **+ Nuevo albarán**. Una vez completado, habilita la generación de la [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) o de una devolución.
 
 ```mermaid
 flowchart LR
@@ -91,7 +91,7 @@ En Borrador, la barra superior muestra **Cancelar**, las etiquetas **Borrador** 
 
 Al hacer clic en **Confirmar**, Etendo muestra la ventana **¿Registrar factura?**, con el número del albarán y el proveedor. Desde ahí confirmas el albarán y, si quieres, generas la factura en el mismo paso:
 
-- El interruptor **Crear Factura de Compra** viene activado por defecto: genera una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) ya completada con el proveedor, los productos recibidos y las cantidades del albarán.
+- El interruptor **Crear Factura de Compra** viene activado por defecto: genera una [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) ya completada con el proveedor, los productos recibidos y las cantidades del albarán.
 - El selector **Tarifa** define la lista de precios que se aplica a esa factura.
 - Haz clic en **Confirmar y crear factura** para confirmar el albarán y generar la factura en el mismo paso.
 
@@ -136,7 +136,7 @@ A la izquierda del panel, un área para **subir un documento** (PDF, JPG, PNG, W
   <figcaption>Ventana Generar factura de un albarán completado, con el proveedor, el importe, el selector Tarifa y las unidades pendientes de facturar.</figcaption>
 </figure>
 
-Mientras quede cantidad pendiente de facturar, la acción **Crear Factura** abre la ventana **Generar factura**, que muestra el proveedor, el importe, el selector **Tarifa** y las unidades pendientes de facturar. Haz clic en **Crear →** para generar la [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) con el proveedor, los productos recibidos y las cantidades pendientes: la factura se crea y se confirma automáticamente, en estado Completado, y la ventana **Factura creada** te lo confirma. Haz clic en **Cancelar** para cerrar la ventana sin generar nada.
+Mientras quede cantidad pendiente de facturar, la acción **Crear Factura** abre la ventana **Generar factura**, que muestra el proveedor, el importe, el selector **Tarifa** y las unidades pendientes de facturar. Haz clic en **Crear →** para generar la [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) con el proveedor, los productos recibidos y las cantidades pendientes: la factura se crea y se confirma automáticamente, en estado Completado, y la ventana **Factura creada** te lo confirma. Haz clic en **Cancelar** para cerrar la ventana sin generar nada.
 
 **Crear Factura** sigue disponible aunque el albarán ya tenga facturas generadas, si estas cubren solo una parte (facturación parcial). Cuando el albarán llega a **Facturado 100%**, el botón desaparece y solo queda **Crear Devolución**. Para ver qué línea de factura quedó emparejada con cada línea del albarán, consulta [Relación albarán-factura](../relacion-albaran-factura/relacion-albaran-factura.md).
 
@@ -166,7 +166,7 @@ Independientemente de estas acciones, usa **Contabilizar** (menú ⋮) cuando qu
 | **Guardar** | Guarda el documento sin cambiar su estado. | Solo en Borrador |
 | **Confirmar** | Confirma el albarán y lo pasa a estado Completado, con la opción de generar la factura en el mismo paso (consulta [Confirma el albarán](#3-confirma-el-albaran)). | Solo en Borrador |
 | **Crear Devolución** | Abre el asistente **Crear Devolución desde Albarán**, que genera un [albarán de devolución](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md#registrar-una-devolucion-fisica) en Borrador. | Solo en Completado |
-| **Crear Factura** | Abre la ventana **Generar factura** y crea una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) en estado Completado con las cantidades pendientes de facturar. | Completado, mientras quede cantidad pendiente de facturar |
+| **Crear Factura** | Abre la ventana **Generar factura** y crea una [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) en estado Completado con las cantidades pendientes de facturar. | Completado, mientras quede cantidad pendiente de facturar |
 | **Clonar** | Crea un nuevo borrador con el mismo proveedor y líneas. | Borrador y Completado |
 | **Copiar enlace** | Copia la dirección del albarán para compartirla con otra persona de tu equipo. | Borrador y Completado |
 | **Contabilizar** | Disponible en el menú ⋮. Registra el movimiento contablemente. | Completado y Sin contabilizar |
@@ -176,7 +176,7 @@ Independientemente de estas acciones, usa **Contabilizar** (menú ⋮) cuando qu
 ## Artículos Relacionados
 
 - [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md)
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)
 
 ---

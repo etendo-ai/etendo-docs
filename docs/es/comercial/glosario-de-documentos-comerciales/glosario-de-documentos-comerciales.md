@@ -50,7 +50,7 @@ Estado de un documento que ya confirmaste con **Confirmar**. Queda bloqueado y n
 
 ## Condiciones de pago
 
-Indican cuándo se tiene que pagar una factura: cuándo le pagas al proveedor, en compras, o cuándo te paga el cliente, en ventas. Vienen de la ficha del contacto y puedes cambiarlas solo para un presupuesto, un pedido o una factura. En compras, Etendo calcula con ellas la fecha de vencimiento, que ves en la columna **Vencimiento** de la lista de facturas. En ventas, si necesitas otras, puedes crearlas desde el propio documento con **+ Crear condición de pago**. Ver [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md#registrar-la-factura-a-mano) y [Crear y gestionar pedidos](../ventas/crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md#2-completa-el-formulario).
+Indican cuándo se tiene que pagar una factura: cuándo le pagas al proveedor, en compras, o cuándo te paga el cliente, en ventas. Vienen de la ficha del contacto y puedes cambiarlas solo para un presupuesto, un pedido o una factura. En compras, Etendo calcula con ellas la fecha de vencimiento, que ves en la columna **Vencimiento** de la lista de facturas. En ventas, si necesitas otras, puedes crearlas desde el propio documento con **+ Crear condición de pago**. Ver [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md#registrar-la-factura-a-mano) y [Crear y gestionar pedidos](../ventas/crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md#2-completa-el-formulario).
 
 ## Contacto
 
@@ -66,7 +66,7 @@ Solo en ventas. Opciones de la ventana **Nuevo cobro** cuando el cliente te paga
 
 ## Descuento total / Descuento global
 
-**Descuento total** es un porcentaje de descuento sobre todo el documento, que se suma al descuento de cada línea. Se calcula sobre el subtotal que queda después de los descuentos de las líneas. Lo añades con **+ Añadir descuento total** en el panel de totales de un presupuesto, un pedido o una factura. Cuando importas un pedido a una factura, la ventana llama **descuento global** al **Descuento total** de ese pedido y te deja llevarlo a la factura con el mismo porcentaje. Ver [Facturación agrupada y cobros parciales](../ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#si-los-pedidos-tienen-descuento-global) y [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md#si-el-pedido-tiene-descuento-global).
+**Descuento total** es un porcentaje de descuento sobre todo el documento, que se suma al descuento de cada línea. Se calcula sobre el subtotal que queda después de los descuentos de las líneas. Lo añades con **+ Añadir descuento total** en el panel de totales de un presupuesto, un pedido o una factura. Cuando importas un pedido a una factura, la ventana llama **descuento global** al **Descuento total** de ese pedido y te deja llevarlo a la factura con el mismo porcentaje. Ver [Facturación agrupada y cobros parciales](../ventas/facturacion-agrupada-y-cobros-parciales/facturacion-agrupada-y-cobros-parciales.md#si-los-pedidos-tienen-descuento-global) y [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md#si-el-pedido-tiene-descuento-global).
 
 ## Devolución
 
@@ -86,7 +86,7 @@ Porcentaje de un pedido o un albarán que ya está facturado, con un indicador c
 
 ## Factura de compra
 
-Solo en compras. Documento con el que registras lo que le debes a un proveedor y cuándo tienes que pagarle. Puedes registrarla con Copilot, a mano o generándola desde un pedido o un albarán de compra confirmados. En el campo **Tipo de documento** eliges *Factura* para una compra normal. Ver [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md).
+Solo en compras. Documento con el que registras lo que le debes a un proveedor y cuándo tienes que pagarle. Puedes registrarla con Copilot, a mano o generándola desde un pedido o un albarán de compra confirmados. En el campo **Tipo de documento** eliges *Factura* para una compra normal. Ver [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
 
 ## Factura de venta
 
@@ -110,7 +110,7 @@ Botón de las ventanas **Nuevo pago** (compras) y **Nuevo cobro** (ventas) que a
 
 ## Importar desde recibo
 
-Solo en compras. Opción de la pestaña **Líneas** de una factura de compra que trae las líneas de un albarán de compra de ese mismo proveedor. Aquí "recibo" significa albarán de compra (la recepción de la mercancía), no un comprobante de pago. Solo muestra los albaranes que tienen algo pendiente de facturar, y puedes elegir qué líneas y cuántas unidades traer. En la factura de venta, la opción equivalente se llama **Importar desde albarán**. Ver [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md#anadir-las-lineas).
+Solo en compras. Opción de la pestaña **Líneas** de una factura de compra que trae las líneas de un albarán de compra de ese mismo proveedor. Aquí "recibo" significa albarán de compra (la recepción de la mercancía), no un comprobante de pago. Solo muestra los albaranes que tienen algo pendiente de facturar, y puedes elegir qué líneas y cuántas unidades traer. En la factura de venta, la opción equivalente se llama **Importar desde albarán**. Ver [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md#anadir-las-lineas).
 
 ## Método de pago
 
@@ -118,7 +118,7 @@ Forma de pago de un documento, por ejemplo **Efectivo** o **Transferencia bancar
 
 ## Nº documento / Nº interno
 
-En ventas, el **Nº documento** es el número que Etendo le asigna al documento al guardarlo. En compras, la factura tiene dos números. El **Nº documento** es el que el proveedor puso en su factura, y lo escribes tú. El **Nº interno** es el número con el que Etendo guarda la factura (por ejemplo, `FC1000015`, o `FCR1000003` en una factura rectificativa), y no se puede cambiar. En el albarán de compra, el **Nº documento** también es el número del albarán del proveedor y puedes dejarlo en blanco. Ver [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md#registrar-la-factura-a-mano) y [Crear una factura de venta](../ventas/crear-una-factura-de-venta/crear-una-factura-de-venta.md#crear-la-factura).
+En ventas, el **Nº documento** es el número que Etendo le asigna al documento al guardarlo. En compras, la factura tiene dos números. El **Nº documento** es el que el proveedor puso en su factura, y lo escribes tú. El **Nº interno** es el número con el que Etendo guarda la factura (por ejemplo, `FC1000015`, o `FCR1000003` en una factura rectificativa), y no se puede cambiar. En el albarán de compra, el **Nº documento** también es el número del albarán del proveedor y puedes dejarlo en blanco. Ver [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md#registrar-la-factura-a-mano) y [Crear una factura de venta](../ventas/crear-una-factura-de-venta/crear-una-factura-de-venta.md#crear-la-factura).
 
 ## Pago
 

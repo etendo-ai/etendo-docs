@@ -100,7 +100,7 @@ Para guardar una línea, usa la tecla ++enter++ o haz clic fuera de la fila. Par
 ### Si el pedido tiene descuento global
 
 <figure markdown="span">
-  ![Ventana Importar desde pedido de una factura de compra con el pedido PC1000030 marcado, la etiqueta % Dto. global 10%, sus dos líneas y el interruptor Llevar el descuento global del pedido (10 %) activado](assets/crear-una-factura-de-compra-4.png)
+  ![Ventana Importar desde pedido de una factura de compra con el pedido PC1000030 marcado, la etiqueta % Dto. global 10%, sus dos líneas y el interruptor Llevar el descuento global del pedido (10 %) activado](assets/registrar-una-factura-de-compra-4.png)
   <figcaption>Si el pedido de compra tiene descuento global, puedes llevarlo a la factura al importarlo.</figcaption>
 </figure>
 
@@ -109,7 +109,7 @@ Si en el pedido el proveedor te hizo un **Descuento total**, el pedido aparece e
 ### Totales, notas y documentos
 
 <figure markdown="span">
-  ![Factura con varias líneas de producto y el panel de totales](assets/crear-una-factura-de-compra-3.png)
+  ![Factura con varias líneas de producto y el panel de totales](assets/registrar-una-factura-de-compra-3.png)
   <figcaption>Factura con varias líneas y cantidades: el panel de totales calcula el Subtotal y el Total a partir de todas las líneas.</figcaption>
 </figure>
 

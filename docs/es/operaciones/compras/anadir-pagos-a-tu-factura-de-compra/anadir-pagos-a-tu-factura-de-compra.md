@@ -1,5 +1,6 @@
 ---
 title: Añadir pagos a tu factura de compra
+description: Registra uno o varios pagos a un proveedor sobre una factura de compra confirmada y sigue lo que queda pendiente hasta saldarla.
 tags:
   - Factura de Compra
   - Pagos
@@ -12,7 +13,7 @@ tags:
 
 Sigue esta guía cuando necesites registrar uno o varios pagos a un proveedor sobre una factura ya confirmada, y hacer seguimiento del importe pendiente hasta saldarla por completo.
 
-**Antes de empezar**, necesitas una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md) en estado **Completado**: mientras esté en Borrador, la opción de añadir pagos no está disponible.
+**Antes de empezar**, necesitas una [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) en estado **Completado**: mientras esté en Borrador, la opción de añadir pagos no está disponible.
 
 ## Registrar un pago
 
@@ -107,7 +108,7 @@ Cuando el saldo pendiente llega a 0, la etiqueta de la cabecera de la factura ca
 
 ## Artículos Relacionados
 
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Gestionar tus facturas de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
 
 ---

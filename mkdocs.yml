@@ -104,7 +104,7 @@ plugins:
                         - Gestionar tus pedidos de compra: operaciones/compras/gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md
                         - Enviar documentos por email: comercial/ventas/enviar-documentos-por-email/enviar-documentos-por-email.md
                         - Crear y gestionar albaranes de compra: operaciones/compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md
-                        - Registrar una factura de compra: operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md
+                        - Registrar una factura de compra: operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md
                         - Registrar una factura de importación con DUA: operaciones/compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md
                         - Escanear facturas de compra con Copilot: operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md
                         - Añadir pagos a tu factura de compra: operaciones/compras/anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md
@@ -225,6 +225,8 @@ plugins:
   - redirects:
       redirect_maps:
         # Las claves van sin es/ y el destino con la URL completa: con el plugin i18n, es/ o un .md de destino generan la redirección en una ruta que no se publica
+        # La dirección coincide con el título «Registrar una factura de compra»
+        operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md: https://help.etendo.ai/operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra/
         # Convertidos a «Crear y gestionar»: los artículos explican cómo crear y gestionar cada documento
         operaciones/inventario/consumo-interno/consumo-interno.md: https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos/
         operaciones/inventario/movimiento-de-almacenes/movimiento-de-almacenes.md: https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes/

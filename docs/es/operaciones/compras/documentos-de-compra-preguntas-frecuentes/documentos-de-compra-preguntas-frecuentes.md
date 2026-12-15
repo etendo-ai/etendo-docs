@@ -15,7 +15,7 @@ features: [sii-import-dua]
 
 ## ¿Es obligatorio crear un pedido de compra antes de registrar la factura?
 
-No. Puedes registrar la factura del proveedor directamente, con Copilot o a mano, sin pedido previo. Si ya tienes el albarán de compra confirmado, también puedes generar la factura desde él con **Crear Factura**, sin pasar por un pedido. Consulta [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md).
+No. Puedes registrar la factura del proveedor directamente, con Copilot o a mano, sin pedido previo. Si ya tienes el albarán de compra confirmado, también puedes generar la factura desde él con **Crear Factura**, sin pasar por un pedido. Consulta [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
 
 ## ¿Qué pasa si el proveedor me entrega o me factura una parte del pedido?
 
