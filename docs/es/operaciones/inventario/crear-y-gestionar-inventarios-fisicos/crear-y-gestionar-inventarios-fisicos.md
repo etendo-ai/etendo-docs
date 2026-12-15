@@ -119,7 +119,7 @@ La columna **Contabilizado** indica, aparte, si el ajuste ya está en tu contabi
 | **Descontabilizar** | Menú **⋮** | Procesado y contabilizado. Quita el asiento, por ejemplo para corregir una cuenta y volver a contabilizarlo. |
 | **Crear nuevo inventario** | Aviso de un inventario procesado | Procesado. Abre un inventario nuevo para corregir el anterior. |
 
-Si solo necesitas dar salida a mercancía que no vendes, como muestras o material dañado, usa [Consumo interno](../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md). Para pasar mercancía a otro almacén, usa [Movimiento entre almacenes](../movimiento-de-almacenes/movimiento-de-almacenes.md).
+Si solo necesitas dar salida a mercancía que no vendes, como muestras o material dañado, usa [Consumo interno](../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md). Para pasar mercancía a otro almacén, usa [Movimiento entre almacenes](../crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md).
 
 ## Artículos Relacionados
 

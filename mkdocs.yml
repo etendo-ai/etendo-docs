@@ -131,7 +131,7 @@ plugins:
                     - Movimientos de stock:
                         - Crear y gestionar inventarios físicos: operaciones/inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md
                         - Crear y gestionar consumos internos: operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md
-                        - ¿Qué es la sección Movimiento entre almacenes?: operaciones/inventario/movimiento-de-almacenes/movimiento-de-almacenes.md
+                        - Crear y gestionar movimientos entre almacenes: operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md
             - Tesorería:
                 - tesoreria/index.md
                 - ¿Qué es la sección Tesorería?: tesoreria/que-es-tesoreria/que-es-tesoreria.md
@@ -227,6 +227,7 @@ plugins:
         # Las claves van sin es/ y el destino con la URL completa: con el plugin i18n, es/ o un .md de destino generan la redirección en una ruta que no se publica
         # Convertidos a «Crear y gestionar»: los artículos explican cómo crear y gestionar cada documento
         operaciones/inventario/consumo-interno/consumo-interno.md: https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos/
+        operaciones/inventario/movimiento-de-almacenes/movimiento-de-almacenes.md: https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes/
         operaciones/inventario/inventario-fisico/inventario-fisico.md: https://help.etendo.ai/operaciones/inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos/
         # Renombrado en ETP-6430: el artículo explica el sistema fiscal, no un modelo tributario
         impuestos/como-activar-un-modelo-tributario/como-activar-un-modelo-tributario.md: https://help.etendo.ai/impuestos/como-activar-tu-sistema-fiscal/como-activar-tu-sistema-fiscal/

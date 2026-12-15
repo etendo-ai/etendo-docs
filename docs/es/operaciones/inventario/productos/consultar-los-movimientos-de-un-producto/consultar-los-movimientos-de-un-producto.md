@@ -72,7 +72,7 @@ Cada tipo lleva una etiqueta de color: verde si suma stock, naranja si lo resta 
 | **Devolución de cliente** | + | Un cliente te devuelve mercancía con una [devolución de venta](../../../../comercial/ventas/crear-y-gestionar-devoluciones/crear-y-gestionar-devoluciones.md). |
 | **Entrada de inventario** | + | Un [inventario físico](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) encuentra más unidades de las registradas. |
 | **Salida de inventario** | − | Un [inventario físico](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) encuentra menos unidades de las registradas. |
-| **Transferencia entre almacenes** | − y + | Un [movimiento entre almacenes](../../movimiento-de-almacenes/movimiento-de-almacenes.md). Genera dos filas: la salida del almacén de origen y la entrada en el de destino. |
+| **Transferencia entre almacenes** | − y + | Un [movimiento entre almacenes](../../crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md). Genera dos filas: la salida del almacén de origen y la entrada en el de destino. |
 | **Consumo interno** | − o + | Un [consumo interno](../../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md), por ejemplo mercancía dañada o de uso propio. |
 
 ## Artículos Relacionados
