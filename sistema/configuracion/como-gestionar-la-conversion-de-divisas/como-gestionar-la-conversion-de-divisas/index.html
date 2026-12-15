@@ -6483,38 +6483,35 @@
 
 <h1 id="como-gestionar-la-conversion-de-divisas">Cómo gestionar la conversión de divisas<a class="headerlink" href="#como-gestionar-la-conversion-de-divisas" title="Permanent link">¶</a></h1>
 <p>En <strong>Conversión de divisas</strong> ves a cuánto se cambia cada moneda con la de tu empresa. Si trabajas con una moneda que Etendo no actualiza solo, registras tú su tasa para poder emitir y recibir documentos en ella.</p>
-<div style="position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 1em 0;">
-  <iframe src="https://www.youtube-nocookie.com/embed/fCZFBftq3Gc" title="Cómo gestionar la conversión de divisas en Etendo" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-</div>
-
 <!-- TODO: confirmar qué roles pueden crear, modificar y eliminar tasas, y añadir el enlace a Acceso por rol como en Cómo configurar las condiciones de pago. -->
 
 <h2 id="consultar-tus-divisas-y-sus-tasas">Consultar tus divisas y sus tasas<a class="headerlink" href="#consultar-tus-divisas-y-sus-tasas" title="Permanent link">¶</a></h2>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-1.png" data-desc-position="bottom"><img alt="Ventana Conversión de divisas con una fila por divisa: ARS, JPY y PEN con la etiqueta Manual, GBP y USD con la etiqueta Automática, y PEN abierta con una tasa Vigente y otra Histórico" src="../assets/como-gestionar-la-conversion-de-divisas-1.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-1.png" data-desc-position="bottom"><img alt="Ventana Conversión de divisas con las columnas Divisa, Tipo de cambio, Vigente desde y Acciones: ARS, JPY y PEN con la etiqueta Manual y el botón Nueva tasa, GBP y USD con la etiqueta Automática, y PEN abierta con una tasa Vigente y otra Histórico" src="../assets/como-gestionar-la-conversion-de-divisas-1.png"></a>
 <br>
 <figcaption>Cada divisa ocupa una fila; al abrirla ves todas sus tasas.</figcaption>
 </figure>
 <ol>
 <li>En el menú lateral, dentro de <strong>Configuración</strong>, haz clic en <strong><a href="https://app.etendo.ai/conversion-rates" target="_blank">Conversión de divisas</a></strong>.</li>
-<li>Revisa la lista. Cada divisa ocupa una fila, y en ella ves:<ul>
-<li>El símbolo, el código y el nombre de la divisa.</li>
-<li>Una etiqueta con su origen: <strong>Automática</strong> o <strong>Manual</strong> (lo explicamos debajo).</li>
-<li>A la derecha, la tasa que rige ahora, por ejemplo <code>1 EUR = 3,9500 S/.</code>, y desde cuándo rige.</li>
+<li>Revisa la lista. Cada divisa ocupa una fila, con estas columnas:<ul>
+<li><strong>Divisa</strong> — el código y el nombre de la divisa, con una etiqueta que indica su origen: <strong>Automática</strong> o <strong>Manual</strong> (lo explicamos debajo).</li>
+<li><strong>Tipo de cambio</strong> — la tasa que rige ahora, por ejemplo <code>3,9500 PEN</code> por 1 EUR.</li>
+<li><strong>Vigente desde</strong> — la fecha y la hora desde las que rige esa tasa.</li>
+<li><strong>Acciones</strong> — el botón <strong>+ Nueva tasa</strong>, solo en las divisas manuales.</li>
 </ul>
 </li>
-<li>Haz clic en una divisa para abrirla y ver todas sus tasas. Cada fila es un periodo, con estas columnas:<ul>
+<li>Haz clic en la flecha de una divisa para abrirla y ver todas sus tasas. Cada fila es un periodo, con estas columnas:<ul>
 <li><strong>Válido desde</strong> y <strong>Válido hasta</strong> — la fecha y la hora en que empieza y termina la tasa. Si la tasa no tiene fin, verás <code>—</code>.</li>
-<li><strong>1 EUR =</strong> — cuántas unidades de la divisa equivalen a una de tu moneda.</li>
-<li><strong>1 [divisa] = EUR</strong> — la conversión al revés, en la misma fila.</li>
 <li><strong>Estado</strong> — <strong>Vigente</strong> si es la tasa que rige ahora, o <strong>Histórico</strong> si ya no rige.</li>
+<li><strong>1 EUR =</strong> — cuántas unidades de la divisa equivalen a una de tu moneda.</li>
+<li><strong>1 [divisa] =</strong> — la conversión al revés, en euros, en la misma fila.</li>
 </ul>
 </li>
 </ol>
-<p>Para encontrar una tasa concreta, usa los filtros de la barra superior: <strong>Divisa</strong>, <strong>Periodo</strong> (por defecto, las tasas que empezaron en los últimos 30 días) y <strong>Estado</strong>.</p>
+<p>Para encontrar una tasa concreta, usa los filtros de la barra superior: <strong>Divisa</strong>, <strong>Estado</strong> y <strong>Periodo</strong> (por defecto, las tasas que empezaron en los últimos 30 días).</p>
 <div class="admonition info">
 <p class="admonition-title">Fechas y horas en tu zona horaria</p>
-<p>Las fechas y horas se muestran en la zona horaria de tu ordenador, que aparece con su nombre junto a ellas.</p>
+<p>Las fechas y horas se muestran en la zona horaria de tu navegador. La ves en la cabecera de la columna <strong>Vigente desde</strong> y en el campo <strong>Zona horaria</strong> de cada ventana.</p>
 </div>
 <h3 id="divisas-automaticas-y-manuales">Divisas automáticas y manuales<a class="headerlink" href="#divisas-automaticas-y-manuales" title="Permanent link">¶</a></h3>
 <table>
@@ -6543,32 +6540,32 @@
 </table>
 <h2 id="anadir-una-divisa-nueva">Añadir una divisa nueva<a class="headerlink" href="#anadir-una-divisa-nueva" title="Permanent link">¶</a></h2>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-2.png" data-desc-position="bottom"><img alt="Ventana Nueva divisa con la Moneda origen EUR, la Moneda destino ARS, la Tasa 1580, el Válido desde de ahora y el resumen de la tasa que se crea" src="../assets/como-gestionar-la-conversion-de-divisas-2.png" width="420"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-2.png" data-desc-position="bottom"><img alt="Ventana Nueva divisa con el Origen EUR, la Moneda destino MXN, el Tipo de cambio 21,5, el Válido desde de ahora, la Zona horaria y el resumen de la tasa que se crea" src="../assets/como-gestionar-la-conversion-de-divisas-2.png"></a>
 <br>
-<figcaption>Ventana Nueva divisa, completada para empezar a trabajar en ARS.</figcaption>
+<figcaption>Ventana Nueva divisa, completada para empezar a trabajar en MXN.</figcaption>
 </figure>
 <p>Si un cliente o un proveedor trabaja contigo en una moneda que todavía no tiene tasa, añádela aquí con su primera tasa:</p>
 <ol>
 <li>Haz clic en <strong>+ Nueva divisa</strong>.</li>
-<li><strong>Moneda origen</strong> ya viene con la moneda de tu empresa y no se puede cambiar.</li>
+<li><strong>Origen</strong> ya viene con la moneda de tu empresa y no se puede cambiar.</li>
 <li>Elige la <strong>Moneda destino</strong>. Solo aparecen las divisas que todavía no tienen tasas. USD y GBP no aparecen porque Etendo las descarga solo.</li>
-<li>Completa <strong>Tasa</strong> <em>(obligatorio)</em>: cuántas unidades de la moneda destino equivalen a una de tu moneda. Por ejemplo, <code>1580</code> si 1 EUR vale 1.580 ARS.</li>
-<li>Revisa <strong>Válido desde</strong> <em>(obligatorio)</em>: viene con la fecha y la hora actuales. Como es la primera tasa de la divisa, puedes cambiarlo a un momento anterior, pero no a uno futuro.</li>
+<li>Completa <strong>Tipo de cambio</strong> <em>(obligatorio)</em>: cuántas unidades de la moneda destino equivalen a una de tu moneda. Por ejemplo, <code>21,5</code> si 1 EUR vale 21,50 MXN.</li>
+<li>Revisa <strong>Válido desde</strong> <em>(obligatorio)</em>: viene con la fecha y la hora actuales. Como es la primera tasa de la divisa, puedes cambiarlo a un momento anterior, pero no a uno futuro. A su lado, <strong>Zona horaria</strong> muestra la de tu navegador y no se cambia.</li>
 <li>Revisa el resumen con la tasa que se crea. Etendo la guarda en los dos sentidos, de tu moneda a la divisa y de la divisa a tu moneda.</li>
 <li>Haz clic en <strong>Crear divisa</strong>.</li>
 </ol>
 <p>La divisa aparece en la lista con la etiqueta <strong>Manual</strong>, y ya puedes elegirla en tus documentos.</p>
 <h2 id="registrar-una-tasa-nueva">Registrar una tasa nueva<a class="headerlink" href="#registrar-una-tasa-nueva" title="Permanent link">¶</a></h2>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-3.png" data-desc-position="bottom"><img alt="Ventana Nueva tasa de PEN con la tasa vigente de 3,95 debajo de las monedas, la Tasa nueva 3,98 y el resumen que indica hasta cuándo rige la tasa anterior" src="../assets/como-gestionar-la-conversion-de-divisas-3.png" width="420"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-3.png" data-desc-position="bottom"><img alt="Ventana Nueva tasa de PEN con la tasa vigente de 3,95 junto a las monedas, el Tipo de cambio nuevo 3,98 y el resumen que indica hasta cuándo rige la tasa anterior" src="../assets/como-gestionar-la-conversion-de-divisas-3.png"></a>
 <br>
 <figcaption>Al registrar una tasa nueva, el resumen te muestra hasta cuándo rige la anterior.</figcaption>
 </figure>
 <p>Cuando cambie el tipo de cambio de una divisa manual, registra la tasa nueva. La anterior se cierra sola.</p>
 <ol>
-<li>En la fila de la divisa, haz clic en <strong>+ Nueva tasa</strong>. Este enlace solo aparece en las divisas manuales.</li>
-<li>Las monedas ya vienen completadas. Debajo ves la tasa que rige ahora.</li>
-<li>Completa <strong>Tasa</strong> <em>(obligatorio)</em>.</li>
+<li>En la fila de la divisa, haz clic en <strong>+ Nueva tasa</strong>, en la columna <strong>Acciones</strong>. Este botón solo aparece en las divisas manuales.</li>
+<li>Las monedas ya vienen completadas. A su derecha ves la tasa que rige ahora y desde cuándo.</li>
+<li>Completa <strong>Tipo de cambio</strong> <em>(obligatorio)</em>.</li>
 <li>Revisa <strong>Válido desde</strong> <em>(obligatorio)</em>: viene con la fecha y la hora actuales.</li>
 <li>Revisa el resumen: verás la tasa que se crea y hasta cuándo queda la tasa anterior.</li>
 <li>Haz clic en <strong>Crear tasa</strong>.</li>
@@ -6612,25 +6609,25 @@
 </table>
 <h2 id="modificar-o-eliminar-una-tasa">Modificar o eliminar una tasa<a class="headerlink" href="#modificar-o-eliminar-una-tasa" title="Permanent link">¶</a></h2>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-4.png" data-desc-position="bottom"><img alt="Divisa PEN abierta con la tasa vigente resaltada y, a su derecha, los iconos de lápiz y papelera" src="../assets/como-gestionar-la-conversion-de-divisas-4.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-4.png" data-desc-position="bottom"><img alt="Divisa PEN abierta con la tasa vigente resaltada y, al final de su fila, los iconos de lápiz y papelera" src="../assets/como-gestionar-la-conversion-de-divisas-4.png"></a>
 <br>
 <figcaption>Iconos para modificar y eliminar una tasa manual.</figcaption>
 </figure>
 <p>Pasa el cursor por una tasa manual, vigente o histórica, y verás el lápiz para modificarla y la papelera para eliminarla. Las tasas de USD y GBP no se pueden modificar ni eliminar.</p>
 <h3 id="modificar-el-valor-de-una-tasa">Modificar el valor de una tasa<a class="headerlink" href="#modificar-el-valor-de-una-tasa" title="Permanent link">¶</a></h3>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-5.png" data-desc-position="bottom"><img alt="Ventana Modificar tasa de PEN con la Tasa 3,96, las fechas Válido desde y Válido hasta bloqueadas y el resumen del cambio de 3,9500 a 3,9600" src="../assets/como-gestionar-la-conversion-de-divisas-5.png" width="420"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-5.png" data-desc-position="bottom"><img alt="Ventana Modificar tasa de PEN con el Tipo de cambio 3,96, las fechas Válido desde y Válido hasta bloqueadas, el resumen del cambio de 3,9500 a 3,9600 y el aviso de que se pedirá confirmación" src="../assets/como-gestionar-la-conversion-de-divisas-5.png"></a>
 <br>
-<figcaption>En Modificar tasa solo puedes cambiar la tasa; las fechas no se tocan.</figcaption>
+<figcaption>En Modificar tasa solo puedes cambiar el tipo de cambio; las fechas no se tocan.</figcaption>
 </figure>
 <ol>
-<li>Haz clic en el lápiz. Se abre la ventana <strong>Modificar tasa</strong> con las fechas a la vista: solo puedes cambiar la <strong>Tasa</strong>.</li>
+<li>Haz clic en el lápiz. Se abre la ventana <strong>Modificar tasa</strong> con las fechas a la vista: solo puedes cambiar el <strong>Tipo de cambio</strong>.</li>
 <li>Escribe la tasa nueva. El resumen te muestra el cambio, por ejemplo <code>EUR → PEN · 3,9500 → 3,9600</code>.</li>
 <li>Haz clic en <strong>Guardar cambios</strong>.</li>
 <li>En <strong>¿Confirma el cambio de tasa?</strong>, revisa el cambio y el periodo, y haz clic en <strong>Confirmar cambio</strong>. Si prefieres revisarlo otra vez, haz clic en <strong>Volver</strong>: no se guarda nada.</li>
 </ol>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-6.png" data-desc-position="bottom"><img alt="Diálogo ¿Confirma el cambio de tasa? con el cambio de 3,9500 a 3,9600, el periodo y el aviso sobre los documentos ya creados, y los botones Volver y Confirmar cambio" src="../assets/como-gestionar-la-conversion-de-divisas-6.png" width="420"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/como-gestionar-la-conversion-de-divisas-6.png" data-desc-position="bottom"><img alt="Diálogo ¿Confirma el cambio de tasa? con el cambio de 3,9500 a 3,9600, el periodo y el aviso sobre los documentos ya creados, y los botones Volver y Confirmar cambio" src="../assets/como-gestionar-la-conversion-de-divisas-6.png"></a>
 <br>
 <figcaption>Etendo te pide confirmar antes de guardar el cambio.</figcaption>
 </figure>
@@ -6708,7 +6705,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="10 de diciembre de 2026 21:56:24 UTC">10 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="15 de diciembre de 2026 12:12:49 UTC">15 de diciembre de 2026</span>
   </span>
 
     
