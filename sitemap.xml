@@ -337,12 +337,6 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/compras/crear-una-devolucion-de-compra/crear-una-devolucion-de-compra/"/>
     </url>
     <url>
-        <loc>https://help.etendo.ai/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra/</loc>
-        <lastmod>2026-12-15</lastmod>
-        <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra/"/>
-    </url>
-    <url>
         <loc>https://help.etendo.ai/operaciones/compras/crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra/</loc>
         <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
@@ -383,6 +377,12 @@
         <lastmod>2026-12-15</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/compras/que-es-la-seccion-compras/que-es-la-seccion-compras/"/>
+    </url>
+    <url>
+        <loc>https://help.etendo.ai/operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra/</loc>
+        <lastmod>2026-12-15</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra/"/>
     </url>
     <url>
         <loc>https://help.etendo.ai/operaciones/compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua/</loc>
