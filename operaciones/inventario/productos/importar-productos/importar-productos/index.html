@@ -6418,7 +6418,7 @@
 <li>
 <p>En la vista lista, haz clic en el ícono <strong>Importar</strong> de la barra de herramientas superior.</p>
 <p></p><figure markdown="span">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-1.jpg" data-desc-position="bottom"><img alt="Vista lista de Producto, con el ícono Importar en la barra de herramientas" src="../assets/importar-productos-1.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-1.png" data-desc-position="bottom"><img alt="Vista lista de Producto, con el ícono Importar en la barra de herramientas" src="../assets/importar-productos-1.png"></a>
   <figcaption>Ícono Importar en la barra de herramientas de la ventana Producto.</figcaption>
 </figure><p></p>
 </li>
@@ -6428,7 +6428,7 @@
 <li>
 <p>En la ventana <strong>Importar</strong>, descarga la plantilla en <strong>CSV</strong> o <strong>Excel</strong>.</p>
 <p></p><figure markdown="span">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-2.jpg" data-desc-position="bottom"><img alt="Ventana Importar, con la zona para soltar el archivo y los enlaces de plantilla" src="../assets/importar-productos-2.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-2.png" data-desc-position="bottom"><img alt="Ventana Importar, con la zona para soltar el archivo y los enlaces de plantilla" src="../assets/importar-productos-2.png"></a>
   <figcaption>Ventana Importar: zona de carga de archivo y enlaces de descarga de plantilla.</figcaption>
 </figure><p></p>
 </li>
@@ -6492,6 +6492,16 @@
 <td>No</td>
 <td>Categoría de producto. Complétala siempre (ver aviso).</td>
 </tr>
+<tr>
+<td><strong>Grupo de impuesto</strong></td>
+<td>No</td>
+<td>Un grupo de impuesto que ya exista (ej. <em>IVA Normal</em>).</td>
+</tr>
+<tr>
+<td><strong>Almacenable</strong> y <strong>Retornable</strong></td>
+<td>No</td>
+<td><em>Sí</em> o <em>No</em>. Marca <strong>Almacenable</strong> en los productos de los que llevas stock.</td>
+</tr>
 </tbody>
 </table>
 <div class="admonition warning">
@@ -6500,7 +6510,7 @@
 </div>
 <h2 id="revisa-la-correspondencia-de-columnas">Revisa la correspondencia de columnas<a class="headerlink" href="#revisa-la-correspondencia-de-columnas" title="Permanent link">¶</a></h2>
 <ol>
-<li>Comprueba que cada columna de tu archivo esté emparejada con su campo. Encima de la lista aparece cuántos campos se asignaron, por ejemplo "10/10 campos asignados".</li>
+<li>Comprueba que cada columna de tu archivo esté emparejada con su campo. Encima de la lista aparece cuántos campos se asignaron, por ejemplo "13/13 campos asignados".</li>
 <li>Si alguna columna no se asignó bien, haz clic en <strong>Editar correspondencia</strong> y corrígela.</li>
 </ol>
 <h2 id="revisa-las-filas-correctas-y-con-errores">Revisa las filas correctas y con errores<a class="headerlink" href="#revisa-las-filas-correctas-y-con-errores" title="Permanent link">¶</a></h2>
@@ -6512,12 +6522,12 @@
 <li><strong>"La fecha ... no es válida."</strong> — la fecha de inicio del coste no está en formato <em>dd/mm/aaaa</em>.</li>
 </ul>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-3.jpg" data-desc-position="bottom"><img alt="Ventana Importar con la pestaña Correctas y cuatro productos listos para importar" src="../assets/importar-productos-3.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-3.png" data-desc-position="bottom"><img alt="Ventana Importar con la pestaña Correctas y cuatro productos listos para importar" src="../assets/importar-productos-3.png"></a>
 <br>
 <figcaption>Pestaña Correctas: filas validadas, listas para importar.</figcaption>
 </figure>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-4.jpg" data-desc-position="bottom"><img alt="Ventana Importar con una fila en la pestaña Errores y el campo Código vacío resaltado" src="../assets/importar-productos-4.jpg"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-4.png" data-desc-position="bottom"><img alt="Ventana Importar con una fila en la pestaña Errores y el campo Código vacío resaltado" src="../assets/importar-productos-4.png"></a>
 <br>
 <figcaption>Pestaña Errores: fila sin Código, que puedes corregir en la misma tabla.</figcaption>
 </figure>
@@ -6533,13 +6543,13 @@
 </div>
 <h2 id="importa-los-productos">Importa los productos<a class="headerlink" href="#importa-los-productos" title="Permanent link">¶</a></h2>
 <ol>
-<li>Haz clic en <strong>Importar [cantidad]</strong>.</li>
-<li>En el diálogo <strong>Confirmar importación</strong>, revisa cuántos registros se importan y cuántas filas se omiten. Luego haz clic en <strong>Confirmar importación</strong>.</li>
+<li>Revisa el resumen que aparece junto al botón, por ejemplo "Se importarán 4 registros · Se omitirán 1 filas por errores".</li>
+<li>Haz clic en <strong>Importar [cantidad]</strong>. La importación empieza en ese momento, sin otra confirmación.</li>
 <li>
 <p>Espera a que termine la barra de progreso. El mensaje "[cantidad] registros importados correctamente" confirma la carga, y los productos ya aparecen en la vista lista.</p>
 <p></p><figure markdown="span">
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-5.jpg" data-desc-position="bottom"><img alt="Vista lista de Producto con los productos importados y el mensaje de confirmación" src="../assets/importar-productos-5.jpg"></a>
-  <figcaption>Vista lista de Producto después de una importación exitosa.</figcaption>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/importar-productos-5.png" data-desc-position="bottom"><img alt="Vista lista de Producto con los cuatro productos importados al principio de la lista" src="../assets/importar-productos-5.png"></a>
+  <figcaption>Vista lista de Producto después de importar: los productos nuevos aparecen al principio.</figcaption>
 </figure><p></p>
 </li>
 </ol>
@@ -6573,7 +6583,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="1 de diciembre de 2026 11:41:34 UTC">1 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="15 de diciembre de 2026 17:31:08 UTC">15 de diciembre de 2026</span>
   </span>
 
     
