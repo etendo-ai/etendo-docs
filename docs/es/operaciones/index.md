@@ -222,12 +222,12 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     [:octicons-arrow-right-24: Leer más](inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md)
 
--   :material-swap-horizontal:{ .lg .middle } **¿Qué es la sección Movimiento entre almacenes?**
+-   :material-swap-horizontal:{ .lg .middle } **Crear y gestionar movimientos entre almacenes**
 
     ---
 
     Transfiere stock de un almacén a otro sin que sea una venta ni una compra.
 
-    [:octicons-arrow-right-24: Leer más](inventario/movimiento-de-almacenes/movimiento-de-almacenes.md)
+    [:octicons-arrow-right-24: Leer más](inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md)
 
 </div>
