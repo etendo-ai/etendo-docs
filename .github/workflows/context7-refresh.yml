@@ -10,11 +10,13 @@ on:
 # repository was renamed (etendo-go-docs -> etendo-docs); for a month every refresh
 # asked for a name Context7 did not know, curl -s hid the library_not_found, and the
 # index stayed frozen at 2026-09-29. On 2026-11-03 Context7 moved the library to
-# /etendosoftware/etendo-docs (the old name now only redirects). The MCP `docs` tool
-# of com.etendoerp.go reads the same name (Context7DocsClient.DEFAULT_BASE_URL):
+# /etendosoftware/etendo-docs (the old name now only redirects). Context7 later moved
+# the library again to /etendo-ai/etendo-docs; the /etendosoftware name now answers 404
+# with a redirect notice, so every refresh failed. The MCP `docs` tool of
+# com.etendoerp.go reads the same name (Context7DocsClient.DEFAULT_BASE_URL):
 # change both together.
 env:
-  CONTEXT7_LIBRARY: /etendosoftware/etendo-docs
+  CONTEXT7_LIBRARY: /etendo-ai/etendo-docs
 
 jobs:
   refresh:
