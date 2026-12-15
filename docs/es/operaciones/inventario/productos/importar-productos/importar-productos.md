@@ -23,7 +23,7 @@ Si necesitas dar de alta varios productos a la vez, en vez de crearlos uno por u
 2. En la vista lista, haz clic en el ícono **Importar** de la barra de herramientas superior.
 
     <figure markdown="span">
-      ![Vista lista de Producto, con el ícono Importar en la barra de herramientas](assets/importar-productos-1.jpg)
+      ![Vista lista de Producto, con el ícono Importar en la barra de herramientas](assets/importar-productos-1.png)
       <figcaption>Ícono Importar en la barra de herramientas de la ventana Producto.</figcaption>
     </figure>
 
@@ -32,7 +32,7 @@ Si necesitas dar de alta varios productos a la vez, en vez de crearlos uno por u
 1. En la ventana **Importar**, descarga la plantilla en **CSV** o **Excel**.
 
     <figure markdown="span">
-      ![Ventana Importar, con la zona para soltar el archivo y los enlaces de plantilla](assets/importar-productos-2.jpg)
+      ![Ventana Importar, con la zona para soltar el archivo y los enlaces de plantilla](assets/importar-productos-2.png)
       <figcaption>Ventana Importar: zona de carga de archivo y enlaces de descarga de plantilla.</figcaption>
     </figure>
 
@@ -52,13 +52,15 @@ Si necesitas dar de alta varios productos a la vez, en vez de crearlos uno por u
 | **Precio de compra** | No | Se carga en la **Tarifa de compra principal**, con el mismo formato. |
 | **Coste** y **Fecha de inicio del coste** | No | Coste del producto y fecha desde la que rige (*dd/mm/aaaa*). Aparece en la solapa **Costo** del producto. |
 | **Categoría** | No | Categoría de producto. Complétala siempre (ver aviso). |
+| **Grupo de impuesto** | No | Un grupo de impuesto que ya exista (ej. *IVA Normal*). |
+| **Almacenable** y **Retornable** | No | *Sí* o *No*. Marca **Almacenable** en los productos de los que llevas stock. |
 
 !!! warning "Completa siempre la Categoría"
     Aunque la plantilla no la marca como obligatoria, si la dejas vacía el producto puede quedar con una categoría que no esperabas. Revisa la categoría de cada fila antes de importar.
 
 ## Revisa la correspondencia de columnas
 
-1. Comprueba que cada columna de tu archivo esté emparejada con su campo. Encima de la lista aparece cuántos campos se asignaron, por ejemplo "10/10 campos asignados".
+1. Comprueba que cada columna de tu archivo esté emparejada con su campo. Encima de la lista aparece cuántos campos se asignaron, por ejemplo "13/13 campos asignados".
 2. Si alguna columna no se asignó bien, haz clic en **Editar correspondencia** y corrígela.
 
 ## Revisa las filas correctas y con errores
@@ -71,12 +73,12 @@ Etendo separa las filas de tu archivo en tres pestañas: **Todas**, **Correctas*
 - **"La fecha ... no es válida."** — la fecha de inicio del coste no está en formato *dd/mm/aaaa*.
 
 <figure markdown="span">
-  ![Ventana Importar con la pestaña Correctas y cuatro productos listos para importar](assets/importar-productos-3.jpg)
+  ![Ventana Importar con la pestaña Correctas y cuatro productos listos para importar](assets/importar-productos-3.png)
   <figcaption>Pestaña Correctas: filas validadas, listas para importar.</figcaption>
 </figure>
 
 <figure markdown="span">
-  ![Ventana Importar con una fila en la pestaña Errores y el campo Código vacío resaltado](assets/importar-productos-4.jpg)
+  ![Ventana Importar con una fila en la pestaña Errores y el campo Código vacío resaltado](assets/importar-productos-4.png)
   <figcaption>Pestaña Errores: fila sin Código, que puedes corregir en la misma tabla.</figcaption>
 </figure>
 
@@ -91,13 +93,13 @@ Para cada fila de la pestaña **Errores**, elige una opción:
 
 ## Importa los productos
 
-1. Haz clic en **Importar [cantidad]**.
-2. En el diálogo **Confirmar importación**, revisa cuántos registros se importan y cuántas filas se omiten. Luego haz clic en **Confirmar importación**.
+1. Revisa el resumen que aparece junto al botón, por ejemplo "Se importarán 4 registros · Se omitirán 1 filas por errores".
+2. Haz clic en **Importar [cantidad]**. La importación empieza en ese momento, sin otra confirmación.
 3. Espera a que termine la barra de progreso. El mensaje "[cantidad] registros importados correctamente" confirma la carga, y los productos ya aparecen en la vista lista.
 
     <figure markdown="span">
-      ![Vista lista de Producto con los productos importados y el mensaje de confirmación](assets/importar-productos-5.jpg)
-      <figcaption>Vista lista de Producto después de una importación exitosa.</figcaption>
+      ![Vista lista de Producto con los cuatro productos importados al principio de la lista](assets/importar-productos-5.png)
+      <figcaption>Vista lista de Producto después de importar: los productos nuevos aparecen al principio.</figcaption>
     </figure>
 
 ## Artículos Relacionados
