@@ -131,7 +131,7 @@ Revisa los datos, sobre todo el contacto y los productos de cada línea, y haz c
 
 ## Artículos Relacionados
 
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Gestionar tus facturas de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
 - [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md)
 

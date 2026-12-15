@@ -74,7 +74,7 @@ Para que un cliente o proveedor use esta condición, asígnasela en su ficha, co
 
 - [Cómo crear un contacto](../../comercial/contactos/como-crear-un-contacto/como-crear-un-contacto.md) — asigna a cada cliente o proveedor sus condiciones de pago.
 - [Crear una factura de venta](../../comercial/ventas/crear-una-factura-de-venta/crear-una-factura-de-venta.md) — las condiciones de pago del cliente se completan solas en la factura.
-- [Registrar una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md) — Etendo calcula cuándo tienes que pagarle al proveedor.
+- [Registrar una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md) — Etendo calcula cuándo tienes que pagarle al proveedor.
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

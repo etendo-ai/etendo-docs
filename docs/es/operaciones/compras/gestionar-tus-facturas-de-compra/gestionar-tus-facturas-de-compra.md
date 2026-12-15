@@ -1,5 +1,6 @@
 ---
 title: Gestionar tus facturas de compra
+description: Consulta tus facturas de compra en Compras > Factura, revisa su estado de pago y edítalas cuando lo necesites.
 tags:
   - Factura de Compra
   - Compras
@@ -9,7 +10,7 @@ tags:
 
 # Gestionar tus facturas de compra
 
-Cuando ya tengas facturas de compra registradas, necesitarás consultarlas, editarlas o revisar su estado de pago. Este artículo repasa la ventana de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** — la vista lista, la vista detalle y la vista formulario. Si todavía no has creado ninguna, empieza por [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md).
+Cuando ya tengas facturas de compra registradas, necesitarás consultarlas, editarlas o revisar su estado de pago. Este artículo repasa la ventana de **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** — la vista lista, la vista detalle y la vista formulario. Si todavía no has creado ninguna, empieza por [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
 
 ## Vista Lista
 
@@ -74,7 +75,7 @@ Al hacer clic sobre una factura existente en la lista se abre el panel de detall
   <figcaption>Formulario de una factura completada: etiquetas Completado, Sin contabilizar y Recibido 100%, indicador Pendiente con el importe y panel de adjuntos a la derecha.</figcaption>
 </figure>
 
-Al hacer clic en **Editar** se abre el formulario completo. Para el detalle de cada campo de la cabecera y de las líneas, consulta [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md), que recorre el mismo formulario.
+Al hacer clic en **Editar** se abre el formulario completo. Para el detalle de cada campo de la cabecera y de las líneas, consulta [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md), que recorre el mismo formulario.
 
 En una factura Completada, el formulario muestra:
 
@@ -123,7 +124,7 @@ El saldo a tu favor puede ser menor que el importe de la Factura Rectificativa c
 
 ## Artículos Relacionados
 
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md)
 - [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)
 

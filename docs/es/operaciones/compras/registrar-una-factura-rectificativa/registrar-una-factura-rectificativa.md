@@ -1,5 +1,6 @@
 ---
 title: Registrar una factura rectificativa
+description: Registra la factura rectificativa de un proveedor cuando te corrige un precio, un descuento o una devolución de mercancía.
 tags:
     - Factura Rectificativa
     - Factura de Compra
@@ -37,7 +38,7 @@ Sigue estos pasos para registrar la rectificativa desde la factura. Sirven para 
 
 1. Entra en **[Compras > Factura](https://app.etendo.ai/purchase-invoice){target="_blank"}** y haz clic en **+ Nueva factura**.
 2. En **Tipo de documento**, elige *Factura rectificativa*. Una vez guardada, este dato ya no se puede cambiar.
-3. Elige el proveedor en **Contacto** y completa el resto de datos igual que en una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md): **Dirección**, **Método de pago**, **Condiciones de pago**, **Moneda** y **Tarifa**.
+3. Elige el proveedor en **Contacto** y completa el resto de datos igual que en una [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md): **Dirección**, **Método de pago**, **Condiciones de pago**, **Moneda** y **Tarifa**.
 4. En la pestaña **Rectificaciones**, haz clic en **+ Añadir rectificación** y elige la factura o facturas que corrige.
 5. Añade las líneas de la corrección de una de estas formas:
     - A mano, con **+ Añadir líneas**.
@@ -80,7 +81,7 @@ La rectificativa no sustituye a la factura original: solo recoge la diferencia, 
 
 - [Crear una devolución de compra](../crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md)
 - [Gestionar tus facturas de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

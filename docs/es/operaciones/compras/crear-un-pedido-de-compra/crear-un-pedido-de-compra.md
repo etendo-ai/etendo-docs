@@ -1,5 +1,6 @@
 ---
 title: Crear un pedido de compra
+description: Pide productos o servicios a un proveedor con un pedido de compra y, al confirmarlo, genera su albarán y su factura.
 tags:
   - Pedido de Compra
   - Compras
@@ -88,7 +89,7 @@ Cuando el pedido esté listo, haz clic en **Confirmar** para pasarlo a estado Co
 En la sección **Generar documentos** puedes marcar, si quieres, una o las dos casillas:
 
 - **Crear albarán de proveedor** — crea un [albarán de compra](../crear-y-gestionar-albaranes-de-compra/crear-y-gestionar-albaranes-de-compra.md) en Borrador.
-- **Crear factura** — crea y confirma una [factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md): la factura queda directamente en estado Completado.
+- **Crear factura** — crea y confirma una [factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md): la factura queda directamente en estado Completado.
 
 Haz clic en **Confirmar pedido** para terminar, o **Cancelar** para volver al formulario. Si no marcas ninguna casilla, el pedido queda Completado sin documentos asociados y puedes generarlos más adelante: abre el pedido y haz clic en el botón **Gestionar recepción y factura** de la barra superior, que abre la ventana **Generar factura** con las mismas dos opciones. Consulta [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#gestionar-los-documentos-pendientes) para el detalle de esa gestión.
 
@@ -98,7 +99,7 @@ Haz clic en **Confirmar pedido** para terminar, o **Cancelar** para volver al fo
 ## Artículos Relacionados
 
 - [Gestionar tus pedidos de compra](../gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md)
-- [Registrar una factura de compra](../crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Contactos](../../../comercial/contactos/que-es-la-seccion-contactos/que-es-la-seccion-contactos.md)
 
 ---

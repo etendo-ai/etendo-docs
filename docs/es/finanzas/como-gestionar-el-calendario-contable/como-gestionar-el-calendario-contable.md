@@ -131,7 +131,7 @@ Cuando terminas un año, puedes cerrarlo desde su ficha: haz clic en el menú **
 ## Artículos Relacionados
 
 - [Gestionar tu plan de cuentas](../gestionar-tu-plan-de-cuentas/gestionar-tu-plan-de-cuentas.md)
-- [Crear una factura de compra](../../operaciones/compras/crear-una-factura-de-compra/crear-una-factura-de-compra.md)
+- [Crear una factura de compra](../../operaciones/compras/registrar-una-factura-de-compra/registrar-una-factura-de-compra.md)
 - [Glosario de Finanzas](../glosario-de-finanzas/glosario-de-finanzas.md)
 
 ---
