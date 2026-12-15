@@ -50,7 +50,7 @@ Al hacer clic en **Procesar**, el sistema resta la cantidad transferida del stoc
 
 El documento queda con estado **Procesado** y bloqueado para edición: si te equivocaste, se corrige con un nuevo movimiento.
 
-Igual que [Inventario físico](../inventario-fisico/inventario-fisico.md) y [Consumo interno](../consumo-interno/consumo-interno.md), la contabilización no es inmediata: justo después de procesar, el movimiento aparece como **Sin contabilizar** hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.
+Igual que [Inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) y [Consumo interno](../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md), la contabilización no es inmediata: justo después de procesar, el movimiento aparece como **Sin contabilizar** hasta que un proceso automático lo contabiliza, al cabo de unos minutos. También puedes contabilizarlo manualmente sin esperar.
 
 ## Recursos y próximos pasos
 

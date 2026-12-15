@@ -70,16 +70,16 @@ Cada tipo lleva una etiqueta de color: verde si suma stock, naranja si lo resta 
 | **Devolución a proveedor** | − | Le devuelves mercancía a un proveedor con una [devolución de compra](../../../compras/crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md). |
 | **Albarán de venta** | − | Entregas mercancía a un cliente con un [albarán de venta](../../../../comercial/ventas/crear-y-gestionar-albaranes/crear-y-gestionar-albaranes.md). |
 | **Devolución de cliente** | + | Un cliente te devuelve mercancía con una [devolución de venta](../../../../comercial/ventas/crear-y-gestionar-devoluciones/crear-y-gestionar-devoluciones.md). |
-| **Entrada de inventario** | + | Un [inventario físico](../../inventario-fisico/inventario-fisico.md) encuentra más unidades de las registradas. |
-| **Salida de inventario** | − | Un [inventario físico](../../inventario-fisico/inventario-fisico.md) encuentra menos unidades de las registradas. |
+| **Entrada de inventario** | + | Un [inventario físico](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) encuentra más unidades de las registradas. |
+| **Salida de inventario** | − | Un [inventario físico](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md) encuentra menos unidades de las registradas. |
 | **Transferencia entre almacenes** | − y + | Un [movimiento entre almacenes](../../movimiento-de-almacenes/movimiento-de-almacenes.md). Genera dos filas: la salida del almacén de origen y la entrada en el de destino. |
-| **Consumo interno** | − o + | Un [consumo interno](../../consumo-interno/consumo-interno.md), por ejemplo mercancía dañada o de uso propio. |
+| **Consumo interno** | − o + | Un [consumo interno](../../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md), por ejemplo mercancía dañada o de uso propio. |
 
 ## Artículos Relacionados
 
 - [Gestionar tus productos](../index.md)
 - [Gestionar tus almacenes](../../almacenes/index.md)
-- [¿Qué es la sección Inventario físico?](../../inventario-fisico/inventario-fisico.md)
+- [Crear y gestionar inventarios físicos](../../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md)
 
 ---
 Esta obra está bajo la licencia :material-creative-commons: :fontawesome-brands-creative-commons-by: :fontawesome-brands-creative-commons-sa: [CC BY-SA 2.5 ES](https://creativecommons.org/licenses/by-sa/2.5/es/){target="_blank"} de [Futit Services S.L](https://etendo.ai){target="_blank"}.

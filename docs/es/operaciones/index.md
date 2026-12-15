@@ -206,21 +206,21 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
 <div class="grid cards" markdown>
 
--   :material-format-list-checks:{ .lg .middle } **¿Qué es la sección Inventario físico?**
+-   :material-format-list-checks:{ .lg .middle } **Crear y gestionar inventarios físicos**
 
     ---
 
-    Concilia el stock que el sistema tiene registrado con el que cuentas realmente en un almacén.
+    Cuenta lo que tienes en un almacén y ajusta el stock de Etendo a esa cantidad.
 
-    [:octicons-arrow-right-24: Leer más](inventario/inventario-fisico/inventario-fisico.md)
+    [:octicons-arrow-right-24: Leer más](inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md)
 
--   :material-package-down:{ .lg .middle } **¿Qué es la sección Consumo interno?**
+-   :material-package-down:{ .lg .middle } **Crear y gestionar consumos internos**
 
     ---
 
-    Registra salidas de stock que no son una venta, como mercancía dañada o uso interno.
+    Da salida al stock que no vendes, como muestras, mercancía dañada o material de uso propio.
 
-    [:octicons-arrow-right-24: Leer más](inventario/consumo-interno/consumo-interno.md)
+    [:octicons-arrow-right-24: Leer más](inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md)
 
 -   :material-swap-horizontal:{ .lg .middle } **¿Qué es la sección Movimiento entre almacenes?**
 
