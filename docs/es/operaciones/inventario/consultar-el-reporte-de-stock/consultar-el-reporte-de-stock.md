@@ -40,7 +40,9 @@ Arriba tienes tres indicadores:
 - **Productos con stock** — cuántos productos tienen existencias.
 - **Productos sin stock** — cuántos productos están a cero.
 
-Debajo, la tabla muestra por cada grupo, por ejemplo cada almacén, sus productos con la **Cantidad**, la **Unidad**, el **Coste** y el **Valor**, y una fila de **TOTALES** al final. El valor se calcula a coste medio ponderado en la fecha del informe.
+Debajo, una tabla por grupo, por ejemplo por almacén, lista sus productos con la **Cantidad**, la **Unidad**, el **Coste** y el **Valor**. Al final hay una fila de **TOTALES**.
+
+El valor se calcula con el coste medio de tus compras en la fecha del informe (coste medio ponderado).
 
 ## Ajusta lo que ves
 
@@ -65,7 +67,7 @@ En **Comparar con**, elige **Cierre del mes anterior**, **Misma fecha año anter
   <figcaption>Comparación con el día anterior: el Saco de dormir baja 20 unidades y Tienda Centro aparece como nuevo.</figcaption>
 </figure>
 
-La tabla muestra la cantidad y el valor de las dos fechas, con su variación en unidades, en euros y en porcentaje. Si algo no existía en la fecha de comparación, aparece como **nuevo**. Los indicadores de arriba también muestran la diferencia. Para quitar la comparación, haz clic en la **×** junto a **Comparado con**.
+La tabla muestra la cantidad y el valor de las dos fechas, con su variación en unidades, en importe y en porcentaje. Si algo no existía en la fecha de comparación, aparece como **nuevo**. Los indicadores de arriba también muestran la diferencia. Para quitar la comparación, haz clic en la **×** junto a **Comparado con**.
 
 ## Mira de dónde sale una cantidad
 
@@ -76,7 +78,7 @@ Haz clic en la cantidad de un producto para ver sus movimientos en ese almacén.
   <figcaption>Movimientos de un producto en un almacén, desde el Reporte de Stock.</figcaption>
 </figure>
 
-El panel resume el stock al principio del año, las **Entradas**, las **Salidas**, el stock en la fecha del informe y el **Coste**. Debajo lista cada movimiento con su **Fecha**, **Tipo**, **Documento**, **Entrada**, **Salida** y **Saldo**. Puedes buscar un movimiento por su documento o su fecha, y filtrar por tipo. Haz clic en una fila para abrir el documento que originó el movimiento.
+El panel resume el stock al cierre del año anterior, las **Entradas**, las **Salidas**, el stock en la fecha del informe y el **Coste**. Debajo lista cada movimiento con su **Fecha**, **Tipo**, **Documento**, **Entrada**, **Salida** y **Saldo**. Puedes buscar un movimiento por su documento, el contacto o la fecha, y filtrar por tipo. Haz clic en una fila para abrir el documento que originó el movimiento.
 
 ## Descarga el informe
 
