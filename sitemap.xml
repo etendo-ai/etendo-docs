@@ -499,6 +499,12 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/primeros-pasos/como-crear-tu-cuenta/como-crear-tu-cuenta/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/primeros-pasos/como-usar-rutinas-con-tu-agente/como-usar-rutinas-con-tu-agente/</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/primeros-pasos/como-usar-rutinas-con-tu-agente/como-usar-rutinas-con-tu-agente/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/primeros-pasos/navegar-en-etendo/navegar-en-etendo/</loc>
         <lastmod>2026-12-16</lastmod>
         <changefreq>daily</changefreq>
