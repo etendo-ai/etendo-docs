@@ -70,6 +70,14 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
 
     [:octicons-arrow-right-24: Leer más](compras/registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md)
 
+-   :material-inbox-arrow-down:{ .lg .middle } **Gestionar la Bandeja de facturas** *(beta)*
+
+    ---
+
+    Reúne las facturas que te envían tus proveedores, revisa lo que Etendo ha leído y confírmalas, de una en una o en lote.
+
+    [:octicons-arrow-right-24: Leer más](compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md)
+
 -   :material-cash-plus:{ .lg .middle } **Añadir pagos a tu factura de compra**
 
     ---
