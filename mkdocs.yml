@@ -132,6 +132,8 @@ plugins:
                         - Crear y gestionar inventarios físicos: operaciones/inventario/crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md
                         - Crear y gestionar consumos internos: operaciones/inventario/crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md
                         - Crear y gestionar movimientos entre almacenes: operaciones/inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md
+                    - Informes:
+                        - Consultar el Reporte de Stock: operaciones/inventario/consultar-el-reporte-de-stock/consultar-el-reporte-de-stock.md
             - Tesorería:
                 - tesoreria/index.md
                 - ¿Qué es la sección Tesorería?: tesoreria/que-es-tesoreria/que-es-tesoreria.md
