@@ -13,6 +13,9 @@ tags:
 
 # Escanear facturas de compra con Copilot
 
+!!! tip "Te recomendamos la Bandeja de facturas (beta)"
+    Para gestionar las facturas que te envían tus proveedores, usa la [Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*. Admite PDF e imágenes, lee varias facturas a la vez y crea las facturas de compra ya completadas, con el archivo original adjunto. El escaneo desde la propia factura de compra, que se explica aquí, sigue disponible.
+
 Sigue esta guía cuando recibas la factura de un proveedor y quieras registrarla sin escribir los datos a mano. **Copilot**, el agente de IA integrado en la interfaz de Etendo (un agente dentro de la propia plataforma que te ayuda a consultar información y a ejecutar acciones sin salir del sistema), lee el PDF de la factura, detecta el proveedor, la fecha, el número y las líneas, y completa la factura de compra por ti. Tú solo revisas lo que encontró y confirmas.
 
 **Antes de empezar**, necesitas tener la factura del proveedor en **PDF**. Si la tienes en papel o como imagen, escanéala o guárdala como PDF.

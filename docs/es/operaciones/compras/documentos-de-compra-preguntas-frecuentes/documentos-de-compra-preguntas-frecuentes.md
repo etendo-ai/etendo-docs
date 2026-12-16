@@ -15,7 +15,7 @@ features: [sii-import-dua]
 
 ## ¿Es obligatorio crear un pedido de compra antes de registrar la factura?
 
-No. Puedes registrar la factura del proveedor directamente, con Copilot o a mano, sin pedido previo. Si ya tienes el albarán de compra confirmado, también puedes generar la factura desde él con **Crear Factura**, sin pasar por un pedido. Consulta [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
+No. Puedes registrar la factura del proveedor directamente, desde la Bandeja de facturas *(beta)*, con Copilot o a mano, sin pedido previo. Si ya tienes el albarán de compra confirmado, también puedes generar la factura desde él con **Crear Factura**, sin pasar por un pedido. Consulta [Registrar una factura de compra](../registrar-una-factura-de-compra/registrar-una-factura-de-compra.md).
 
 ## ¿Qué pasa si el proveedor me entrega o me factura una parte del pedido?
 
@@ -48,9 +48,11 @@ En la lista de albaranes de compra, la columna **Estado de facturación** te mue
 
 Si ocurre al revés y tienes la factura pero la mercancía llega después, la columna **Estado de recepción** de la lista de facturas te indica cuánto falta por recibir, y puedes crear el albarán desde la factura con **Gestionar recepción**.
 
-## ¿Qué hago si Copilot lee mal un dato de la factura escaneada?
+## ¿Qué hago si Etendo lee mal un dato de una factura que he subido?
 
-Corrígelo antes de confirmar. Copilot te muestra lo que ha leído para que lo revises: en la ventana **Líneas detectadas en la factura** puedes cambiar la descripción, la cantidad, el precio y el impuesto de cada línea. Después, Copilot guarda la factura en Borrador, sin confirmarla, así que puedes corregir cualquier otro dato en el formulario antes de hacer clic en **Confirmar**. Consulta [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md).
+Corrígelo antes de confirmar. En la Bandeja de facturas *(beta)*, abre el documento: verás el original al lado de los datos que ha leído Etendo, y puedes cambiar cualquiera, incluidas las líneas. Los cambios se guardan solos. Si casi todo está mal, haz clic en **Reprocesar** para que lo vuelva a leer. La factura no se registra hasta que la confirmas. Consulta [Gestionar la Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md#revisar-una-factura) *(beta)*.
+
+Si la escaneaste con Copilot desde la propia factura, en la ventana **Líneas detectadas en la factura** puedes cambiar la descripción, la cantidad, el precio y el impuesto de cada línea. Copilot guarda la factura en Borrador, así que también puedes corregir cualquier otro dato antes de hacer clic en **Confirmar**. Consulta [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md).
 
 ## ¿Puedo enviar un pedido de compra por email al proveedor?
 

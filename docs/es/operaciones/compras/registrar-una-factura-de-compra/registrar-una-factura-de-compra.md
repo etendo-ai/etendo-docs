@@ -14,25 +14,24 @@ tags:
 
 Cuando un proveedor te envía una factura, regístrala aquí para saber cuánto le debes y cuándo tienes que pagarle.
 
-Puedes registrarla de tres formas: subiendo el PDF para que Copilot la complete por ti, [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
+Puedes registrarla de tres formas: subiéndola a la [Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)* para que Etendo lea sus datos (o [escaneándola con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md) desde la propia factura), [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
 
-No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, puedes crearlo mientras registras la factura, tanto a mano como con Copilot.
+No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, se sugerirá la creación del mismo autométicamente.
 
 Si la factura es de una importación de fuera de la UE con DUA, por ejemplo la del transitario, consulta [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
 
 ```mermaid
 flowchart LR
-  S[Subir PDF] -->|Copilot| F[Factura en Borrador]
-  F -->|Revisar y Confirmar| B
+  S[Bandeja de facturas - beta] -->|Revisar y Confirmar| B
   A[Pedido de compra] -->|Confirmar o Gestionar| B[Factura de compra]
   C[Albarán de compra] -->|Crear Factura| B
   D[Nueva factura] --> B
 ```
 
-!!! tip "La forma más rápida: deja que Copilot lea el PDF"
-    Copilot es el agente de inteligencia artificial de Etendo: lee la factura por ti y completa los datos. Si tienes la factura del proveedor en PDF, súbela en el panel **Subir Factura** de una factura nueva y haz clic en **Extraer y completar**. Copilot detecta el proveedor, la fecha, el número y las líneas. Después, Copilot guarda la factura en Borrador para que la revises y la confirmes.
+!!! tip "La forma más rápida: súbela a la Bandeja de facturas (beta)"
+    Si tienes la factura del proveedor en PDF o en imagen, súbela a **[Compras > Bandeja de facturas](https://app.etendo.ai/invoice-inbox){target="_blank"}** *(beta)*. Etendo lee el proveedor, la fecha, el número y las líneas. Tú revisas los datos y la confirmas, y queda registrada con el archivo original adjunto. Si el proveedor o algún producto no existen todavía, se crean al confirmar. Puedes subir hasta 20 facturas a la vez.
 
-    Si el proveedor o algún producto todavía no están dados de alta en Etendo, puedes crearlos sobre la marcha ([crear el proveedor](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md#crear-el-proveedor-durante-el-proceso), [crear los productos](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md#crear-los-productos-durante-el-proceso)). Tienes el paso a paso en [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md).
+    Tienes el paso a paso en [Gestionar la Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*. También puedes subir el PDF desde la propia factura nueva: consulta [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md).
 
 ---
 
@@ -147,7 +146,7 @@ La factura se crea y se confirma sola, y queda en estado Completado. Ya viene co
 
 ## Artículos Relacionados
 
-- [Escanear facturas de compra con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md)
+- [Gestionar la Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*
 - [Añadir pagos a tu factura de compra](../anadir-pagos-a-tu-factura-de-compra/anadir-pagos-a-tu-factura-de-compra.md)
 - [Gestionar tus facturas de compra](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md)
 
