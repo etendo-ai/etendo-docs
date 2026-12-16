@@ -28,6 +28,10 @@ Documento que registra la mercancía que se devuelve, vinculado al albarán con 
 
 Solo en ventas. Estado de un presupuesto de venta que ya confirmaste y que espera la respuesta del cliente. En este estado solo puedes cambiar las **Notas**. Desde aquí, el presupuesto termina en uno de tres estados de cierre: **Cerrado - Rechazado**, si el cliente no acepta, o **Cerrado - Pedido creado** y **Cerrado - Factura creada**, si acepta. Ver [Crear y gestionar presupuestos](../ventas/crear-y-gestionar-presupuestos/crear-y-gestionar-presupuestos.md#estados-del-documento).
 
+## Bandeja de facturas
+
+*(beta)* Pantalla de Compras donde reúnes las facturas que te envían tus proveedores antes de que pasen a ser facturas de compra. Subes los archivos en PDF, JPG o PNG, hasta 20 a la vez, y Etendo lee de cada uno el proveedor, la fecha, el número y las líneas. Tú revisas y corriges los datos, y al confirmar se crea la factura de compra ya **Completada**, con el archivo original adjunto. Mientras un documento está en la bandeja no es todavía una factura: si no es una factura válida, lo descartas. Ver [Gestionar la Bandeja de facturas](../../operaciones/compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*.
+
 ## Borrador
 
 Estado en el que se crean los documentos y en el que puedes cambiar cualquier dato. **Guardar** y la papelera para eliminar solo están disponibles en este estado, y todavía no puedes enviar ni imprimir el documento. Las facturas que generas desde un pedido o un albarán no pasan por Borrador: se crean ya en estado Completado, tanto en compras como en ventas. En ventas, el pedido o la factura que creas desde un presupuesto sí se crean en Borrador. La rectificativa que se genera al confirmar un albarán de devolución se crea en Borrador en ventas y ya Completada en compras. Ver [Gestionar tus pedidos de compra](../../operaciones/compras/gestionar-tus-pedidos-de-compra/gestionar-tus-pedidos-de-compra.md#estados-del-documento) y [Crear y gestionar pedidos](../ventas/crear-y-gestionar-pedidos/crear-y-gestionar-pedidos.md#estados-del-documento).
