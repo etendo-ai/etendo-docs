@@ -52,4 +52,12 @@ Todo lo que necesitas para dar tus primeros pasos en Etendo: qué es la platafor
 
     [:octicons-arrow-right-24: Leer más](personalizar-columnas/personalizar-columnas.md)
 
+-   :material-robot-outline:{ .lg .middle } **Cómo usar rutinas con tu agente de IA**
+
+    ---
+
+    Pide a tu agente de IA tareas de varios pasos para que las haga de una vez, y guárdalas como rutinas para repetirlas cambiando solo los datos.
+
+    [:octicons-arrow-right-24: Leer más](como-usar-rutinas-con-tu-agente/como-usar-rutinas-con-tu-agente.md)
+
 </div>
