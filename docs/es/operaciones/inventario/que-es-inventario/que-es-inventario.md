@@ -41,7 +41,7 @@ El stock se gestiona **por almacén**: cada almacén mantiene su propio stock de
 - **[Inventario físico](../crear-y-gestionar-inventarios-fisicos/crear-y-gestionar-inventarios-fisicos.md)** — concilia el stock que el sistema tiene registrado con el que cuentas realmente en un almacén.
 - **[Consumo interno](../crear-y-gestionar-consumos-internos/crear-y-gestionar-consumos-internos.md)** — registra salidas de stock que no son una venta, como mercancía dañada o uso interno.
 - **[Movimiento entre almacenes](../crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md)** — transfiere stock de un almacén a otro sin que sea una venta ni una compra.
-- **Informes** — el informe de stock, para consultar y exportar lo que tienes en cada almacén.
+- **Informes** — el [Reporte de Stock](../consultar-el-reporte-de-stock/consultar-el-reporte-de-stock.md) *(beta)*, para consultar, comparar y exportar lo que tienes en cada almacén.
 
 ## Acceso y roles
 

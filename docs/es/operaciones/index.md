@@ -231,3 +231,17 @@ Todo lo que necesitas para gestionar tus compras a proveedores y el control de s
     [:octicons-arrow-right-24: Leer más](inventario/crear-y-gestionar-movimientos-entre-almacenes/crear-y-gestionar-movimientos-entre-almacenes.md)
 
 </div>
+
+### Informes
+
+<div class="grid cards" markdown>
+
+-   :material-chart-box-outline:{ .lg .middle } **Consultar el Reporte de Stock** *(beta)*
+
+    ---
+
+    Consulta cuánto stock tienes y cuánto vale, en cualquier fecha, y compáralo con otra.
+
+    [:octicons-arrow-right-24: Leer más](inventario/consultar-el-reporte-de-stock/consultar-el-reporte-de-stock.md)
+
+</div>
