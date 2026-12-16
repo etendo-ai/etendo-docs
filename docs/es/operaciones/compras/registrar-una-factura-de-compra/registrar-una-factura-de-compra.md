@@ -14,9 +14,9 @@ tags:
 
 Cuando un proveedor te envía una factura, regístrala aquí para saber cuánto le debes y cuándo tienes que pagarle.
 
-Puedes registrarla de tres formas: subiéndola a la [Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)* para que Etendo lea sus datos (o [escaneándola con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md) desde la propia factura), [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
+Puedes registrarla de varias formas: subiéndola a la [Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)* para que Etendo lea sus datos (o [escaneándola con Copilot](../escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md), el agente de inteligencia artificial de Etendo, desde la propia factura), [a mano](#registrar-la-factura-a-mano), o generándola desde un [pedido de compra](#generar-la-factura-desde-un-pedido-de-compra) o un [albarán de compra](#generar-la-factura-desde-un-albaran-de-compra) que ya estén confirmados.
 
-No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, se sugerirá la creación del mismo autométicamente.
+No hace falta que tengas el proveedor dado de alta antes de empezar: si todavía no existe, puedes crearlo mientras registras la factura a mano o con Copilot. En la Bandeja de facturas *(beta)*, se crea al confirmar la factura.
 
 Si la factura es de una importación de fuera de la UE con DUA, por ejemplo la del transitario, consulta [Registrar una factura de importación con DUA](../registrar-una-factura-de-importacion-con-dua/registrar-una-factura-de-importacion-con-dua.md) *(beta)*.
 

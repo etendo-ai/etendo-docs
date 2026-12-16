@@ -49,7 +49,7 @@ Ve a **[Compras > Bandeja de facturas](https://app.etendo.ai/invoice-inbox){targ
 
 ### 2. Sube los archivos
 
-Si tienes las facturas en tu equipo, arrastra las facturas a la zona **Arrastra tus facturas aquí**, o haz clic en **Cargar facturas** y elígelas.
+Si tienes las facturas en tu equipo, arrastra los archivos a la bandeja, o haz clic en **Cargar facturas** y elígelos.
 
 - Se admiten archivos **PDF**, **JPG** y **PNG**.
 - Puedes subir hasta **20 archivos** en cada carga.
@@ -71,7 +71,7 @@ Al terminar, cada documento pasa a uno de estos estados:
 - **Pendiente de revisión** — Etendo ha leído todos los datos obligatorios.
 - **Con error** — falta algo o no se ha podido leer el documento. Debajo del estado verás el motivo, como *Faltan datos obligatorios* o *No se pudo leer el documento*.
 
-Etendo busca el proveedor entre tus contactos por su NIF y por su nombre, y cada producto de las líneas en tu catálogo. Si no encuentra el proveedor, lo marca como **Proveedor nuevo**.
+Etendo busca el proveedor entre tus contactos, y cada producto de las líneas en tu catálogo. Si no encuentra el proveedor, lo marca como **Proveedor nuevo**.
 
 ## Revisar una factura
 
@@ -96,7 +96,8 @@ Si ya tienes registrada una factura de ese proveedor con el mismo número, verá
 
 - **Nº factura** — el número que le ha dado el proveedor.
 - **Fecha de factura** *(obligatorio)*.
-- **Condiciones de pago** *(obligatorio)* y **Vencimiento** — se calculan uno a partir del otro. Si eliges las condiciones, Etendo calcula el vencimiento desde la fecha de la factura. Si el documento indica algo sobre el pago, lo verás debajo del campo, en **El documento indica**.
+- **Condiciones de pago** *(obligatorio)* — si el documento indica algo sobre el pago, lo verás debajo del campo, en **El documento indica**.
+- **Vencimiento** — se calcula con las condiciones de pago y la fecha de la factura.
 - **Moneda** — la de la factura.
 
 ### 3. Resuelve el producto de cada línea
@@ -152,7 +153,7 @@ En el panel de revisión, haz clic en **Confirmar factura**. Etendo te muestra e
 
 Etendo crea con cada documento una factura de compra **Completada**, con el archivo original adjunto, y da de alta los proveedores y productos nuevos. El documento pasa a **Confirmada**, con el número de la factura que se ha creado. Al abrirlo, verás un enlace a la factura, que también puedes consultar en [Compras > Factura](../gestionar-tus-facturas-de-compra/gestionar-tus-facturas-de-compra.md).
 
-Etendo también intenta vincular cada línea con los albaranes y pedidos de ese proveedor que tienen unidades pendientes de facturar. El aviso del final te dice si alguna línea se ha quedado sin vincular. Puedes consultar los vínculos en [Relación albarán-factura](../relacion-albaran-factura/relacion-albaran-factura.md).
+Etendo también relaciona cada línea con los albaranes y pedidos de ese proveedor que aún no has facturado. El aviso del final te dice si alguna línea se ha quedado sin vincular. Puedes consultar los vínculos en [Relación albarán-factura](../relacion-albaran-factura/relacion-albaran-factura.md).
 
 ### Si una factura no se puede crear
 
@@ -166,7 +167,7 @@ Si Etendo no puede crear una factura, el documento vuelve a **Con error** y el p
 Algunos motivos habituales:
 
 - **El período contable de la fecha del documento no está abierto** — pide a quien lleva tu contabilidad que abra ese mes en **Finanzas > Calendario**.
-- **El dígito de control no coincide** — el NIF del proveedor nuevo no es válido. Corrígelo en el panel.
+- **El dígito de control no coincide** — el NIF del proveedor nuevo no es válido: el último carácter no cuadra con el resto. Corrígelo en el panel.
 
 Cuando lo hayas resuelto, haz clic en **Reintentar**.
 
@@ -192,7 +193,7 @@ Si Etendo ha leído mal un documento, haz clic en **Reprocesar**, en el panel o 
 
 Si has subido un archivo por error, o es una factura que no quieres pasar a Compras, descártala: en el panel, con la papelera de arriba, o con **Descartar** en la barra de abajo. Etendo te pide que lo confirmes.
 
-Un documento descartado no crea ninguna factura. Queda en **Descartadas**, en solo lectura, y se elimina definitivamente a los 90 días. No se puede recuperar: si lo descartaste por error, descarga el archivo y vuelve a subirlo.
+Un documento descartado no crea ninguna factura. Queda en **Descartadas**, en solo lectura, y se elimina definitivamente a los 90 días. No se puede recuperar: si lo descartaste por error, vuelve a subir el archivo.
 
 ## Estados del documento
 
