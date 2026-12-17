@@ -138,7 +138,9 @@ The MCP server exposes a small set of generic tools that operate on any `(spec, 
 | `etendo_update` | Update a record by ID | `spec`, `entity`, `id`, `fields` | — |
 | `etendo_delete` | Delete a record by ID | `spec`, `entity`, `id` | — |
 | `etendo_action` | Fire a `type:button` action on a record (document confirmation, posting, copy-lines, generate-template, etc.). The button column name and the available actions are listed in the entity schema. | `spec`, `entity`, `id`, `action` | `parameters` |
-| `etendo_batch` | Run a sequence of cross-spec create operations in one call, chaining their IDs. Use `parentRef` to set the parent FK on a child-tab op, and `$ref:<opId>` substitution inside `body` to chain IDs across ops. Reports `{committed:true, operations:[…]}` or `{committed:false, failedAt:{index,id}, error:{…}}`. **Do not treat `committed:false` as "nothing happened"** — see the caveat below. | `operations[]` | — |
+| `etendo_batch` | Run a sequence of cross-spec create operations, chaining their IDs. Use `parentRef` to set the parent FK on a child-tab op, and `$ref:<opId>` substitution inside `body` to chain IDs across ops. On versions with job support (the `etendo_batch` schema has an `async` parameter and `etendo_job_status` is in the tool list), it is asynchronous by default: it returns `{jobId, state:"QUEUED", totalRows, totalOps}` and commits row by row. Pass `async:false` for one atomic transaction, which reports `{committed:true, operations:[…]}` or `{committed:false, failedAt:{index,id}, error:{…}}`. On older versions it always runs as one atomic transaction. **Do not treat `committed:false` as "nothing happened"** — see the caveat below. | `operations[]` | `async`, `onlyReturnIds`, `skipRedundantCallouts` |
+| `etendo_job_status` | Status of an asynchronous `etendo_batch` job (versions with job support). Returns `{jobId, state, done, totalRows, processedRows, committedRows, failedRows, rows[…]}`. `state` is `QUEUED`, `RUNNING`, `SUCCEEDED`, `PARTIAL`, `FAILED`, `CANCELLED` or `INTERRUPTED`. Poll until `done` is true | `jobId` | — |
+| `etendo_job_cancel` | Cancel an asynchronous `etendo_batch` job before its next row (versions with job support) | `jobId` | — |
 
 ### Response-shaping arguments: `view` and `fields`
 
@@ -502,12 +504,13 @@ The response carries `processResult` (`success` | `error` | `warning`) and `proc
 
 ### Step 9 — (Alternative) Create the whole order in one call
 
-When the agent needs to create the header and its lines in a single transaction (so that a failure in the line rolls back the header), use `etendo_batch` and chain ops with `parentRef` / `$ref:`:
+When the agent needs to create the header and its lines in a single transaction (so that a failure in the line rolls back the header), use `etendo_batch` with `"async": false` and chain ops with `parentRef` / `$ref:`. Omit `async` on versions without job support, where every batch is one transaction. For loading many records (bulk or initial load), use the default asynchronous mode instead: see [Bulk import of historical invoices](../finance/historical-invoices.md).
 
 ```json
 {
   "tool": "etendo_batch",
   "arguments": {
+    "async": false,
     "operations": [
       {
         "id": "h1",
@@ -546,7 +549,7 @@ When the agent needs to create the header and its lines in a single transaction 
 
 A successful response has `committed: true` and an `operations` array with the resolved `recordId` for every op. A failure returns `committed: false` and a `failedAt` pointer with the underlying error.
 
-> **A failed batch is rolled back as a unit — check `atomic` before retrying.** `etendo_batch` runs
+> **A failed batch is rolled back as a unit — check `atomic` before retrying.** With `async:false` (and on versions without job support), `etendo_batch` runs
 > its operations in a single transaction: when one fails, every operation before `failedAt` is undone
 > too, the response carries `atomic: true` and an empty `persisted` array, and the fix is to correct
 > the reported operation and retry the **whole** batch.
@@ -578,7 +581,7 @@ A successful response has `committed: true` and an `operations` array with the r
 Tool calls fail in one of two ways:
 
 1. **Transport / protocol error.** The MCP client surfaces an error before the call returns. Inspect the client error message; the most common causes are an unreachable `ETENDO_BASE_URL`, invalid credentials, or a missing role on the API user.
-2. **API-level error.** The call returns a structured payload describing the failure from the Etendo API. The shape depends on the underlying endpoint — typically an HTTP status, a `message`, and an optional `detail` field. For batch calls (`etendo_batch`), the wrapper is normalised to `{ committed: false, atomic, failedAt: { id, index }, persisted: [], hint, error: { status, error, detail, seeAlso } }`, where `error.error` is a stable code (`validation_error`, `not_found`, `method_not_allowed`, `server_error`) and `persisted` is non-empty only when a process underneath the batch committed (`atomic: false`).
+2. **API-level error.** The call returns a structured payload describing the failure from the Etendo API. The shape depends on the underlying endpoint — typically an HTTP status, a `message`, and an optional `detail` field. For batch calls (`etendo_batch`) with `async:false`, or on versions without job support, the wrapper is normalised to `{ committed: false, atomic, failedAt: { id, index }, persisted: [], hint, error: { status, error, detail, seeAlso } }`, where `error.error` is a stable code (`validation_error`, `not_found`, `method_not_allowed`, `server_error`) and `persisted` is non-empty only when a process underneath the batch committed (`atomic: false`).
 
 For `etendo_action`, success is signalled inside the response body, not by an exception: read `processResult` and `processMessage`.
 
@@ -590,5 +593,6 @@ For `etendo_action`, success is signalled inside the response body, not by an ex
 | `etendo_create` / `etendo_update` returns `status: 422` with an `invalidDates` array | A date or datetime value could not be read — wrong format, or ISO-shaped but impossible (e.g. `2026-02-30`) | Resend using `yyyy-MM-dd` for dates or `yyyy-MM-dd'T'HH:mm:ss` for datetimes. Each entry in `invalidDates` names the field (`name`), echoes what you sent (`received`), and gives `expectedFormat` and an `example` — on a multi-date payload, check every entry, not just the first |
 | `etendo_action` returns `processResult: "error"` | The button's underlying Etendo process raised an error (validation, state machine, or business rule) | Read `processMessage` and report it verbatim; do not retry blindly |
 | `etendo_action` returns `processResult: "warning"` | The process completed with a warning Etendo wants surfaced | Treat the document as processed but surface `processMessage` to the user |
-| `etendo_batch` returns `committed: false`, `atomic: true` | One op failed; the whole transaction was rolled back and nothing was persisted | Use `failedAt.index` to locate the offending op and `error` / `error.detail` to diagnose; fix it and retry the whole batch |
-| `etendo_batch` returns `committed: false`, `atomic: false` | One op triggered an Etendo process that committed internally, so the rollback could not undo it | Read `persisted` for the surviving `recordId`s; `etendo_delete` them or reuse them and retry only the remaining ops — never retry the whole batch as-is (it duplicates them) |
+| `etendo_batch` with `async:false` (or on a version without job support) returns `committed: false`, `atomic: true` | One op failed; the whole transaction was rolled back and nothing was persisted | Use `failedAt.index` to locate the offending op and `error` / `error.detail` to diagnose; fix it and retry the whole batch |
+| `etendo_batch` with `async:false` (or on a version without job support) returns `committed: false`, `atomic: false` | One op triggered an Etendo process that committed internally, so the rollback could not undo it | Read `persisted` for the surviving `recordId`s; `etendo_delete` them or reuse them and retry only the remaining ops — never retry the whole batch as-is (it duplicates them) |
+| `etendo_job_status` returns `state: "PARTIAL"` (versions with job support) | The async job commits row by row; some rows were rejected and the others committed | Read `rows[]`. Resend only rows with `committed: false` and `safeToResend: true`; never resend committed rows |
