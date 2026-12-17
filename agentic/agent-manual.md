@@ -27,7 +27,7 @@ Execute the following loop for every task the user delegates. Do not skip steps 
 4. **Read schemas before writing.** For every entity the agent will create, update, or delete, call `etendo_schema(spec, entity, view: "create")` first (`view` is required: `"create"` before a write, `"actions"` before `etendo_action`, `"full"` only when reading or filtering every field). Confirm planned `fields` keys against the schema's `name` values, and respect `required` and `readOnly` flags.
 5. **Discover real values.** Before sending FK fields, resolve them through `etendo_selectors`. For child entities and FK fields whose selector depends on other values, pass `parentContext` / `recordContext`. The agent must never invent IDs, names, prices, or quantities.
 6. **Invoke the tool.** Build the `fields` (or `body`, in `etendo_batch`) object using only the field names declared by the schema and the values resolved from selectors.
-7. **Interpret the response.** A CRUD tool returns the created/updated record on success. `etendo_action` returns `{ processResult, processMessage }`. `etendo_batch` returns `{ committed, operations | failedAt, error }`. Branch on the result using the [Error handling](#error-handling) table.
+7. **Interpret the response.** A CRUD tool returns the created/updated record on success. `etendo_action` returns `{ processResult, processMessage }`. On versions with job support, `etendo_batch` is asynchronous by default and returns `{ jobId, state }` (follow it with `etendo_job_status`); with `async:false`, or on older versions, it returns `{ committed, operations | failedAt, error }`. Branch on the result using the [Error handling](#error-handling) table.
 8. **Stop or iterate.** Continue the loop until the goal is met or an error mandates abort or escalation. Report every created or modified record ID back to the user so the change is auditable inside Etendo.
 
 ## Reading metadata before acting
@@ -59,6 +59,7 @@ Map the user goal to one of the tools from `agentic/mcp/index.md` using this dec
 | Delete one record by ID | `etendo_delete` |
 | Fire a process / document action on a record (confirm, post, copy lines, generate template, etc.) | `etendo_action` |
 | Create a header and its children in one call across one or more specs | `etendo_batch` |
+| Load many records (bulk / initial load, for example historical invoices) | `etendo_batch` (asynchronous where supported) + `etendo_job_status`. See [Bulk import of historical invoices](./finance/historical-invoices.md) |
 | Render a pre-built report | `generate_*` — e.g. `generate_aging_receivable`, `generate_aging_payable`, `generate_tax_report`; `etendo_discover` gives each report spec's `reportTool` |
 
 ## Resolving foreign-key fields
@@ -95,7 +96,7 @@ An `etendo_action` response is **always** a `{ processResult, processMessage }` 
 - `warning` — treat the action as applied; surface `processMessage` to the user.
 - `error` — abort and surface `processMessage` to the user. Do not blindly retry.
 
-An `etendo_batch` response carries `committed: true` (with `operations[]` listing the resolved `recordId` per op) on success, or `committed: false` with `atomic`, `failedAt: { id, index }`, `persisted`, `hint` and `error: { status, error, detail, seeAlso }` on failure. A failure rolls back every op in the batch (`atomic: true`, `persisted: []`) — except when an op triggers an Etendo process, which commits internally and cannot be rolled back; the response then reports `atomic: false` and lists the surviving `recordId`s in `persisted`. Always check `atomic` before retrying.
+An `etendo_batch` response (with `async:false`, or on versions without job support; by default, on versions with job support, it returns a `jobId` and `etendo_job_status` reports each row) carries `committed: true` (with `operations[]` listing the resolved `recordId` per op) on success, or `committed: false` with `atomic`, `failedAt: { id, index }`, `persisted`, `hint` and `error: { status, error, detail, seeAlso }` on failure. A failure rolls back every op in the batch (`atomic: true`, `persisted: []`) — except when an op triggers an Etendo process, which commits internally and cannot be rolled back; the response then reports `atomic: false` and lists the surviving `recordId`s in `persisted`. Always check `atomic` before retrying.
 
 ## Complete pattern — create and confirm a sales order
 
@@ -266,7 +267,7 @@ Branch on `processResult`. On `success`, report the final `id` and the new `docu
 
 ### Step 7 — (Alternative) Atomic creation via `etendo_batch`
 
-When the agent needs the header and lines to commit or roll back together, replace steps 4 and 5 with a single `etendo_batch` call. Use `parentRef: "<headerOpId>"` to set the line's parent FK, and `$ref:<opId>` substitution inside `body` if a value must be resolved from an earlier op. A confirmation `etendo_action` still runs after the batch commits.
+When the agent needs the header and lines to commit or roll back together, replace steps 4 and 5 with a single `etendo_batch` call with `"async": false` (on versions with job support `etendo_batch` is asynchronous by default and commits row by row; omit `async` on versions without job support). Use `parentRef: "<headerOpId>"` to set the line's parent FK, and `$ref:<opId>` substitution inside `body` if a value must be resolved from an earlier op. A confirmation `etendo_action` still runs after the batch commits.
 
 ## Error handling
 
@@ -285,7 +286,7 @@ When a call fails, branch using this decision table. The "Agent action" column i
 | `etendo_selectors` returns no rows for a non-empty `query` | **Do not invent an ID.** Ask the user to confirm the search term, or broaden the query. |
 | `etendo_action` returns `processResult: "warning"` | **Treat the action as applied.** Surface `processMessage` verbatim to the user; continue if downstream steps remain. |
 | `etendo_action` returns `processResult: "error"` | **Abort and escalate.** Report `processMessage` verbatim. Do not retry blindly — the message usually points at a business rule, missing field, or state transition that the agent cannot fix without user input. |
-| `etendo_batch` returns `committed: false` | **Check `atomic` first.** With `atomic: true` the batch was rolled back as a unit and nothing was persisted: use `failedAt.index` to locate the offending op and `error` / `error.detail` to diagnose, then retry the whole batch once the cause is fixed. With `atomic: false` an op triggered an Etendo process that committed internally: the `recordId`s in `persisted` exist — `etendo_delete` them or reuse them and retry only the remaining ops; never retry the whole batch as-is, it creates duplicates. |
+| `etendo_batch` (`async:false`, or a version without job support) returns `committed: false` | **Check `atomic` first.** With `atomic: true` the batch was rolled back as a unit and nothing was persisted: use `failedAt.index` to locate the offending op and `error` / `error.detail` to diagnose, then retry the whole batch once the cause is fixed. With `atomic: false` an op triggered an Etendo process that committed internally: the `recordId`s in `persisted` exist — `etendo_delete` them or reuse them and retry only the remaining ops; never retry the whole batch as-is, it creates duplicates. |
 
 For any failure shape not listed above, **abort and escalate**. Never proceed with a destructive operation on the basis of an unfamiliar error.
 
