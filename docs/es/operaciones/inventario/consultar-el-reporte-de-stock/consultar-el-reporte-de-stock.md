@@ -42,7 +42,7 @@ Arriba tienes tres indicadores:
 
 Debajo, una tabla por grupo, por ejemplo por almacén, lista sus productos con la **Cantidad**, la **Unidad**, el **Coste** y el **Valor**. Al final hay una fila de **TOTALES**.
 
-El valor se calcula con el coste medio de tus compras en la fecha del informe (coste medio ponderado).
+El **Valor** de cada producto es su cantidad en stock por su coste estándar.
 
 ## Ajusta lo que ves
 
