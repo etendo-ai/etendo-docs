@@ -61,10 +61,13 @@ Si tienes las facturas en tu equipo, arrastra los archivos a la bandeja, o haz c
 
 El recuadro **Carga de facturas** muestra cómo va cada archivo. Cada documento entra en la lista como **Procesando** mientras Etendo lee sus datos. No hace falta esperar: puedes seguir trabajando con los demás documentos.
 
-!!! info "Facturas que te llegan por correo"
-    Junto a la zona de carga verás la dirección a la que podrás reenviar las facturas que recibas por correo, con el PDF adjunto. Esta opción aparece como **Próximamente**: cuando esté disponible, esas facturas entrarán en la bandeja solas, con el origen **Correo**.
+### 3. O reenvíalas por correo
 
-### 3. Mira el resultado de la lectura
+Si las facturas te llegan por correo, no hace falta que las descargues. Tu bandeja tiene su propia dirección, que verás junto a la zona de carga: haz clic en **Copiar correo** y reenvía ahí cada factura con el PDF adjunto.
+
+Las facturas reenviadas entran solas en la bandeja, con el origen **Correo**, y Etendo las lee igual que las que subes tú.
+
+### 4. Mira el resultado de la lectura
 
 Al terminar, cada documento pasa a uno de estos estados:
 
