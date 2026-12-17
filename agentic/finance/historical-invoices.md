@@ -18,11 +18,11 @@ This guide covers how to load many invoices with `etendo_batch`, how the documen
 - The Etendo MCP server is configured in your client. See [MCP setup](../mcp/index.md).
 - The token has write scope (`etendo:write` or `etendo:*`).
 - The role can create sales or purchase invoices.
-- The user has confirmed what to load, which accounting periods the invoices fall in, and whether the invoices were already reported to the tax authority (see "Fiscal and accounting effects").
+- The user is available to decide on closed accounting periods and on fiscal reporting (see "Closed accounting periods" and "Fiscal and accounting effects").
 
 ## Configuration
 
-1. Check that `etendo_batch` is in the tool list. If it is not, use `POST /sws/neo/batch` with the same body, or one `etendo_create` per record.
+1. Check that `etendo_batch` is in the tool list. If it is not, create one record per `etendo_create` call (invoice header first, then each line with `parentId`; see [MCP guide](../mcp/index.md)). `POST /sws/neo/batch` is the route for integrations that do not go through MCP.
 2. Read the required fields. Take the required list from the schema, never from the examples in this guide:
 
    ```json
@@ -32,7 +32,7 @@ This guide covers how to load many invoices with `etendo_batch`, how the documen
    Repeat for entity `lines`, and for `purchase-invoice` if you load supplier invoices.
 3. Collect the IDs that every invoice reuses (organization, `transactionDocument`, `priceList`, `paymentTerms`, `currency`) with `etendo_selectors` and `etendo_list`.
 4. Look up existing business partners, products and taxes with `etendo_list` / `etendo_selectors`. Add create ops to the batch only for records that do not exist yet.
-5. List the distinct accounting periods that the invoice dates fall in. Check with `etendo_list` on spec `open-close-period-control`, entity `periodControl`, filters `{ "startingDate": { "lte": "<date>" }, "endingDate": { "gte": "<date>" } }`, that each period has status `O` (open). Report the closed ones to the user before loading. See "Closed accounting periods".
+5. List the distinct accounting periods that the invoice dates fall in. Check with `etendo_list` on spec `open-close-period-control`, entity `periodControl`, filters `{ "startingDate": { "lte": "<date>" }, "endingDate": { "gte": "<date>" } }`, that each period is open: its status is `O` when open (read the exact field name with `etendo_schema("open-close-period-control", "periodControl", view: "full")`). Report the closed ones to the user before loading. See "Closed accounting periods".
 
 ## Available capabilities
 
@@ -45,7 +45,7 @@ This guide covers how to load many invoices with `etendo_batch`, how the documen
 | `etendo_job_cancel` | Stop an asynchronous batch job before its next row (versions with job support) |
 | `etendo_action` `documentAction` | Complete each invoice (`docAction: "CO"`) |
 | `etendo_action` on `open-close-period-control` / `periodControl` / `openClose` | Open or close an accounting period. Only with the user's consent |
-| `POST /sws/neo/batch` | REST equivalent of `etendo_batch`. It accepts the same `onlyReturnIds` and `skipRedundantCallouts` options |
+| `POST /sws/neo/batch` | REST batch endpoint for integrations that do not go through MCP. It accepts the same `onlyReturnIds` and `skipRedundantCallouts` options. MCP agents use `etendo_batch` |
 
 `etendo_batch` parameters:
 
@@ -75,7 +75,7 @@ A dedicated document type with its own sequence for the historical load is an op
 
 ### Closed accounting periods
 
-Completing an invoice dated in an accounting period that is not open is refused with `PeriodNotAvailable` (or `PeriodNotValid`). The answer carries a `period` object naming the document's `accountingDate` and the period (id, name, status), or `exists: false` when no period covers the date. A new company starts with every period never opened.
+Completing an invoice dated in an accounting period that is not open is refused with `PeriodNotAvailable` (or `PeriodNotValid`). The answer carries a `period` object naming the document's `accountingDate` and the period (id, name, status), or `exists: false` when no period covers the date.
 
 Creating the draft invoices does not check the period. The check happens on completion.
 
@@ -287,4 +287,4 @@ For a small batch that must commit or roll back as one unit, add `"async": false
 | `async: false` failure, `error.error` = `not_found` | A referenced record (partner, product, tax, document type) does not exist | Look it up with `etendo_selectors` or create it in the same batch |
 | `async: false` failure with `atomic: false` | An op triggered an Etendo process that committed internally | Read `persisted`. Delete or reuse those records before retrying; a plain retry duplicates them |
 | Error about `orderReference` | The value is longer than 20 characters | Shorten it, or store the full number in `description` |
-| `etendo_batch` not in the tool list | The tool is not published on this server | Use `POST /sws/neo/batch` or one `etendo_create` per record |
+| `etendo_batch` not in the tool list | The tool is not published on this server | Use one `etendo_create` per record (header first, then lines with `parentId`) |
