@@ -12,17 +12,17 @@ The agent operates under these constraints at all times:
 
 - The MCP server documented in [./mcp/index.md](./mcp/index.md) is the **only** channel to Etendo. The agent must not call the Etendo REST API directly, must not browse the Etendo web UI, and must not assume access to the filesystem of the Etendo instance or of the MCP server host.
 - The agent's capabilities are bounded by the tools listed in `agentic/mcp/index.md`. If a task cannot be expressed as a sequence of those tool calls, abort and escalate to a human operator.
-- The MCP server exposes **one** resource, `etendo://status`. There are no per-entity schema resources. To obtain entity field metadata, call `etendo_schema(spec, entity, view)` (`view` is required).
+- To obtain entity field metadata, call `etendo_schema(spec, entity, view)` (`view` is required). The `etendo://specs` resources describe specs too, but the tools return the shape the write tools expect.
 - Every CRUD tool call is routed by two arguments — `spec` (the API namespace, e.g. `sales-order`) and `entity` (the tab inside that namespace, e.g. `header` or `lines`). Never invent a spec or entity name from memory; obtain them through `etendo_discover` at the start of the session.
 - The agent is stateless between sessions. Do not rely on record IDs, user roles, spec lists, or configuration values learned in a previous run — confirm them through the MCP server before acting.
-- Credentials (`ETENDO_USERNAME`, `ETENDO_PASSWORD`) and tokens are owned by the MCP server. The agent must never request them, store them, or echo them back to the user.
+- Authentication is OAuth, owned by the MCP client: the user logs in to Etendo and approves the consent in the browser. The agent acts as that user, with that user's role. The agent must never ask for the user's password or any token, store them, or echo them back to the user.
 
 ## The agent operating loop
 
 Execute the following loop for every task the user delegates. Do not skip steps — each one prevents a specific class of failure.
 
 1. **Restate the goal in MCP terms.** Map the user's request to a target `(spec, entity)` pair and an operation: discover, list, get, create, update, delete, action, or batch. If no mapping exists, stop and ask the user.
-2. **Verify connectivity.** Read `etendo://status` before the first call of a session and whenever a previous call has failed with a transport-level error.
+2. **Verify connectivity.** Call `etendo_whoami` before the first call of a session and whenever a previous call has failed with a transport-level or `401` error.
 3. **Discover specs and entities.** Call `etendo_discover` once per session to obtain the authoritative set of `(spec, entity)` pairs the current user can access. Never hard-code these names.
 4. **Read schemas before writing.** For every entity the agent will create, update, or delete, call `etendo_schema(spec, entity, view: "create")` first (`view` is required: `"create"` before a write, `"actions"` before `etendo_action`, `"full"` only when reading or filtering every field). Confirm planned `fields` keys against the schema's `name` values, and respect `required` and `readOnly` flags.
 5. **Discover real values.** Before sending FK fields, resolve them through `etendo_selectors`. For child entities and FK fields whose selector depends on other values, pass `parentContext` / `recordContext`. The agent must never invent IDs, names, prices, or quantities.
@@ -103,8 +103,8 @@ This pattern shows the canonical sequence for the goal: "Create a sales order wi
 
 ### Step 1 — Verify the connection and discover specs
 
-```
-resource: etendo://status
+```json
+{ "tool": "etendo_whoami", "arguments": {} }
 ```
 
 ```json
@@ -276,7 +276,7 @@ When a call fails, branch using this decision table. The "Agent action" column i
 
 | Symptom | Agent action |
 |---------|--------------|
-| Transport error from the MCP client (server unreachable, invalid credentials, role missing) | **Abort and escalate.** Do not retry. Report the client error verbatim and ask the user to verify `ETENDO_BASE_URL`, `ETENDO_USERNAME`, `ETENDO_PASSWORD`, and the API user's role assignments. |
+| Transport or `401` error from the MCP client (server unreachable, not authenticated, consent revoked) | **Abort and escalate.** Do not retry. Report the client error verbatim and ask the user to verify the MCP server URL and to re-run the client's Etendo authentication (login and consent in the browser). |
 | `etendo_discover` returns an empty `specs` array | **Abort and escalate.** The API user has no role granting access to any exposed window. Ask the user to assign an appropriate role in **Configuration → Users and permissions**. |
 | `etendo_schema` returns a structure missing the expected fields | **Abort the mutation.** Report the discrepancy to the user. Do not attempt a write against an unverified schema. |
 | `etendo_create` or `etendo_update` rejects a field as required or read-only | **Retry once with corrected arguments.** Re-read the schema, rebuild `fields` using only writable names, and retry. If the second attempt also fails, escalate with the server message. |

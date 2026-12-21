@@ -93,3 +93,25 @@ Todo lo que necesitas para configurar y mantener al día los datos generales de 
     [:octicons-arrow-right-24: Leer más](configuracion/glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md)
 
 </div>
+
+## Conexiones
+
+<div class="grid cards" markdown>
+
+-   :material-robot-outline:{ .lg .middle } **¿Qué es el MCP de Etendo?**
+
+    ---
+
+    Descubre qué puede hacer un agente de IA con tus datos de Etendo y cómo se protegen tus permisos.
+
+    [:octicons-arrow-right-24: Leer más](conexiones/que-es-el-mcp-de-etendo/que-es-el-mcp-de-etendo.md)
+
+-   :material-power-plug-outline:{ .lg .middle } **Cómo conectar tu agente de IA**
+
+    ---
+
+    Conecta Claude, ChatGPT, Cursor, VS Code u otra aplicación compatible con MCP a tu cuenta de Etendo.
+
+    [:octicons-arrow-right-24: Leer más](conexiones/como-conectar-tu-agente-de-ia/como-conectar-tu-agente-de-ia.md)
+
+</div>
