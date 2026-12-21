@@ -39,6 +39,7 @@ Lo que tu agente puede hacer es, en esencia, lo mismo que tú puedes hacer desde
 | **Gestionar adjuntos** | Adjuntar un archivo a un documento o consultar los adjuntos que ya tiene. |
 | **Leer facturas de proveedores** | Extraer los datos de una factura en PDF o imagen para registrarla como factura de compra. |
 | **Generar informes** | Pedir informes de ventas, impuestos o stock. |
+| **Repetir tareas con rutinas** | Guardar una tarea de varios pasos, como dar de alta un cliente con su dirección, y repetirla cambiando solo los datos. Solo con la conexión por URL del MCP, no con el conector oficial de Claude o ChatGPT. Consulta [Cómo usar rutinas con tu agente de IA](../../../primeros-pasos/como-usar-rutinas-con-tu-agente/como-usar-rutinas-con-tu-agente.md). |
 | **Resolver dudas sobre Etendo** | Preguntarle cómo se hace algo en Etendo; el agente consulta esta misma documentación. |
 
 ## Seguridad y permisos
