@@ -68,8 +68,8 @@ Each invoice (header op plus its `parentRef` lines) is one row of an asynchronou
 
 To keep the original number, store it in another field:
 
-- `orderReference`: on a purchase invoice, the supplier's invoice number. Maximum 20 characters.
-- `description`: free text.
+- `orderReference`: on a purchase invoice only, the supplier's invoice number. Maximum 20 characters. The `sales-invoice` header has no `orderReference` field: sending it there is refused.
+- `description`: free text, on sales and purchase invoices. The only place for the original number of a sales invoice.
 
 A dedicated document type with its own sequence for the historical load is an option, not a recommendation. The user decides. A separate invoice series for sales invoices can have fiscal effects (for example SII or VERI*FACTU numbering). The user sets that document type up in the Etendo UI; the agent only selects it with `etendo_selectors` on `transactionDocument`. This guide does not claim that a sequence can reproduce arbitrary historical numbers.
 
@@ -137,7 +137,7 @@ Load two historical sales invoices, follow the job, then complete them. Take the
           "currency": "<currency id>",
           "invoiceDate": "2024-03-15",
           "accountingDate": "2024-03-15",
-          "orderReference": "OLD-2024-0315"
+          "description": "Historical invoice OLD-2024-0315"
         }
       },
       {
@@ -165,7 +165,7 @@ Load two historical sales invoices, follow the job, then complete them. Take the
           "currency": "<currency id>",
           "invoiceDate": "2024-03-20",
           "accountingDate": "2024-03-20",
-          "orderReference": "OLD-2024-0320"
+          "description": "Historical invoice OLD-2024-0320"
         }
       },
       {
@@ -279,12 +279,13 @@ For a small batch that must commit or roll back as one unit, add `"async": false
 | Symptom | Cause | What to do |
 |---------|-------|------------|
 | `PeriodNotAvailable` / `PeriodNotValid` on completion | The invoice date falls in a period that is not open | Ask the user. Offer a date in an open period, leave the invoice as a draft, or open the period with the user's consent (see "Closed accounting periods") |
-| Refusal when sending `documentNo` | `documentNo` is read-only | Remove it from `body`. Store the original number in `orderReference` or `description` |
+| Refusal when sending `documentNo` | `documentNo` is read-only | Remove it from `body`. Store the original number in `description` (sales or purchase) or `orderReference` (purchase only) |
 | Job `state: "PARTIAL"` | Some rows were rejected; the others committed | Read `rows[]`. Resend only rows with `committed: false` and `safeToResend: true`. Do not resend committed rows: that duplicates the invoices |
-| Row with `safeToResend: false` | The row has `atomic: false` or no outcome, so records may exist | Look up the records in its `persisted` list (or search by `orderReference`) before resending |
-| Job `state: "INTERRUPTED"` | The server running the job stopped | Look up rows that are not listed (for example by `orderReference`) before resending |
+| Row with `safeToResend: false` | The row has `atomic: false` or no outcome, so records may exist | Look up the records in its `persisted` list (or search by the original number: `description` on sales invoices, `orderReference` on purchase invoices) before resending |
+| Job `state: "INTERRUPTED"` | The server running the job stopped | Look up rows that are not listed (by the original number: `description` on sales invoices, `orderReference` on purchase invoices) before resending |
 | `async: false` failure, `error.error` = `validation_error` | A field is missing, invalid or read-only | Use `failedAt` to find the op and `error.detail` to fix it, then retry the whole batch if `atomic: true` |
 | `async: false` failure, `error.error` = `not_found` | A referenced record (partner, product, tax, document type) does not exist | Look it up with `etendo_selectors` or create it in the same batch |
 | `async: false` failure with `atomic: false` | An op triggered an Etendo process that committed internally | Read `persisted`. Delete or reuse those records before retrying; a plain retry duplicates them |
-| Error about `orderReference` | The value is longer than 20 characters | Shorten it, or store the full number in `description` |
+| Error about `orderReference` on a purchase invoice | The value is longer than 20 characters | Shorten it, or store the full number in `description` |
+| `field_not_allowed` on `orderReference` in a sales invoice | The `sales-invoice` header has no `orderReference` field | Remove it from `body` and store the original number in `description` |
 | `etendo_batch` not in the tool list | The tool is not published on this server | Use one `etendo_create` per record (header first, then lines with `parentId`) |
