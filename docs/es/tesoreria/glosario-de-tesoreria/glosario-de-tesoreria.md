@@ -18,7 +18,7 @@ Tiempo que lleva vencido el importe pendiente de una factura, contado desde su v
 
 ## Archivar
 
-Acción que deja de mostrar una cuenta en el listado de **Todas las cuentas** sin borrar su saldo ni su historial: la cuenta pasa al filtro **Inactivas**. Su opuesto es **Desarchivar**. No debe confundirse con **Eliminar cuenta**, una acción independiente que borra la cuenta de forma permanente y no se puede deshacer — a diferencia de Archivar, que es reversible. Ver [Conectar, desconectar, archivar, desarchivar o eliminar una cuenta](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md).
+Acción que deja de mostrar una cuenta en el listado de **Cuentas** sin borrar su saldo ni su historial: la cuenta pasa al estado **Archivada**, que ves al elegirlo en el selector **Activa** del listado. Su opuesto es **Desarchivar**. No debe confundirse con **Eliminar cuenta**, una acción independiente que borra la cuenta de forma permanente y no se puede deshacer — a diferencia de Archivar, que es reversible. Ver [Conectar, desconectar, archivar, desarchivar o eliminar una cuenta](../como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria.md).
 
 ## Automatch
 

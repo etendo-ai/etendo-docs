@@ -32,7 +32,7 @@ Cuando la conexión está activa, la cuenta muestra en el listado **Sincronizado
 
 Mientras una cuenta se sincroniza, no puedes volver a sincronizarla hasta que termine. Bajo su nombre aparece **Trayendo extractos…** y, arriba del listado, el aviso **Trayendo extractos de** seguido del nombre de la cuenta: *Puedes seguir trabajando; te avisaremos cuando termine.* El icono de la fila y la opción del menú **⋮** quedan deshabilitados con el texto **Trayendo extractos, por favor espera…**, igual que **Desconectar banco** y **Borrar conexión bancaria**; en **Editar cuenta**, el botón pasa a **Trayendo extractos…**. Al terminar, Etendo muestra el resultado y puedes volver a sincronizar.
 
-![Menú ⋮ de una cuenta conectada, con el estado Sincronizado hace 2 horas y las opciones Sincronizar movimientos bancarios, Desconectar banco, Borrar conexión bancaria, Archivar cuenta y Eliminar cuenta](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-2.png)
+![Menú ⋮ de una cuenta conectada, con el estado Sincronizado hace 12 horas y las opciones Abrir cuenta, Editar cuenta, Nuevo movimiento, Transferir fondos, Sincronizar movimientos bancarios, Desconectar banco, Borrar conexión bancaria, Archivar cuenta y Eliminar cuenta](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-2.png)
 
 !!! tip "Comprueba que tus extractos están al día"
     **Sincronizado hace…**, bajo el nombre de la cuenta, indica cuándo se trajeron los últimos extractos; pasa el cursor por encima para ver la fecha y la hora exactas. El mismo dato aparece en **Editar cuenta**, sección **Conexión bancaria** (**Última sincronización**), junto con los días que faltan para que expire la autorización de tu banco. Si la fecha deja de avanzar o la autorización está a punto de caducar, haz clic en **Re-autorizar** para no interrumpir la sincronización. Las cuentas sin conexión no muestran este dato.
@@ -82,11 +82,11 @@ Archivar es la forma de **desactivar** una cuenta que ya no usas: deja de aparec
 
     ![Diálogo Archivar cuenta con el aviso de que la cuenta dejará de aparecer en el listado y los botones Cancelar y Archivar](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-4.png)
 
-La cuenta deja de aparecer en el listado. Para verla, abre el desplegable **Todas las cuentas** y elige **Inactivas**.
+La cuenta deja de aparecer en el listado. Para verla, abre el selector **Activa**, encima del listado, y elige **Archivada**.
 
 ## Desarchivar una cuenta
 
-1. En el listado de **Cuentas**, abre el desplegable **Todas las cuentas** y elige **Inactivas**.
+1. En el listado de **Cuentas**, abre el selector **Activa** y elige **Archivada**.
 2. En el menú **⋮** de la cuenta, selecciona **Desarchivar cuenta**.
 3. Confirma con **Desarchivar** en el diálogo **Desarchivar cuenta**. La cuenta vuelve a aparecer en el listado y puedes operar con ella con normalidad.
 
