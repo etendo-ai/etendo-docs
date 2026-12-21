@@ -20,7 +20,7 @@ No hay ningún menú: todo se le pide al agente en lenguaje normal.
 
 ## Antes de empezar
 
-- Tu agente tiene que estar conectado al MCP de Etendo.
+- Tu agente tiene que estar conectado al MCP de Etendo. Si todavía no lo está, sigue [Cómo conectar tu agente de IA a Etendo](../../sistema/conexiones/como-conectar-tu-agente-de-ia/como-conectar-tu-agente-de-ia.md).
 - Si no encuentra las rutinas, vuelve a conectar Etendo en tu agente y abre una conversación nueva: los agentes guardan la lista de herramientas de la última vez que se conectaron. Para comprobarlo, pregúntale: «¿Tienes la herramienta de rutinas de Etendo (etendo_routine)?».
 
 ## Hacer una tarea de varios pasos de una vez
