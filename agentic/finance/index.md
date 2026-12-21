@@ -19,11 +19,11 @@ The set of specs and entities the **current user** can see is role-dependent —
 - The Etendo MCP server is configured in your client. See [MCP setup](../mcp/index.md).
 - The API user has a role that grants access to the finance windows (Sales / Purchase Invoice, Financial Account, Payment In, Payment Out, Payment Term, Conversion Rates).
 - The token has write scope (`etendo:write` or `etendo:*`) for anything that uses `etendo_action`.
-- `etendo://status` is readable and `etendo_discover` returns a non-empty `specs` array.
+- `etendo_whoami` returns the expected user and `etendo_discover` returns a non-empty `specs` array.
 
 ## Configuration
 
-No additional configuration is needed beyond the base MCP server. The finance specs are exposed through the generic `neo_*` tools and the `generate_*` report tools described in the [MCP guide](../mcp/index.md).
+No additional configuration is needed beyond the base MCP server. The finance specs are exposed through the generic `etendo_*` tools and the report tools described in the [MCP guide](../mcp/index.md).
 
 ## Available capabilities
 

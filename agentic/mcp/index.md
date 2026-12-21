@@ -16,96 +16,58 @@ This guide covers:
 
 ## Prerequisites
 
-- An active Etendo account with API access enabled.
-- Your Etendo instance URL (e.g., `https://app.etendo.ai`).
-- A dedicated API user with the roles required for your agent's tasks.
-- An MCP-compatible client: Claude Desktop, Claude Code, or any client implementing MCP spec `2024-11-05` or later.
-- `Node.js >= 18` if running the MCP server locally via `npx`.
+- An Etendo user whose role grants access to the windows your agent will work with. The agent acts as that user, with exactly that role's permissions.
+- The MCP server URL of your Etendo instance: `https://app.etendo.ai/mcp` for Etendo cloud, or `https://<your-instance-host>/mcp` for another instance. Inside Etendo, the URL is shown in **Connections → Connect AI agent**.
+- An MCP client that supports **remote MCP servers over Streamable HTTP with OAuth 2.1 authorization** (for example Claude Desktop, ChatGPT Desktop, Claude Code, Cursor, VS Code, OpenAI Codex, OpenCode, or Google Antigravity).
+- A web browser on the same machine as the client, to complete the Etendo login and consent step.
 
 ## What is MCP in the Etendo context
 
 MCP (Model Context Protocol) is an open standard that lets AI models call structured tools and read resources from external systems. The Etendo MCP server is a connector that wraps the Etendo API and exposes it as a small set of **generic** tools that operate over any business entity, plus a set of **report** tools.
 
 ```
-AI Agent  ──MCP protocol──>  Etendo MCP Server  ──REST──>  Etendo API
+AI Agent  ──MCP over HTTPS (OAuth bearer token)──>  Etendo MCP Server (https://<host>/mcp)  ──>  Etendo
 ```
 
-The MCP server handles:
+The MCP server is hosted by Etendo itself — there is nothing to install or run locally. It handles:
 
-- **Authentication**: acquires a JWT token from the Etendo API and renews it before expiry.
+- **Authentication**: the client authenticates with OAuth. On the first call without a token, the server answers `401` with a `WWW-Authenticate` header that points the client to the OAuth discovery metadata; the client registers itself, opens the Etendo login and consent page in the browser, and stores the resulting token. Every tool call then runs as the user who approved the consent.
 - **Spec/entity routing**: maps each tool call to the correct REST endpoint based on the `spec` and `entity` arguments.
 - **Schema introspection**: returns field metadata so the agent can build valid payloads without guessing.
 - **Process invocation**: fires `type:button` actions (document confirmation, posting, copy-from, etc.) through a single tool.
 
 ## Configuration
 
-### Step 1 — Obtain API credentials
+### Step 1 — Register the remote MCP server in the client
 
-1. Log in to your Etendo instance as an administrator.
-2. Navigate to **Configuration → Users and permissions**.
-3. Create a dedicated API user (do not reuse a human user account).
-4. Assign the roles that match the operations your agent will perform (for example, a role with access to the Sales Order, Purchase Order, or Product windows).
-5. Note the username and password — the MCP server uses these to request tokens.
+Register a remote HTTP MCP server named `etendo-mcp` that points to `<mcp-url>` (for example `https://app.etendo.ai/mcp`). No credentials, API keys, headers, or environment variables are configured: authentication happens in Step 2.
 
-### Step 2 — Add the MCP server to your client configuration
+| Client | Configuration |
+|--------|---------------|
+| Claude Code | `claude mcp add --scope user --transport http etendo-mcp <mcp-url>` |
+| OpenAI Codex | `codex mcp add etendo-mcp --url <mcp-url>` |
+| Cursor (`~/.cursor/mcp.json`) | `{ "mcpServers": { "etendo-mcp": { "url": "<mcp-url>" } } }` |
+| VS Code (`.vscode/mcp.json`) | `{ "servers": { "etendo-mcp": { "type": "http", "url": "<mcp-url>" } } }` |
+| OpenCode (`opencode.json`) | `{ "mcp": { "etendo-mcp": { "type": "remote", "url": "<mcp-url>", "enabled": true } } }` |
+| Google Antigravity | `{ "mcpServers": { "etendo-mcp": { "serverUrl": "<mcp-url>" } } }` |
+| Claude Desktop | **Settings → Connectors → Add custom connector**, name `Etendo`, URL `<mcp-url>` |
+| ChatGPT Desktop | **Settings → Plugins → MCP → Add**, type **Streamable HTTP**, URL `<mcp-url>`, leave bearer token and headers empty |
 
-Add the following entry to your MCP client configuration file.
+Any other client: add a remote MCP server of type HTTP (Streamable HTTP) with URL `<mcp-url>`.
 
-**Claude Desktop** (`~/Library/Application Support/Claude/claude_desktop_config.json` on macOS):
+### Step 2 — Authorize the client
 
-```json
-{
-  "mcpServers": {
-    "etendo": {
-      "command": "npx",
-      "args": ["-y", "@etendosoftware/mcp-etendo-go"],
-      "env": {
-        "ETENDO_BASE_URL": "https://app.etendo.ai",
-        "ETENDO_USERNAME": "<your-api-username>",
-        "ETENDO_PASSWORD": "<your-api-password>"
-      }
-    }
-  }
-}
-```
+1. Start the client's authentication for `etendo-mcp` (Claude Code: `/mcp` → `etendo-mcp` → **Authenticate**; Codex: `codex mcp login etendo-mcp`; desktop apps: **Connect** / **Authenticate** next to the server; most other clients start it automatically on the first call).
+2. In the browser, log in to Etendo with the user the agent must act as.
+3. On the **Authorize connection** page, review the application and the requested permissions, then click **Authorize**.
 
-**Claude Code** (`.claude/mcp.json` in your project root):
-
-```json
-{
-  "mcpServers": {
-    "etendo": {
-      "command": "npx",
-      "args": ["-y", "@etendosoftware/mcp-etendo-go"],
-      "env": {
-        "ETENDO_BASE_URL": "https://app.etendo.ai",
-        "ETENDO_USERNAME": "<your-api-username>",
-        "ETENDO_PASSWORD": "<your-api-password>"
-      }
-    }
-  }
-}
-```
-
-**Environment variables reference**
-
-| Variable | Required | Default | Description |
-|----------|----------|---------|-------------|
-| `ETENDO_BASE_URL` | Yes | — | Base URL of your Etendo instance |
-| `ETENDO_USERNAME` | Yes | — | API user login |
-| `ETENDO_PASSWORD` | Yes | — | API user password |
+The client stores and renews the token. Never ask the user for their Etendo password and never put credentials in the client configuration.
 
 ### Step 3 — Verify the connection
 
-Restart your MCP client after saving the configuration, then read the only resource exposed by the server:
+Invoke `etendo_whoami` (no arguments) and confirm it returns the expected user, role, and organization. Then invoke `etendo_discover` (no arguments) and confirm you receive a non-empty `specs` array.
 
-```
-resource: etendo://status
-```
-
-If the read succeeds the server is reachable and authenticated. If it fails, the client surfaces a transport error — re-check the credentials and base URL.
-
-As a second sanity check, invoke `etendo_discover` (it requires no arguments) and confirm you receive a `specs` array.
+If the first call fails with `401`, the client has no valid token: repeat Step 2.
 
 ## The `spec + entity` model
 
@@ -242,13 +204,16 @@ All report tools accept an optional `format` argument (`pdf`, `xlsx`, `csv`; def
 
 ## Available resources
 
-Resources in the Etendo MCP server are intentionally minimal. The server exposes a single resource:
+The server exposes read-only resources that describe the available specs:
 
 | Resource URI | Description |
 |--------------|-------------|
-| `etendo://status` | Server health and instance metadata. Read it to verify the server is reachable. |
+| `etendo://specs` | Summary of every active spec (name, type, description). |
+| `etendo://specs/<spec>` | Entities and fields of one spec. |
+| `etendo://specs/<spec>/<entity>` | Fields, types, and foreign-key references of one entity. |
+| `etendo://processes/<spec>` | Parameters and description of a process spec. |
 
-There are **no** `etendo://schema/<entity>` resources. To obtain the JSON-Schema-like field metadata for an entity, call the tool `etendo_schema(spec, entity, view)` instead of reading a resource. Schema metadata is exposed through a tool rather than a resource because it depends on the spec/entity pair the agent is about to operate on.
+Prefer the tools for agent work: `etendo_discover` returns the specs the current user can access, and `etendo_schema(spec, entity, view)` returns the field metadata in the shape the write tools expect.
 
 ## Specs available
 
@@ -580,14 +545,15 @@ A successful response has `committed: true` and an `operations` array with the r
 
 Tool calls fail in one of two ways:
 
-1. **Transport / protocol error.** The MCP client surfaces an error before the call returns. Inspect the client error message; the most common causes are an unreachable `ETENDO_BASE_URL`, invalid credentials, or a missing role on the API user.
+1. **Transport / protocol error.** The MCP client surfaces an error before the call returns. Inspect the client error message; the most common causes are a wrong MCP server URL or a missing or revoked OAuth authorization (`401`).
 2. **API-level error.** The call returns a structured payload describing the failure from the Etendo API. The shape depends on the underlying endpoint — typically an HTTP status, a `message`, and an optional `detail` field. For batch calls (`etendo_batch`) with `async:false`, or on versions without job support, the wrapper is normalised to `{ committed: false, atomic, failedAt: { id, index }, persisted: [], hint, error: { status, error, detail, seeAlso } }`, where `error.error` is a stable code (`validation_error`, `not_found`, `method_not_allowed`, `server_error`) and `persisted` is non-empty only when a process underneath the batch committed (`atomic: false`).
 
 For `etendo_action`, success is signalled inside the response body, not by an exception: read `processResult` and `processMessage`.
 
 | Symptom | Likely cause | Resolution |
 |---------|--------------|------------|
-| Transport error on first call of a session | `ETENDO_BASE_URL` unreachable or credentials wrong | Re-read `etendo://status`; verify `ETENDO_BASE_URL`, `ETENDO_USERNAME`, `ETENDO_PASSWORD` |
+| `401` / authentication required on a call | The client has no valid token, or the user revoked or never completed the consent | Re-run the client's authentication (Configuration, Step 2) and approve the consent page |
+| Transport error / server unreachable | Wrong MCP URL, or the client was registered as a local (stdio) server | Verify the server is registered as remote HTTP with the exact `<mcp-url>` |
 | `etendo_discover` returns an empty `specs` array | API user has no role granting access to any exposed window | Assign the appropriate role in **Configuration → Users and permissions** |
 | `etendo_create` rejects a field as required | A field with `required: true` was omitted, or a field with `readOnly: true` was sent | Re-run `etendo_schema`; submit only writable fields; resolve FK fields via `etendo_selectors` |
 | `etendo_create` / `etendo_update` returns `status: 422` with an `invalidDates` array | A date or datetime value could not be read — wrong format, or ISO-shaped but impossible (e.g. `2026-02-30`) | Resend using `yyyy-MM-dd` for dates or `yyyy-MM-dd'T'HH:mm:ss` for datetimes. Each entry in `invalidDates` names the field (`name`), echoes what you sent (`received`), and gives `expectedFormat` and an `example` — on a multi-date payload, check every entry, not just the first |

@@ -30,7 +30,7 @@ Solo en ventas. Estado de un presupuesto de venta que ya confirmaste y que esper
 
 ## Bandeja de facturas
 
-*(beta)* Pantalla de Compras donde reúnes las facturas que te envían tus proveedores antes de que pasen a ser facturas de compra. Subes los archivos en PDF, JPG o PNG, hasta 20 a la vez, y Etendo lee de cada uno el proveedor, la fecha, el número y las líneas. Tú revisas y corriges los datos, y al confirmar se crea la factura de compra ya **Completada**, con el archivo original adjunto. Mientras un documento está en la bandeja no es todavía una factura: si no es una factura válida, lo descartas. Ver [Gestionar la Bandeja de facturas](../../operaciones/compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*.
+*(beta)* Pantalla de Compras donde reúnes las facturas que te envían tus proveedores antes de que pasen a ser facturas de compra. Subes los archivos en PDF, JPG o PNG, hasta 20 a la vez, o reenvías las facturas por correo a la dirección de tu bandeja, y Etendo lee de cada uno el proveedor, la fecha, el número y las líneas. Tú revisas y corriges los datos, y al confirmar se crea la factura de compra ya **Completada**, con el archivo original adjunto. Mientras un documento está en la bandeja no es todavía una factura: si no es una factura válida, lo descartas. Ver [Gestionar la Bandeja de facturas](../../operaciones/compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*.
 
 ## Borrador
 

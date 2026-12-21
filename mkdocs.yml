@@ -215,6 +215,9 @@ plugins:
                     - Gestionar tus usuarios: sistema/configuracion/gestionar-tus-usuarios/gestionar-tus-usuarios.md
                     - Glosario de Roles y usuarios: sistema/configuracion/glosario-de-roles-y-usuarios/glosario-de-roles-y-usuarios.md
                     - Cómo acceder a la API pública de Etendo: sistema/configuracion/como-acceder-a-la-api-publica/como-acceder-a-la-api-publica.md
+                - Conexiones:
+                    - ¿Qué es el MCP de Etendo?: sistema/conexiones/que-es-el-mcp-de-etendo/que-es-el-mcp-de-etendo.md
+                    - Cómo conectar tu agente de IA: sistema/conexiones/como-conectar-tu-agente-de-ia/como-conectar-tu-agente-de-ia.md
 
   - glightbox
   - tags
