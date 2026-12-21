@@ -541,6 +541,18 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/"/>
     </url>
     <url>
+        <loc>https://help.etendo.ai/sistema/conexiones/como-conectar-tu-agente-de-ia/como-conectar-tu-agente-de-ia/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/conexiones/como-conectar-tu-agente-de-ia/como-conectar-tu-agente-de-ia/"/>
+    </url>
+    <url>
+        <loc>https://help.etendo.ai/sistema/conexiones/que-es-el-mcp-de-etendo/que-es-el-mcp-de-etendo/</loc>
+        <lastmod>2026-12-21</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://help.etendo.ai/sistema/conexiones/que-es-el-mcp-de-etendo/que-es-el-mcp-de-etendo/"/>
+    </url>
+    <url>
         <loc>https://help.etendo.ai/sistema/configuracion/como-acceder-a-la-api-publica/como-acceder-a-la-api-publica/</loc>
         <lastmod>2026-12-21</lastmod>
         <changefreq>daily</changefreq>
