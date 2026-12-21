@@ -33,7 +33,7 @@ La vista lista muestra todas las facturas con las siguientes columnas:
 - **Saldo pendiente** — lo que queda por pagar de la factura. Ver los valores posibles más abajo.
 - **Estado de recepción** — muestra, en porcentaje de 0% a 100%, cuánto de lo facturado ya fue recibido y registrado contra un albarán (el documento que certifica la entrega física de la mercancía). Si falta mercancía por recibir, puedes crear el albarán desde la propia factura con **Gestionar recepción**.
 
-La barra superior incluye pestañas para filtrar por tipo de documento: **Todos**, **Factura** y **Factura rectificativa**. Los selectores de **estado del documento** y **fecha** permiten filtrar la lista, y **Filtros** habilita condiciones adicionales. Para crear una factura nueva usa **+ Nueva factura**.
+La barra superior incluye pestañas para filtrar por tipo de documento: **Todos**, **Factura** y **Factura rectificativa**. Los selectores de **estado del documento** y **fecha** permiten filtrar la lista, y **Filtros** habilita condiciones adicionales. Para crear una factura nueva usa **+ Nueva factura**. Junto a él, el botón **Bandeja de facturas** abre la [Bandeja de facturas](../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*, donde reúnes y revisas las facturas que te envían tus proveedores.
 
 La columna **Vencimiento** muestra un punto de color junto a la fecha según el estado de pago:
 
