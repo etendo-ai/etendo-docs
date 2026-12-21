@@ -48,7 +48,7 @@ En la pestaña **Movimientos** de la caja tienes:
     - **Tipo & Contabilizado**: una entrada aparece como **Cobro** y una salida como **Pago**. Debajo se indica si está **Contabilizado** o **Sin contabilizar**.
     - **Cuenta contable**: la cuenta en la que se registró el movimiento.
 
-![Pestaña Movimientos de una caja con Saldo total, Entradas y Salidas de los últimos 30 días y tres movimientos, uno de ellos en Borrador](assets/como-gestionar-caja-y-movimientos-en-efectivo-2.png)
+![Pestaña Movimientos de una caja con el período Últimos 12 meses, el Saldo total, las Entradas y Salidas del período y cuatro movimientos, uno de ellos en Borrador](assets/como-gestionar-caja-y-movimientos-en-efectivo-2.png)
 
 Desde el listado general de **Cuentas**, el panel **Saldo** suma todas tus cuentas (bancos, tarjetas y cajas) y lo desglosa en **Detalle de saldos por moneda**.
 
