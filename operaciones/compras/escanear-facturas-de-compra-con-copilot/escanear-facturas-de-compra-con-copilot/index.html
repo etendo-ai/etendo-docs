@@ -3,7 +3,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Aprende a subir el PDF de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
+        <meta name="description" content="Aprende a subir el PDF o la imagen de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
       
       
       
@@ -61,7 +61,7 @@
   
 <meta property="og:type" content="website">
 <meta property="og:title" content="Escanear facturas de compra con Copilot - Etendo Academy">
-<meta property="og:description" content="Aprende a subir el PDF de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
+<meta property="og:description" content="Aprende a subir el PDF o la imagen de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
 <meta property="og:image" content="https://help.etendo.ai/assets/images/social/operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -69,7 +69,7 @@
 <meta property="og:url" content="https://help.etendo.ai/operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot/">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:title" content="Escanear facturas de compra con Copilot - Etendo Academy">
-<meta property="twitter:description" content="Aprende a subir el PDF de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
+<meta property="twitter:description" content="Aprende a subir el PDF o la imagen de una factura de proveedor para que Copilot lea sus datos y complete la factura de compra en Etendo sin escribirlos a mano.">
 <meta property="twitter:image" content="https://help.etendo.ai/assets/images/social/operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.png">
 <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -6643,21 +6643,17 @@
 <h1 id="escanear-facturas-de-compra-con-copilot">Escanear facturas de compra con Copilot<a class="headerlink" href="#escanear-facturas-de-compra-con-copilot" title="Permanent link">¶</a></h1>
 <div class="admonition tip">
 <p class="admonition-title">Te recomendamos la Bandeja de facturas (beta)</p>
-<p>Para gestionar las facturas que te envían tus proveedores, usa la <a href="../../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas/">Bandeja de facturas</a> <em>(beta)</em>. Admite PDF e imágenes, lee varias facturas a la vez y crea las facturas de compra ya completadas, con el archivo original adjunto. El escaneo desde la propia factura de compra, que se explica aquí, sigue disponible.</p>
+<p>Para gestionar las facturas que te envían tus proveedores, usa la <a href="../../gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas/">Bandeja de facturas</a> <em>(beta)</em>. Admite PDF e imágenes, lee varias facturas a la vez y crea las facturas de compra ya completadas, con el archivo original adjunto. Puedes abrirla desde <strong><a href="https://app.etendo.ai/invoice-inbox" target="_blank">Compras &gt; Bandeja de facturas</a></strong> o con el botón <strong>Bandeja de facturas</strong>, junto a <strong>+ Nueva factura</strong>, en la lista de facturas de compra. El escaneo desde la propia factura de compra, que se explica aquí, sigue disponible.</p>
 </div>
-<p>Sigue esta guía cuando recibas la factura de un proveedor y quieras registrarla sin escribir los datos a mano. <strong>Copilot</strong>, el agente de IA integrado en la interfaz de Etendo (un agente dentro de la propia plataforma que te ayuda a consultar información y a ejecutar acciones sin salir del sistema), lee el PDF de la factura, detecta el proveedor, la fecha, el número y las líneas, y completa la factura de compra por ti. Tú solo revisas lo que encontró y confirmas.</p>
-<p><strong>Antes de empezar</strong>, necesitas tener la factura del proveedor en <strong>PDF</strong>. Si la tienes en papel o como imagen, escanéala o guárdala como PDF.</p>
-<p>No hace falta que el proveedor exista en tus <a href="../../../../comercial/contactos/que-es-la-seccion-contactos/que-es-la-seccion-contactos/">contactos</a>: si Copilot no lo encuentra, lo crea durante el escaneo con los datos del PDF (razón social, NIF y dirección), y tú solo los revisas y guardas (consulta <a href="#crear-el-proveedor-durante-el-proceso">Crear el proveedor durante el proceso</a>).</p>
+<p>Sigue esta guía cuando recibas la factura de un proveedor y quieras registrarla sin escribir los datos a mano. <strong>Copilot</strong>, el agente de IA integrado en la interfaz de Etendo (un agente dentro de la propia plataforma que te ayuda a consultar información y a ejecutar acciones sin salir del sistema), lee el archivo de la factura, detecta el proveedor, la fecha, el número y las líneas, y completa la factura de compra por ti. Tú solo revisas lo que encontró y confirmas.</p>
+<p><strong>Antes de empezar</strong>, necesitas tener la factura del proveedor en <strong>PDF</strong> o como imagen (<strong>JPG</strong>, <strong>PNG</strong> o <strong>WEBP</strong>). Si la tienes en papel, escanéala o hazle una foto.</p>
+<p>No hace falta que el proveedor exista en tus <a href="../../../../comercial/contactos/que-es-la-seccion-contactos/que-es-la-seccion-contactos/">contactos</a>: si Copilot no lo encuentra, lo crea durante el escaneo con los datos del documento (razón social, NIF y dirección), y tú solo los revisas y guardas (consulta <a href="#crear-el-proveedor-durante-el-proceso">Crear el proveedor durante el proceso</a>).</p>
 <p>Si algún producto de la factura no está en tu catálogo, puedes crearlo durante el proceso (consulta <a href="#crear-los-productos-durante-el-proceso">Crear los productos durante el proceso</a>).</p>
-<div class="admonition warning">
-<p class="admonition-title">Solo se admiten archivos PDF</p>
-<p>Si subes otro formato, el panel muestra el aviso "Solo se admiten archivos PDF." y no lo procesa.</p>
-</div>
 <h2 id="subir-la-factura-y-revisar-los-datos">Subir la factura y revisar los datos<a class="headerlink" href="#subir-la-factura-y-revisar-los-datos" title="Permanent link">¶</a></h2>
 <ol>
 <li>Accede a <strong><a href="https://app.etendo.ai/purchase-invoice" target="_blank">Compras &gt; Factura</a></strong> y haz clic en <strong>+ Nueva factura</strong>.</li>
 <li>
-<p>En el panel <strong>Subir Factura</strong>, a la derecha del formulario, arrastra el PDF a la zona "Arrastra una factura aquí" o haz clic en <strong>selecciona un archivo</strong>.</p>
+<p>En el panel <strong>Subir Factura</strong>, a la derecha del formulario, arrastra el archivo a la zona "Arrastra una factura aquí" o haz clic en <strong>selecciona un archivo</strong>.</p>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-subir-archivo.png" data-desc-position="bottom"><img alt="Formulario de una factura nueva con el PDF del proveedor subido en el panel Subir Factura y el botón Extraer y completar" src="../assets/copilot-subir-archivo.png"></a>
   <figcaption>Factura nueva todavía vacía, con el PDF del proveedor subido en el panel Subir Factura: nombre, tamaño, vista previa y el botón Extraer y completar.</figcaption>
@@ -6668,11 +6664,12 @@
 </li>
 <li>
 <p>En la ventana <strong>Datos detectados en la factura</strong>, revisa el <strong>Proveedor</strong>, el <strong>Nº documento</strong> y la <strong>Fecha de la factura</strong> que encontró Copilot. Cada dato tiene un interruptor, activado por defecto. Haz clic en <strong>Continuar</strong>.</p>
+<p>Si la factura no indica el NIF de tu empresa, la ventana muestra el aviso "La factura no indica el NIF del destinatario." Comprueba que la factura sea realmente para tu organización antes de continuar.</p>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-datos-detectados.png" data-desc-position="bottom"><img alt="Ventana Datos detectados en la factura con Proveedor, Nº documento y Fecha de la factura" src="../assets/copilot-datos-detectados.png"></a>
   <figcaption>Ventana Datos detectados en la factura, con un interruptor por cada dato de cabecera que Copilot encontró en el documento.</figcaption>
 </figure><p></p>
-<p>Si el proveedor no está registrado en Etendo, el interruptor de <strong>Proveedor</strong> aparece apagado y <strong>Continuar</strong> queda deshabilitado: Copilot te propone crearlo con los datos del PDF, como se explica en <a href="#crear-el-proveedor-durante-el-proceso">Crear el proveedor durante el proceso</a> y vuelve a este paso. Si prefieres hacerlo más tarde, haz clic en <strong>Cancelar</strong>. La ventana se cierra sin completar nada y el PDF sigue subido, para que vuelvas a hacer clic en <strong>Extraer y completar</strong>.</p>
+<p>Si el proveedor no está registrado en Etendo, el interruptor de <strong>Proveedor</strong> aparece apagado y <strong>Continuar</strong> queda deshabilitado: Copilot te propone crearlo con los datos del documento, como se explica en <a href="#crear-el-proveedor-durante-el-proceso">Crear el proveedor durante el proceso</a> y vuelve a este paso. Si prefieres hacerlo más tarde, haz clic en <strong>Cancelar</strong>. La ventana se cierra sin completar nada y el archivo sigue subido, para que vuelvas a hacer clic en <strong>Extraer y completar</strong>.</p>
 </li>
 <li>
 <p>En la ventana <strong>Líneas detectadas en la factura</strong>, confirma o ajusta cada línea: puedes cambiar la <strong>DESCRIPCIÓN</strong>, la <strong>CANTIDAD</strong> y el <strong>PRECIO TARIFA</strong>, y elegir el <strong>IMPUESTO</strong>. Haz clic en <strong>Completar automáticamente</strong>. Si Copilot no reconoce algún producto de la factura, se abre la ventana <strong>Asociar productos</strong>: consulta <a href="#crear-los-productos-durante-el-proceso">Crear los productos durante el proceso</a>.</p>
@@ -6687,7 +6684,7 @@
 <li><strong>Contacto</strong> y <strong>Dirección</strong> del proveedor detectado.</li>
 <li><strong>Nº documento</strong> (tras <strong>Mostrar más datos</strong>) y <strong>Fecha de la factura</strong> del documento.</li>
 <li>Las líneas vinculadas a los productos de tu catálogo, con cantidad, precio e impuesto.</li>
-<li>El PDF original en la pestaña <strong>Adjuntos</strong> y a la vista en el panel derecho.</li>
+<li>El archivo original en la pestaña <strong>Adjuntos</strong> y a la vista en el panel derecho.</li>
 </ul>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-factura-completada.png" data-desc-position="bottom"><img alt="Factura de compra en Borrador completada por Copilot con contacto, líneas, totales y el PDF adjunto" src="../assets/copilot-factura-completada.png"></a>
@@ -6701,10 +6698,10 @@
 <br>
 <figcaption>Proveedor no encontrado: Sin coincidencias y la opción + Crear nuevo contacto.</figcaption>
 </figure>
-<p>Si Copilot no encuentra el proveedor entre tus contactos, en la ventana <strong>Datos detectados en la factura</strong> ves un buscador con el nombre del proveedor tal como figura en el PDF y el mensaje "Sin coincidencias". Copilot crea el proveedor ahí mismo con los datos que leyó del PDF, sin salir del flujo:</p>
+<p>Si Copilot no encuentra el proveedor entre tus contactos, en la ventana <strong>Datos detectados en la factura</strong> ves un buscador con el nombre del proveedor tal como figura en la factura y el mensaje "Sin coincidencias". Copilot crea el proveedor ahí mismo con los datos que leyó del documento, sin salir del flujo:</p>
 <ol>
 <li>
-<p>Elige <strong>+ Crear nuevo contacto</strong> en la lista. Se abre la ventana <strong>Nuevo contacto</strong>, en modo Empresa, con la <strong>Razón Social</strong>, la <strong>Categoría de contacto</strong> (Proveedor) y el <strong>NIF</strong> ya completados con los datos del PDF.</p>
+<p>Elige <strong>+ Crear nuevo contacto</strong> en la lista. Se abre la ventana <strong>Nuevo contacto</strong>, en modo Empresa, con la <strong>Razón Social</strong>, la <strong>Categoría de contacto</strong> (Proveedor) y el <strong>NIF</strong> ya completados con los datos del documento.</p>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-nuevo-contacto.png" data-desc-position="bottom"><img alt="Ventana Nuevo contacto en modo Empresa con Razón Social, Categoría de contacto Proveedor y NIF ya completados" src="../assets/copilot-nuevo-contacto.png"></a>
   <figcaption>Ventana Nuevo contacto con los datos del proveedor leídos del PDF y el botón Completado todavía deshabilitado.</figcaption>
@@ -6714,7 +6711,7 @@
 <p>Revisa los datos y haz clic en <strong>Guardar</strong>. Etendo comprueba el <strong>NIF</strong>. Si no es correcto, muestra "El dígito de control no coincide. Revisa el número." y no guarda el contacto hasta que lo corrijas. Si es correcto, un aviso "Registro creado" confirma que se creó el contacto y el botón <strong>Completado</strong> se habilita.</p>
 </li>
 <li>
-<p>Se abre la ventana <strong>Dirección</strong>, con la dirección del PDF ya completada (primera línea, código postal, ciudad y país) y las casillas <strong>Dir.envíos</strong> y <strong>Dir.factura</strong> marcadas. La <strong>Región</strong> queda vacía y puedes completarla si la necesitas. Revísala y haz clic en <strong>Guardar</strong>. La dirección aparece en la pestaña Dirección de la ventana <strong>Nuevo contacto</strong>.</p>
+<p>Se abre la ventana <strong>Dirección</strong>, con la dirección de la factura ya completada (primera línea, código postal, ciudad y país) y las casillas <strong>Dir.envíos</strong> y <strong>Dir.factura</strong> marcadas. La <strong>Región</strong> queda vacía y puedes completarla si la necesitas. Revísala y haz clic en <strong>Guardar</strong>. La dirección aparece en la pestaña Dirección de la ventana <strong>Nuevo contacto</strong>.</p>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-nuevo-contacto-direccion.png" data-desc-position="bottom"><img alt="Ventana Dirección con la dirección del PDF ya completada y las casillas Dir.envíos y Dir.factura marcadas" src="../assets/copilot-nuevo-contacto-direccion.png"></a>
   <figcaption>Ventana Dirección del nuevo proveedor, con la dirección leída del PDF marcada como de envío y de facturación.</figcaption>
@@ -6734,7 +6731,7 @@
 <br>
 <figcaption>Ventana Asociar productos: por cada línea no identificada, lo extraído del PDF y el selector Producto, con Continuar deshabilitado.</figcaption>
 </figure>
-<p>Si Copilot no identifica algún producto de la factura, al hacer clic en <strong>Completar automáticamente</strong> se abre la ventana <strong>Asociar productos</strong>, que muestra por cada línea lo <strong>EXTRAÍDO</strong> del PDF (nombre, cantidad y precio unitario) y un selector <strong>PRODUCTO</strong>. En cada línea puedes elegir un producto existente, crear uno nuevo u omitir la línea. Como indica la ventana, las líneas omitidas puedes añadirlas a mano más tarde. <strong>Continuar</strong> se habilita cuando todas las líneas están resueltas.</p>
+<p>Si Copilot no identifica algún producto de la factura, al hacer clic en <strong>Completar automáticamente</strong> se abre la ventana <strong>Asociar productos</strong>, que muestra por cada línea lo <strong>EXTRAÍDO</strong> de la factura (nombre, cantidad y precio unitario) y un selector <strong>PRODUCTO</strong>. En cada línea puedes elegir un producto existente, crear uno nuevo u omitir la línea. Como indica la ventana, las líneas omitidas puedes añadirlas a mano más tarde. <strong>Continuar</strong> se habilita cuando todas las líneas están resueltas.</p>
 <ol>
 <li>
 <p>Abre el selector <strong>PRODUCTO</strong> de la línea. Muestra un buscador con el nombre detectado y las opciones <strong>+ Crear producto</strong> y <strong>Omitir línea</strong>. Si no hay coincidencias, indica "Sin resultados".</p>
@@ -6744,7 +6741,7 @@
 </figure><p></p>
 </li>
 <li>
-<p>Elige <strong>+ Crear producto</strong>. Se abre la ventana <strong>Nuevo producto</strong>, con los campos obligatorios ya completados: <strong>Nombre</strong> y <strong>Clave de búsqueda</strong> (tomados del PDF), <strong>Unidad de medida</strong> y <strong>Categoría fiscal</strong>.</p>
+<p>Elige <strong>+ Crear producto</strong>. Se abre la ventana <strong>Nuevo producto</strong>, con los campos obligatorios ya completados: <strong>Nombre</strong> y <strong>Clave de búsqueda</strong> (tomados de la factura), <strong>Unidad de medida</strong> y <strong>Categoría fiscal</strong>.</p>
 <p></p><figure markdown="span">
   <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/copilot-nuevo-producto.png" data-desc-position="bottom"><img alt="Ventana Nuevo producto con Nombre, Clave de búsqueda, Unidad de medida y Categoría fiscal ya completados" src="../assets/copilot-nuevo-producto.png"></a>
   <figcaption>Ventana Nuevo producto con los datos leídos del PDF y los campos obligatorios ya completados.</figcaption>
@@ -6793,7 +6790,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="16 de diciembre de 2026 17:09:02 UTC">16 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="21 de diciembre de 2026 19:51:46 UTC">21 de diciembre de 2026</span>
   </span>
 
     
