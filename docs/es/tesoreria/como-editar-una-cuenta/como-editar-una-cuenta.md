@@ -46,6 +46,10 @@ La pestaña **General** reúne los datos de identificación de la cuenta y la co
 
     - **Cuenta contable** — cuenta del plan de cuentas donde se registran las diferencias que surjan durante la conciliación.
 
+    **Remesas**
+
+    - **Identificador del acreedor** — identificador SEPA que tu entidad te asigna como acreedor. Lo necesitas si vas a enviar remesas de adeudos directos desde esta cuenta.
+
 === "Caja"
 
     - **Nombre interno** — el nombre con el que identificas la caja dentro de Etendo.
