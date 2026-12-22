@@ -43,8 +43,8 @@ Es la forma recomendada de gestionar las facturas de tus proveedores, tanto si t
 Ve a **[Compras > Bandeja de facturas](https://app.etendo.ai/invoice-inbox){target="_blank"}**.
 
 <figure markdown="span">
-  ![Bandeja de facturas con la zona para subir archivos, las pestañas Todas, Pendientes, Con errores, Confirmadas y Descartadas, y documentos en varios estados](assets/bandeja-de-facturas-1.png)
-  <figcaption>Bandeja de facturas con documentos con error, pendientes de revisión y ya confirmados.</figcaption>
+  ![Bandeja de facturas con la zona para subir archivos, el recuadro Recibir facturas por correo, las pestañas Todas, Pendientes, Con errores, Confirmadas y Descartadas, y documentos en varios estados](assets/bandeja-de-facturas-1.png)
+  <figcaption>Bandeja de facturas con documentos con error, pendientes de revisión y ya confirmados. A la derecha, la dirección para recibirlas por correo.</figcaption>
 </figure>
 
 ### 2. Sube los archivos
@@ -63,7 +63,11 @@ El recuadro **Carga de facturas** muestra cómo va cada archivo. Cada documento 
 
 ### 3. O reenvíalas por correo
 
-Si las facturas te llegan por correo, no hace falta que las descargues. Tu bandeja tiene su propia dirección, que verás junto a la zona de carga: haz clic en **Copiar correo** y reenvía ahí cada factura con el PDF adjunto.
+Si las facturas te llegan por correo, no hace falta que las descargues. Junto a la zona de carga, el recuadro **Recibir facturas por correo** muestra la dirección de recepción de tu organización: haz clic en **Copiar** y reenvía ahí cada factura como adjunto, en PDF, JPG o PNG, igual que al subirlas.
+
+La recepción por correo viene desactivada: hasta que la actives, el recuadro muestra **Recepción desactivada** en lugar de la dirección.
+
+Para activar o desactivar la dirección, cambiar su alias, elegir qué remitentes pueden enviarte facturas, usa **Configurar** y para comprobar qué correos han llegado, **Historial de correo**, en el mismo recuadro. Consulta [Cómo recibir documentos por correo](../../../sistema/configuracion/como-recibir-documentos-por-correo/como-recibir-documentos-por-correo.md) *(beta)*.
 
 Las facturas reenviadas entran solas en la bandeja, con el origen **Correo**, y Etendo las lee igual que las que subes tú.
 

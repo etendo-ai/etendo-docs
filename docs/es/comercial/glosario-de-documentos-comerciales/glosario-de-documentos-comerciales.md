@@ -30,7 +30,7 @@ Solo en ventas. Estado de un presupuesto de venta que ya confirmaste y que esper
 
 ## Bandeja de facturas
 
-*(beta)* Pantalla de Compras donde reúnes las facturas que te envían tus proveedores antes de que pasen a ser facturas de compra. Subes los archivos en PDF, JPG o PNG, hasta 20 a la vez, o reenvías las facturas por correo a la dirección de tu bandeja, y Etendo lee de cada uno el proveedor, la fecha, el número y las líneas. Tú revisas y corriges los datos, y al confirmar se crea la factura de compra ya **Completada**, con el archivo original adjunto. Mientras un documento está en la bandeja no es todavía una factura: si no es una factura válida, lo descartas. Ver [Gestionar la Bandeja de facturas](../../operaciones/compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*.
+*(beta)* Pantalla de Compras donde reúnes las facturas que te envían tus proveedores antes de que pasen a ser facturas de compra. Subes los archivos en PDF, JPG o PNG, hasta 20 a la vez, o reenvías las facturas a la [dirección de recepción por correo](#direccion-de-recepcion-por-correo) de tu organización, y Etendo lee de cada uno el proveedor, la fecha, el número y las líneas. Tú revisas y corriges los datos, y al confirmar se crea la factura de compra ya **Completada**, con el archivo original adjunto. Mientras un documento está en la bandeja no es todavía una factura: si no es una factura válida, lo descartas. Ver [Gestionar la Bandeja de facturas](../../operaciones/compras/gestionar-la-bandeja-de-facturas/gestionar-la-bandeja-de-facturas.md) *(beta)*.
 
 ## Borrador
 
@@ -62,7 +62,7 @@ En los documentos de compra y de venta, el campo **Contacto** es la otra parte: 
 
 ## Copilot
 
-El agente de inteligencia artificial (IA) integrado en Etendo, que te ayuda a consultar información y a ejecutar acciones sin salir del sistema. Actúa de dos formas en los documentos comerciales: como chat, desde el acceso **Copilot**, en la esquina superior derecha de la pantalla, al que le pides en lenguaje natural lo que necesitas (por ejemplo, *"Crea un cliente nuevo"* o *"Registra una venta"*); y en el escaneo de facturas de compra, donde lee el PDF de la factura de un proveedor y completa la factura de compra por ti. En ese caso la deja guardada en Borrador para que la revises y la confirmes, y solo admite archivos PDF. Ver [Navegar en Etendo](../../primeros-pasos/navegar-en-etendo/navegar-en-etendo.md#acciones-rapidas) y [Escanear facturas de compra con Copilot](../../operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md). Ver también [Bandeja de facturas](#bandeja-de-facturas) *(beta)*.
+El agente de inteligencia artificial (IA) integrado en Etendo, que te ayuda a consultar información y a ejecutar acciones sin salir del sistema. Actúa de dos formas en los documentos comerciales: como chat, desde el acceso **Copilot**, en la esquina superior derecha de la pantalla, al que le pides en lenguaje natural lo que necesitas (por ejemplo, *"Crea un cliente nuevo"* o *"Registra una venta"*); y en el escaneo de facturas de compra, donde lee la factura de un proveedor, en PDF o como imagen, y completa la factura de compra por ti. En ese caso la deja guardada en Borrador para que la revises y la confirmes. Ver [Navegar en Etendo](../../primeros-pasos/navegar-en-etendo/navegar-en-etendo.md#acciones-rapidas) y [Escanear facturas de compra con Copilot](../../operaciones/compras/escanear-facturas-de-compra-con-copilot/escanear-facturas-de-compra-con-copilot.md). Ver también [Bandeja de facturas](#bandeja-de-facturas) *(beta)*.
 
 ## Dejar a crédito / Dar vuelto
 
@@ -75,6 +75,10 @@ Solo en ventas. Opciones de la ventana **Nuevo cobro** cuando el cliente te paga
 ## Devolución
 
 Operación con la que la mercancía vuelve a quien la envió: en compras, tú le devuelves al proveedor lo que te había enviado; en ventas, el cliente te devuelve lo que le habías entregado. Se registra en dos pasos: el [albarán de devolución](#albaran-de-devolucion), para la mercancía, y la [factura rectificativa](#factura-rectificativa), para el importe. Si no hay mercancía de por medio y solo hay que corregir un importe, basta con una factura rectificativa. Ver [Crear una devolución de compra](../../operaciones/compras/crear-una-devolucion-de-compra/crear-una-devolucion-de-compra.md) y [Crear y gestionar devoluciones](../ventas/crear-y-gestionar-devoluciones/crear-y-gestionar-devoluciones.md).
+
+## Dirección de recepción por correo
+
+*(beta)* Dirección de correo propia de tu organización, con la forma `alias@inbox.etendo.ai`, a la que puedes enviar o reenviar documentos para que entren solos en Etendo. Hoy recibe facturas de proveedor, que llegan a la [Bandeja de facturas](#bandeja-de-facturas) con el origen **Correo**. Tú eliges el alias y qué remitentes están permitidos, y en el **Historial de correo** ves cada correo recibido. Ver [Cómo recibir documentos por correo](../../sistema/configuracion/como-recibir-documentos-por-correo/como-recibir-documentos-por-correo.md) *(beta)*.
 
 ## Enviar / Descargar
 
