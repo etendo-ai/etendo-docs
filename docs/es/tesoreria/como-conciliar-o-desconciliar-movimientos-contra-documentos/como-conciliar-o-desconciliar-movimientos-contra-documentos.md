@@ -42,14 +42,14 @@ Si te equivocas al marcar, haz clic en **Cancelar selección** para empezar de n
 
 Haz clic en **Automatch** (arriba a la derecha) para abrir **Conciliación automática sugerida**. Si hay sugerencias, la ventana se abre sola al entrar en la pestaña **Conciliación**.
 
-Etendo agrupa cada línea del extracto con su operación del sistema y muestra un resumen: **Movimientos pendientes**, **Grupos encontrados**, **Operaciones a vincular** y **A crear**.
+Etendo agrupa cada línea del extracto con su operación del sistema y muestra un resumen: **Movimientos pendientes**, **Grupos encontrados**, **Operaciones a vincular**, **A crear** y **Posibles rechazos**. Debajo, en **Líneas del extracto bancario**, ves cada línea con la operación que le corresponde.
 
 - Las líneas **Con sugerencia** se vinculan a un documento existente (por ejemplo, una factura).
 - Las líneas **Por regla** no tienen documento: Etendo crea un movimiento nuevo con los datos de la regla, marcado como **Nueva**.
 
-Desmarca los grupos que no quieras conciliar y confirma con **Conciliar [N] grupo(s)**. Si prefieres revisar una línea a mano, haz clic en **Abrir conciliación**.
+Desmarca las líneas que no quieras conciliar y confirma con **Conciliar seleccionadas**. Si prefieres revisar las líneas a mano, haz clic en **Ir a conciliación manual**, junto al título. Si cierras la ventana sin conciliar, Etendo te pregunta si quieres perder la selección: **Seguir trabajando** vuelve a la ventana y **Cerrar** la cierra sin conciliar nada.
 
-![Conciliación automática sugerida con un grupo Por regla y dos Con sugerencia, listos para conciliar](assets/como-conciliar-o-desconciliar-movimientos-contra-documentos-3.png)
+![Conciliación automática sugerida con el resumen de la cuenta y, en Líneas del extracto bancario, una línea Por regla y dos Con sugerencia marcadas, el enlace Ir a conciliación manual y el botón Conciliar seleccionadas (3)](assets/como-conciliar-o-desconciliar-movimientos-contra-documentos-3.png)
 
 ## Desconciliar un movimiento
 
