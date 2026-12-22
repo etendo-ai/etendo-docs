@@ -44,7 +44,7 @@ Mientras una cuenta se sincroniza, no puedes volver a sincronizarla hasta que te
 
 Para que la primera sincronización no traiga todo el historial que guarda tu banco, puedes indicar desde qué fecha se importan los movimientos y cómo se agrupan en extractos. Etendo te pide estos datos al conectar la cuenta, y después puedes consultarlos y cambiarlos en **Editar cuenta**, sección **Conexión bancaria**. Las cuentas que ya estaban conectadas tienen unos valores por defecto que también puedes cambiar ahí.
 
-![Sección Conexión bancaria de Editar cuenta con el estado Conectada, el botón Sincronizar movimientos bancarios, los campos Importar desde, Importar hasta y Agrupación de extractos, y el aviso de que la autorización bancaria expira en 75 días](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-5.png)
+![Sección Conexión bancaria de Editar cuenta con el estado Conectada, el botón Sincronizar movimientos bancarios, los campos Importar desde, Importar hasta y Agrupación de extractos, y el aviso de que la autorización bancaria expira en 49 días](assets/como-conectar-desconectar-desactivar-o-eliminar-una-cuenta-bancaria-5.png)
 
 - **Importar desde** *(obligatorio)*: solo se importan los movimientos a partir de esta fecha. Al conectar, Etendo propone el primer día del mes en curso. Debajo del campo verás cuántos días de historial entrega como máximo tu banco, por ejemplo 365.
 - **Importar hasta**: déjalo vacío para que cada sincronización siga trayendo los movimientos nuevos.
