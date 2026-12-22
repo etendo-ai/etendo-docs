@@ -22,11 +22,11 @@ Si tu cuenta no está conectada con tu banco, puedes importar el extracto bancar
 
 4. En el paso **2. Revisar líneas**, comprueba lo que Etendo ha detectado:
     - Arriba, la asignación de columnas: cada columna del archivo y el campo de Etendo al que corresponde (**Fecha**, **Nº de referencia**, **Descripción**, **Nombre del contacto**, **Salida** y **Entrada**). Si alguna no es correcta, haz clic en **Editar asignación**.
-    - Debajo, las líneas de extracto, que puedes filtrar en **Todas**, **Correctas** y **Con errores**. Una línea con errores no se importa hasta que la corrijas: puedes editarla ahí mismo o saltarla. Con **Descargar errores** obtienes el detalle para revisarlo fuera de Etendo.
+    - Debajo, las líneas de extracto, que puedes filtrar en **Todas**, **Correctas** y **Con errores**. Una línea con errores no se importa hasta que la corrijas: puedes editarla ahí mismo o saltarla con **Saltar**, en su fila. Con **Descargar errores** obtienes el detalle para revisarlo fuera de Etendo.
 
     Si no es el archivo correcto, haz clic en **Cambiar archivo** para subir otro.
 
-    ![Paso 2 Revisar líneas del asistente Importar extracto bancario, con las 6 columnas asignadas, cuatro líneas de extracto marcadas como Correcta y los botones Cambiar archivo y Continuar](assets/como-importar-o-descargar-el-extracto-bancario-2.png)
+    ![Paso 2 Revisar líneas del asistente Importar extracto bancario, con las 6 columnas asignadas, cuatro líneas de extracto marcadas como Correcta, cada una con la opción Saltar, y los botones Cambiar archivo y Continuar](assets/como-importar-o-descargar-el-extracto-bancario-2.png)
 
 5. Haz clic en **Continuar** y completa el paso **3. Importar** para crear el extracto y sus líneas.
 
