@@ -14,7 +14,7 @@ features: [sepa-remittances]
 
 # Cómo crear y enviar una remesa SEPA
 
-Una **remesa** agrupa varios cobros o pagos para enviarlos a tu banco de una sola vez, en un fichero SEPA. Hay dos tipos:
+Una **remesa** agrupa varios cobros o pagos **en euros** para enviarlos a tu banco de una sola vez, en un fichero SEPA. Hay dos tipos:
 
 - **Remesa de cobro (adeudo SEPA)**: cobras a tus clientes las facturas de venta pendientes. Tu banco cobra el importe de la cuenta de cada cliente.
 - **Remesa de pago (transferencia SEPA)**: pagas a tus proveedores las facturas de compra pendientes. Tu banco envía una transferencia a cada proveedor.
@@ -31,7 +31,7 @@ Para cualquier remesa necesitas:
 
 Para una remesa de cobro, además:
 
-- **El Identificador del acreedor**: el código que te asigna tu banco para cobrar por adeudo. Etendo lo propone a partir de los datos de tu organización y lo puedes cambiar en la remesa.
+- **El Identificador del acreedor**: identifica a tu empresa como emisora de recibos SEPA. Te lo da tu banco al contratar los adeudos domiciliados. Etendo lo propone a partir de los datos de tu organización y lo puedes cambiar en la remesa.
 - **Un Mandato SEPA en cada contacto**, en la solapa **Financiero** de su ficha, con su **ID de mandato** y su **Fecha de firma**. Si los dejas vacíos, Etendo los completa al guardar con el CIF y la fecha de alta. Consulta [Gestionar tus contactos](../../comercial/contactos/gestionar-tus-contactos/gestionar-tus-contactos.md#solapa-financiero).
 
 ## Crear la remesa
@@ -43,7 +43,7 @@ Para una remesa de cobro, además:
     - **Fecha esperada**: el día en que esperas que el banco cobre o pague. Al añadir facturas solo aparecen las que vencen hasta esa fecha, y es la fecha con la que se registra el movimiento en la cuenta cuando marcas la remesa como **Cobrada** o **Pagada**. En el fichero, cada recibo lleva normalmente la fecha de vencimiento de su factura.
     - **Nombre**: un nombre para reconocerla, por ejemplo *Cobros diciembre 2026*.
     - **Esquema de adeudo**, solo en remesas de cobro: **Core** para la mayoría de clientes, o **B2B** si cobras a empresas que firmaron un mandato B2B. En una remesa de pago no aparece.
-3. Revisa **Datos para el fichero SEPA**: el **IBAN** de la cuenta y, en remesas de cobro, el **Identificador del acreedor**.
+3. Revisa **Datos para el fichero SEPA**: el **IBAN** de tu cuenta y, en remesas de cobro, el **Identificador del acreedor** de tu empresa.
 4. Haz clic en **Guardar**. La remesa queda en estado **Pendiente**: todavía no tiene efecto en el banco y puedes añadir o quitar líneas.
 
 <figure markdown="span">
