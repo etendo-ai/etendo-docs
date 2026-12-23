@@ -72,8 +72,8 @@ El historial muestra cada correo que ha llegado a tu dirección. Te sirve para c
 2. Selecciona **[Historial de correo](https://app.etendo.ai/invoice-mail-history){target="_blank"}**. También puedes abrirlo con **Historial de correo**, en el recuadro **Recibir facturas por correo** de la Bandeja de facturas.
 
 <figure markdown="span">
-  ![Pantalla Historial de correo en Sistema, Configuración, con las columnas Fecha de recepción, Remitente, Estado, Adjuntos y Detalle, y los botones Actualizar historial y Configurar](assets/como-recibir-documentos-por-correo-2.png)
-  <figcaption>Historial de correo de una organización que todavía no ha recibido ningún correo.</figcaption>
+  ![Pantalla Historial de correo en Sistema, Configuración, con las columnas Fecha de recepción, Remitente, Estado, Adjuntos y Detalle, dos correos recibidos de proveedores y los botones Actualizar historial y Configurar](assets/como-recibir-documentos-por-correo-2.png)
+  <figcaption>Historial de correo con dos facturas de proveedor recibidas.</figcaption>
 </figure>
 
 Arriba ves tu organización y su dirección. Si la recepción está desactivada, en lugar de la dirección aparece **Recepción desactivada**. Debajo, la lista de correos, con estas columnas:
