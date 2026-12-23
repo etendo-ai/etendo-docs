@@ -85,7 +85,7 @@ Etendo busca el proveedor entre tus contactos, y cada producto de las líneas en
 Haz clic en un documento para abrir el panel de revisión. A la izquierda tienes el documento original, que puedes ampliar o descargar. A la derecha, los datos que ha leído Etendo, listos para corregir.
 
 <figure markdown="span">
-  ![Panel de revisión con la factura original a la izquierda y, a la derecha, el proveedor vinculado, la cabecera y las líneas con sus productos](assets/bandeja-de-facturas-3.png)
+  ![Panel de revisión con la factura original a la izquierda y, a la derecha, el proveedor vinculado, la cabecera con el método y las condiciones de pago, y las líneas con sus productos](assets/bandeja-de-facturas-3.png)
   <figcaption>Panel de revisión: el proveedor y los productos ya están vinculados a los de tu Etendo.</figcaption>
 </figure>
 
@@ -103,26 +103,27 @@ Si ya tienes registrada una factura de ese proveedor con el mismo número, verá
 
 - **Nº factura** — el número que le ha dado el proveedor.
 - **Fecha de factura** *(obligatorio)*.
-- **Condiciones de pago** *(obligatorio)* — si el documento indica algo sobre el pago, lo verás debajo del campo, en **El documento indica**.
+- **Método de pago** *(obligatorio)* — **Efectivo**, **Recibo**, **Tarjeta** o **Transferencia bancaria**. Si el documento indica la forma de pago, Etendo propone el método que le corresponde y lo marca con la etiqueta **del documento**.
+- **Condiciones de pago** *(obligatorio)*.
 - **Vencimiento** — se calcula con las condiciones de pago y la fecha de la factura.
 - **Moneda** — la de la factura.
 
 ### 3. Resuelve el producto de cada línea
 
-Cada línea muestra la **Descripción**, la **Cant.**, el **Precio**, el **Dto.**, el **IVA** y el **Importe**, tal como aparecen en la factura. Debajo, el producto de tu catálogo que le corresponde:
+Cada línea muestra la **Descripción**, la **Cant.**, el **Precio**, el **Dto.**, el **Impuesto** y el **Importe**, tal como aparecen en la factura. Debajo, el producto de tu catálogo que le corresponde:
 
-- **Coincidencia exacta** o **Elegido por Copilot** con un porcentaje — ya hay un producto elegido. Para cambiarlo, abre la flecha de la línea.
+- **Coincidencia exacta**, **Según compras anteriores** o **Elegido por Copilot** con un porcentaje — ya hay un producto elegido. Para cambiarlo, abre la flecha de la línea.
 - **Producto nuevo** — no hay ninguno parecido en tu catálogo. Se creará al confirmar, con la categoría y la unidad que verás en la línea. Abre la flecha para cambiarlas, o para vincular la línea a un producto existente.
 - **N productos posibles · Elige uno** — Etendo duda entre varios. Hasta que elijas, el documento queda **Con error**.
 
 <figure markdown="span">
-  ![Línea Tienda de campaña con un producto posible, Tienda de campaña 2 plazas marcado como Más probable, la opción Ninguno crear producto nuevo y el buscador del catálogo](assets/bandeja-de-facturas-4.png)
+  ![Panel de revisión con la línea Esterilla y un producto posible, Esterilla aislante marcado como Más probable, y la opción Ninguno crear producto nuevo](assets/bandeja-de-facturas-4.png)
   <figcaption>Línea con un producto posible: elige el producto o crea uno nuevo.</figcaption>
 </figure>
 
 Para resolver una línea dudosa, elige el producto propuesto, marca **Ninguno · crear producto nuevo** o búscalo en **Vincular a un producto existente**.
 
-Si falta una línea, añádela con **Añadir línea**. Para quitar una, pasa el cursor sobre ella y haz clic en la papelera. Al final del panel puedes aplicar un **Descuento global** y comprobar la base imponible, el IVA y el **Total**.
+Si falta una línea, añádela con **Añadir línea**. Para quitar una, pasa el cursor sobre ella y haz clic en la papelera. Al final del panel puedes aplicar un **Descuento global** y comprobar la base imponible, los impuestos y el **Total**.
 
 ### 4. Corrige lo que falte
 
