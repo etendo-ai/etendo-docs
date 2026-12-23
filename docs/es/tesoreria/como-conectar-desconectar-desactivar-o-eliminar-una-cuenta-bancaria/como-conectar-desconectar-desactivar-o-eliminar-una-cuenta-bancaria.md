@@ -37,6 +37,31 @@ Mientras una cuenta se sincroniza, no puedes volver a sincronizarla hasta que te
 !!! tip "Comprueba que tus extractos están al día"
     **Sincronizado hace…**, bajo el nombre de la cuenta, indica cuándo se trajeron los últimos extractos; pasa el cursor por encima para ver la fecha y la hora exactas. El mismo dato aparece en **Editar cuenta**, sección **Conexión bancaria** (**Última sincronización**), junto con los días que faltan para que expire la autorización de tu banco. Si la fecha deja de avanzar o la autorización está a punto de caducar, haz clic en **Re-autorizar** para no interrumpir la sincronización. Las cuentas sin conexión no muestran este dato.
 
+## Traer los movimientos del momento (beta)
+
+!!! experimental "Funcionalidad en beta"
+    Esta función está en **beta** y todavía no está activada en todas las cuentas.
+
+Tu banco actualiza los movimientos de una cuenta conectada una vez al día. Con esta función, cuando haces clic en **Sincronizar movimientos bancarios**, Etendo le pide primero al banco los movimientos de ese momento. Así, un cobro o un pago que acabas de hacer aparece el mismo día y puedes conciliarlo sin esperar a la actualización diaria.
+
+Al terminar, Etendo te muestra uno de estos mensajes:
+
+| Mensaje | Qué significa |
+|:--------|:--------------|
+| **Se importaron X movimientos nuevos.** | El banco tenía movimientos nuevos y ya están en la cuenta. |
+| **El banco todavía no ha informado movimientos nuevos. Vuelve a sincronizar en unos minutos.** | El banco aún no tiene el movimiento que esperas. |
+| **La actualización con el banco está en proceso. Vuelve a sincronizar en unos minutos.** | El banco sigue respondiendo. Lo nuevo llegará en la siguiente sincronización. |
+| **Se ha consultado al banco hace un momento. Puedes volver a sincronizar en N minutos.** | Ya consultaste al banco hace poco. Los bancos solo permiten una consulta cada 15 o 20 minutos. |
+
+En todos los casos, Etendo importa lo que el banco ya tenía disponible. Si la autorización de tu banco ha caducado, Etendo te avisa para que vuelvas a conectarlo con **Re-autorizar**.
+
+Ten en cuenta que:
+
+- Solo se importan movimientos confirmados por el banco. Los pendientes llegarán cuando el banco los confirme.
+- En algunos bancos, como Santander, BBVA, Bankinter o ING, un movimiento puede tardar 2 o 3 días en aparecer como confirmado. Depende del banco, no de Etendo.
+- La actualización diaria automática sigue funcionando igual.
+- Si sincronizas varias veces, no se duplican los movimientos.
+
 ## Elegir desde qué fecha se importan los extractos (beta)
 
 !!! experimental "Funcionalidad en beta"
