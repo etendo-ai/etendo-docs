@@ -141,7 +141,7 @@ La demo sigue disponible: puedes cambiar entre la demo y el entorno productivo d
 
 ## 4. Completa las tareas del panel Primeros pasos
 
-![Panel Primeros pasos con la tarea Revisar calendario contable en el grupo Obligatorio y las otras 8 tareas en Configuración inicial, 2 de ellas completadas y Datos de tu empresa desplegada](assets/primeros-pasos.png)
+![Panel Primeros pasos con la tarea Revisar calendario contable desplegada en el grupo Obligatorio, con los botones Confirmar, Modificar y Ver guía, y las otras 8 tareas en Configuración inicial, 2 de ellas completadas](assets/primeros-pasos.png)
 
 El panel **Primeros pasos** te guía por la configuración básica de tu cuenta. Se abre con el título *"Vamos a preparar tu cuenta"* y un contador de progreso (ej. *2/9 Completados*). Las tareas están en dos grupos: **Obligatorio**, con la única que necesitas completar para poder operar, y **Configuración inicial**, con el resto. Haz clic en una tarea para desplegarla.
 
@@ -149,7 +149,7 @@ El panel **Primeros pasos** te guía por la configuración básica de tu cuenta.
 
 - **Revisar calendario contable** — muestra el ejercicio que Etendo te propone, por ejemplo de enero a diciembre, con todos los períodos sin abrir: hasta que abras alguno no puedes completar ni contabilizar documentos. Haz clic en **Confirmar** si es tu ejercicio, o en **Modificar** para elegir otro inicio. Después, abre los períodos en los que vas a trabajar. Para el detalle, consulta [Revisar el calendario en una cuenta nueva](../../finanzas/como-gestionar-el-calendario-contable/como-gestionar-el-calendario-contable.md#revisar-el-calendario-en-una-cuenta-nueva).
 
-Cuando la completas, la tarea sigue en este grupo, tachada y con una marca verde.
+Cuando la completas, la tarea sigue en este grupo, tachada y con una marca verde. Si la despliegas, ves los botones **Ir a Calendario** y **Ver guía**.
 
 ### Configuración inicial
 

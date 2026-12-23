@@ -34,7 +34,7 @@ Cuando creas tu entorno productivo, Etendo te propone un calendario de enero a d
 
 3. Abre los períodos en los que vas a trabajar, como se explica en [Abrir o cerrar un período](#abrir-o-cerrar-un-periodo).
 
-Si quieres que Etendo te muestre la ventana **Calendario** paso a paso, haz clic en **Ver guía**. La guía sigue disponible después de completar la tarea.
+Si quieres que Etendo te muestre la ventana **Calendario** paso a paso, haz clic en **Ver guía**. Una vez completada, la tarea muestra los botones **Ir a Calendario** y **Ver guía**, así que puedes volver a la ventana o a la guía cuando quieras.
 
 Si intentas contabilizar un documento con fecha en un período sin abrir, Etendo muestra *"El período contable de la fecha del documento no está abierto."* y un botón para ir a revisarlo.
 
