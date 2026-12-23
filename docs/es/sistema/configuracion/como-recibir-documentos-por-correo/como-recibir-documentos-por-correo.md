@@ -45,8 +45,7 @@ La recepción por correo viene desactivada. Hasta que la actives, la dirección 
 2. En la ventana, completa los datos:
     - **Habilitar recepción por correo** — marca la casilla para que la dirección empiece a recibir documentos.
     - **Alias de correo** — la parte de la dirección anterior a la @. Usa letras de la a a la z y números. Puedes separarlos con un punto, un guion bajo o un guion.
-    - **Remitentes permitidos** — las direcciones de correo desde las que aceptas documentos, una por línea. Si dejas el campo vacío, Etendo acepta correos de cualquier remitente cuya identidad haya po
-dido comprobar.
+    - **Remitentes permitidos** — las direcciones de correo desde las que aceptas documentos, una por línea. Si no escribes ninguna, la dirección recibe documentos de **cualquier remitente**.
 
 3. Haz clic en **Guardar**.
 
@@ -73,8 +72,8 @@ El historial muestra cada correo que ha llegado a tu dirección. Te sirve para c
 2. Selecciona **[Historial de correo](https://app.etendo.ai/invoice-mail-history){target="_blank"}**. También puedes abrirlo con **Historial de correo**, en el recuadro **Recibir facturas por correo** de la Bandeja de facturas.
 
 <figure markdown="span">
-  ![Pantalla Historial de correo en Sistema, Configuración, con las columnas Fecha de recepción, Remitente, Estado, Adjuntos y Detalle, y los botones Actualizar historial y Configurar](assets/como-recibir-documentos-por-correo-2.png)
-  <figcaption>Historial de correo de una organización que todavía no ha recibido ningún correo.</figcaption>
+  ![Pantalla Historial de correo en Sistema, Configuración, con las columnas Fecha de recepción, Remitente, Estado, Adjuntos y Detalle, dos correos recibidos de proveedores y los botones Actualizar historial y Configurar](assets/como-recibir-documentos-por-correo-2.png)
+  <figcaption>Historial de correo con dos facturas de proveedor recibidas.</figcaption>
 </figure>
 
 Arriba ves tu organización y su dirección. Si la recepción está desactivada, en lugar de la dirección aparece **Recepción desactivada**. Debajo, la lista de correos, con estas columnas:
