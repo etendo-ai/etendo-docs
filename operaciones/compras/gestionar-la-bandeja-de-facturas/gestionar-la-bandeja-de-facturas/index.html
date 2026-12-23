@@ -7212,7 +7212,7 @@
 <h2 id="revisar-una-factura">Revisar una factura<a class="headerlink" href="#revisar-una-factura" title="Permanent link">¶</a></h2>
 <p>Haz clic en un documento para abrir el panel de revisión. A la izquierda tienes el documento original, que puedes ampliar o descargar. A la derecha, los datos que ha leído Etendo, listos para corregir.</p>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/bandeja-de-facturas-3.png" data-desc-position="bottom"><img alt="Panel de revisión con la factura original a la izquierda y, a la derecha, el proveedor vinculado, la cabecera y las líneas con sus productos" src="../assets/bandeja-de-facturas-3.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/bandeja-de-facturas-3.png" data-desc-position="bottom"><img alt="Panel de revisión con la factura original a la izquierda y, a la derecha, el proveedor vinculado, la cabecera con el método y las condiciones de pago, y las líneas con sus productos" src="../assets/bandeja-de-facturas-3.png"></a>
 <br>
 <figcaption>Panel de revisión: el proveedor y los productos ya están vinculados a los de tu Etendo.</figcaption>
 </figure>
@@ -7228,24 +7228,25 @@
 <ul>
 <li><strong>Nº factura</strong> — el número que le ha dado el proveedor.</li>
 <li><strong>Fecha de factura</strong> <em>(obligatorio)</em>.</li>
-<li><strong>Condiciones de pago</strong> <em>(obligatorio)</em> — si el documento indica algo sobre el pago, lo verás debajo del campo, en <strong>El documento indica</strong>.</li>
+<li><strong>Método de pago</strong> <em>(obligatorio)</em> — <strong>Efectivo</strong>, <strong>Recibo</strong>, <strong>Tarjeta</strong> o <strong>Transferencia bancaria</strong>. Si el documento indica la forma de pago, Etendo propone el método que le corresponde y lo marca con la etiqueta <strong>del documento</strong>.</li>
+<li><strong>Condiciones de pago</strong> <em>(obligatorio)</em>.</li>
 <li><strong>Vencimiento</strong> — se calcula con las condiciones de pago y la fecha de la factura.</li>
 <li><strong>Moneda</strong> — la de la factura.</li>
 </ul>
 <h3 id="3-resuelve-el-producto-de-cada-linea">3. Resuelve el producto de cada línea<a class="headerlink" href="#3-resuelve-el-producto-de-cada-linea" title="Permanent link">¶</a></h3>
-<p>Cada línea muestra la <strong>Descripción</strong>, la <strong>Cant.</strong>, el <strong>Precio</strong>, el <strong>Dto.</strong>, el <strong>IVA</strong> y el <strong>Importe</strong>, tal como aparecen en la factura. Debajo, el producto de tu catálogo que le corresponde:</p>
+<p>Cada línea muestra la <strong>Descripción</strong>, la <strong>Cant.</strong>, el <strong>Precio</strong>, el <strong>Dto.</strong>, el <strong>Impuesto</strong> y el <strong>Importe</strong>, tal como aparecen en la factura. Debajo, el producto de tu catálogo que le corresponde:</p>
 <ul>
-<li><strong>Coincidencia exacta</strong> o <strong>Elegido por Copilot</strong> con un porcentaje — ya hay un producto elegido. Para cambiarlo, abre la flecha de la línea.</li>
+<li><strong>Coincidencia exacta</strong>, <strong>Según compras anteriores</strong> o <strong>Elegido por Copilot</strong> con un porcentaje — ya hay un producto elegido. Para cambiarlo, abre la flecha de la línea.</li>
 <li><strong>Producto nuevo</strong> — no hay ninguno parecido en tu catálogo. Se creará al confirmar, con la categoría y la unidad que verás en la línea. Abre la flecha para cambiarlas, o para vincular la línea a un producto existente.</li>
 <li><strong>N productos posibles · Elige uno</strong> — Etendo duda entre varios. Hasta que elijas, el documento queda <strong>Con error</strong>.</li>
 </ul>
 <figure>
-  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/bandeja-de-facturas-4.png" data-desc-position="bottom"><img alt="Línea Tienda de campaña con un producto posible, Tienda de campaña 2 plazas marcado como Más probable, la opción Ninguno crear producto nuevo y el buscador del catálogo" src="../assets/bandeja-de-facturas-4.png"></a>
+  <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../assets/bandeja-de-facturas-4.png" data-desc-position="bottom"><img alt="Panel de revisión con la línea Esterilla y un producto posible, Esterilla aislante marcado como Más probable, y la opción Ninguno crear producto nuevo" src="../assets/bandeja-de-facturas-4.png"></a>
 <br>
 <figcaption>Línea con un producto posible: elige el producto o crea uno nuevo.</figcaption>
 </figure>
 <p>Para resolver una línea dudosa, elige el producto propuesto, marca <strong>Ninguno · crear producto nuevo</strong> o búscalo en <strong>Vincular a un producto existente</strong>.</p>
-<p>Si falta una línea, añádela con <strong>Añadir línea</strong>. Para quitar una, pasa el cursor sobre ella y haz clic en la papelera. Al final del panel puedes aplicar un <strong>Descuento global</strong> y comprobar la base imponible, el IVA y el <strong>Total</strong>.</p>
+<p>Si falta una línea, añádela con <strong>Añadir línea</strong>. Para quitar una, pasa el cursor sobre ella y haz clic en la papelera. Al final del panel puedes aplicar un <strong>Descuento global</strong> y comprobar la base imponible, los impuestos y el <strong>Total</strong>.</p>
 <h3 id="4-corrige-lo-que-falte">4. Corrige lo que falte<a class="headerlink" href="#4-corrige-lo-que-falte" title="Permanent link">¶</a></h3>
 <p>Si el documento está <strong>Con error</strong>, el panel marca en rojo lo que falta, por ejemplo <em>Selecciona una condición de pago para confirmar esta factura</em>. Al completarlo, el documento pasa a <strong>Pendiente de revisión</strong>.</p>
 <figure>
@@ -7413,7 +7414,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="22 de diciembre de 2026 22:42:39 UTC">22 de diciembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="23 de diciembre de 2026 15:02:01 UTC">23 de diciembre de 2026</span>
   </span>
 
     
