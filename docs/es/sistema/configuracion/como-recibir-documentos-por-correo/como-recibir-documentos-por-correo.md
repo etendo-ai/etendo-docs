@@ -45,8 +45,7 @@ La recepción por correo viene desactivada. Hasta que la actives, la dirección 
 2. En la ventana, completa los datos:
     - **Habilitar recepción por correo** — marca la casilla para que la dirección empiece a recibir documentos.
     - **Alias de correo** — la parte de la dirección anterior a la @. Usa letras de la a a la z y números. Puedes separarlos con un punto, un guion bajo o un guion.
-    - **Remitentes permitidos** — las direcciones de correo desde las que aceptas documentos, una por línea. Si dejas el campo vacío, Etendo acepta correos de cualquier remitente cuya identidad haya po
-dido comprobar.
+    - **Remitentes permitidos** — las direcciones de correo desde las que aceptas documentos, una por línea. Si no escribes ninguna, la dirección recibe documentos de **cualquier remitente**.
 
 3. Haz clic en **Guardar**.
 
