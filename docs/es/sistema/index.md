@@ -38,6 +38,14 @@ Todo lo que necesitas para configurar y mantener al día los datos generales de 
 
     [:octicons-arrow-right-24: Leer más](configuracion/secuencias-de-documentos/secuencias-de-documentos.md)
 
+-   :material-email-arrow-left-outline:{ .lg .middle } **Cómo recibir documentos por correo** *(beta)*
+
+    ---
+
+    Activa la dirección de correo de tu organización, elige quién puede enviarte documentos y revisa el historial.
+
+    [:octicons-arrow-right-24: Leer más](configuracion/como-recibir-documentos-por-correo/como-recibir-documentos-por-correo.md)
+
 -   :material-cog-sync-outline:{ .lg .middle } **Cómo revisar el proceso contable**
 
     ---
