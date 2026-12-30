@@ -26,7 +26,7 @@ Etendo contabiliza tus documentos de forma automática cada 5 minutos: facturas,
   <figcaption>Estado del proceso contable y su historial de ejecuciones.</figcaption>
 </figure>
 
-1. En el menú lateral, haz clic en Configuración > **[Proceso Contable](https://app.etendo.ai/acct-process-monitor){target="_blank"}**.
+1. En el menú lateral, haz clic en **[Finanzas > Proceso contable](https://app.etendo.ai/acct-process-monitor){target="_blank"}**.
 2. Revisa la parte superior:
     - **Último estado** — el resultado de la última ejecución, por ejemplo **Correcta**.
     - **Última ejecución** — la fecha y hora en que se ejecutó por última vez.
